@@ -26,14 +26,20 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.FilterList
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.SortByAlpha
+import androidx.compose.material.icons.outlined.ViewAgenda
+import androidx.compose.material.icons.outlined.ViewStream
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
@@ -41,6 +47,7 @@ import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
@@ -80,7 +87,7 @@ import com.example.ui.viewmodel.LibraryStats
 import com.example.ui.viewmodel.MonsterFilterState
 import com.example.ui.viewmodel.SortOrder
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
 fun BestiaryListScreen(
     monsters: List<Monster>,
@@ -95,6 +102,7 @@ fun BestiaryListScreen(
     onOriginSelected: (MonsterOrigin?) -> Unit,
     onCrTierSelected: (CrTierFilter) -> Unit,
     onSortOrderSelected: (SortOrder) -> Unit,
+    onCompactCardsChange: (Boolean) -> Unit,
     onClearFilters: () -> Unit,
     onMonsterClick: (String) -> Unit,
     onToggleFavorite: (Monster) -> Unit,
@@ -102,6 +110,7 @@ fun BestiaryListScreen(
     modifier: Modifier = Modifier
 ) {
     var showFilterSheet by remember { mutableStateOf(false) }
+    var showSortMenu by remember { mutableStateOf(false) }
 
     Box(
         modifier = modifier
@@ -131,38 +140,45 @@ fun BestiaryListScreen(
                 )
             }
 
-            // Search Bar + Filter Trigger
-            item(key = "search") {
-                BestiarySearchBar(
-                    query = filters.query,
-                    onQueryChange = onQueryChange,
-                    trailingContent = {
-                        IconButton(
-                            onClick = { showFilterSheet = true },
-                            modifier = Modifier.testTag("open_filters_button")
-                        ) {
-                            BadgedBox(
-                                badge = {
-                                    if (filters.activeFilterCount > 0) {
-                                        Badge(containerColor = MaterialTheme.colorScheme.primary) {
-                                            Text(filters.activeFilterCount.toString())
+            // Pinned quick search bar so it remains reachable while scrolling long catalogs
+            stickyHeader(key = "sticky_search") {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(MaterialTheme.colorScheme.background)
+                        .padding(top = 4.dp, bottom = 6.dp)
+                ) {
+                    BestiarySearchBar(
+                        query = filters.query,
+                        onQueryChange = onQueryChange,
+                        trailingContent = {
+                            IconButton(
+                                onClick = { showFilterSheet = true },
+                                modifier = Modifier.testTag("open_filters_button")
+                            ) {
+                                BadgedBox(
+                                    badge = {
+                                        if (filters.activeFilterCount > 0) {
+                                            Badge(containerColor = MaterialTheme.colorScheme.primary) {
+                                                Text(filters.activeFilterCount.toString())
+                                            }
                                         }
                                     }
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Outlined.FilterList,
+                                        contentDescription = stringResource(R.string.cd_filters),
+                                        tint = if (filters.activeFilterCount > 0) {
+                                            MaterialTheme.colorScheme.primary
+                                        } else {
+                                            MaterialTheme.colorScheme.onSurfaceVariant
+                                        }
+                                    )
                                 }
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Outlined.FilterList,
-                                    contentDescription = stringResource(R.string.cd_filters),
-                                    tint = if (filters.activeFilterCount > 0) {
-                                        MaterialTheme.colorScheme.primary
-                                    } else {
-                                        MaterialTheme.colorScheme.onSurfaceVariant
-                                    }
-                                )
                             }
                         }
-                    }
-                )
+                    )
+                }
             }
 
             // Quick CR tier chips row
@@ -192,7 +208,42 @@ fun BestiaryListScreen(
                 }
             }
 
-            // Result count + active clear + sort indicator
+            // Active removable pills from bottom sheet filters
+            if (filters.selectedType != null ||
+                filters.selectedSize != null ||
+                filters.selectedOrigin != null ||
+                filters.selectedSource != null
+            ) {
+                item(key = "active_filter_pills") {
+                    LazyRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        filters.selectedType?.let { type ->
+                            item(key = "pill_type") {
+                                ActiveFilterPill(label = type, onRemove = { onTypeSelected(type) })
+                            }
+                        }
+                        filters.selectedSize?.let { size ->
+                            item(key = "pill_size") {
+                                ActiveFilterPill(label = size, onRemove = { onSizeSelected(size) })
+                            }
+                        }
+                        filters.selectedOrigin?.let { origin ->
+                            item(key = "pill_origin") {
+                                ActiveFilterPill(label = origin.label, onRemove = { onOriginSelected(origin) })
+                            }
+                        }
+                        filters.selectedSource?.let { source ->
+                            item(key = "pill_source") {
+                                ActiveFilterPill(label = source, onRemove = { onSourceSelected(source) })
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Result count + quick sort menu + density toggle + clear
             item(key = "result_bar") {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -200,22 +251,69 @@ fun BestiaryListScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = "${monsters.size} ${if (monsters.size == 1) "criatura" else "criaturas"} • ${filters.sortOrder.label}",
-                        style = MaterialTheme.typography.labelMedium,
+                        text = "${monsters.size} ${if (monsters.size == 1) "criatura" else "criaturas"}",
+                        style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
-                    AnimatedVisibility(visible = filters.activeFilterCount > 0 || filters.query.isNotBlank()) {
-                        TextButton(
-                            onClick = onClearFilters,
-                            modifier = Modifier.testTag("clear_filters_button")
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        AnimatedVisibility(visible = filters.activeFilterCount > 0 || filters.query.isNotBlank()) {
+                            TextButton(
+                                onClick = onClearFilters,
+                                modifier = Modifier.testTag("clear_filters_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Outlined.Refresh,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                Text("Limpar")
+                            }
+                        }
+                        Box {
+                            TextButton(
+                                onClick = { showSortMenu = true },
+                                modifier = Modifier.testTag("quick_sort_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Outlined.SortByAlpha,
+                                    contentDescription = "Ordenar",
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                Text(
+                                    text = when (filters.sortOrder) {
+                                        SortOrder.NAME_ASC -> "A–Z"
+                                        SortOrder.CR_ASC -> "ND ↑"
+                                        SortOrder.CR_DESC -> "ND ↓"
+                                        SortOrder.RECENT -> "Recentes"
+                                    }
+                                )
+                            }
+                            DropdownMenu(
+                                expanded = showSortMenu,
+                                onDismissRequest = { showSortMenu = false }
+                            ) {
+                                SortOrder.entries.forEach { order ->
+                                    DropdownMenuItem(
+                                        text = { Text(order.label) },
+                                        onClick = {
+                                            onSortOrderSelected(order)
+                                            showSortMenu = false
+                                        }
+                                    )
+                                }
+                            }
+                        }
+                        IconButton(
+                            onClick = { onCompactCardsChange(!compactCards) },
+                            modifier = Modifier.testTag("toggle_compact_catalog_button")
                         ) {
                             Icon(
-                                imageVector = Icons.Outlined.Refresh,
-                                contentDescription = null,
-                                modifier = Modifier.size(16.dp)
+                                imageVector = if (compactCards) Icons.Outlined.ViewAgenda else Icons.Outlined.ViewStream,
+                                contentDescription = if (compactCards) "Modo detalhado" else "Modo compacto",
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant
                             )
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text("Limpar")
                         }
                     }
                 }
@@ -223,11 +321,18 @@ fun BestiaryListScreen(
 
             if (monsters.isEmpty()) {
                 item(key = "empty") {
+                    val hasSearchOrFilter = filters.query.isNotBlank() || filters.activeFilterCount > 0
                     EmptyStatePanel(
-                        title = stringResource(R.string.empty_bestiary_title),
-                        hint = stringResource(R.string.empty_bestiary_hint),
-                        actionLabel = stringResource(R.string.action_create_monster),
-                        onAction = onCreateMonster
+                        title = if (hasSearchOrFilter) "Nenhum resultado para a busca"
+                        else stringResource(R.string.empty_bestiary_title),
+                        hint = if (hasSearchOrFilter) {
+                            "Tente outro termo (nome, tipo, ND ou habitat) ou limpe os filtros ativos."
+                        } else {
+                            stringResource(R.string.empty_bestiary_hint)
+                        },
+                        actionLabel = if (hasSearchOrFilter) "Limpar filtros"
+                        else stringResource(R.string.action_create_monster),
+                        onAction = if (hasSearchOrFilter) onClearFilters else onCreateMonster
                     )
                 }
             } else {
@@ -236,7 +341,8 @@ fun BestiaryListScreen(
                         monster = monster,
                         compact = compactCards,
                         onClick = { onMonsterClick(monster.id) },
-                        onToggleFavorite = { onToggleFavorite(monster) }
+                        onToggleFavorite = { onToggleFavorite(monster) },
+                        modifier = Modifier.animateItem()
                     )
                 }
             }
@@ -512,5 +618,24 @@ private fun FilterGroupTitle(text: String) {
         text = text,
         style = MaterialTheme.typography.titleSmall,
         color = MaterialTheme.colorScheme.onSurface
+    )
+}
+
+@Composable
+private fun ActiveFilterPill(
+    label: String,
+    onRemove: () -> Unit
+) {
+    InputChip(
+        selected = true,
+        onClick = onRemove,
+        label = { Text(label, style = MaterialTheme.typography.labelMedium) },
+        trailingIcon = {
+            Icon(
+                imageVector = Icons.Outlined.Close,
+                contentDescription = "Remover filtro $label",
+                modifier = Modifier.size(15.dp)
+            )
+        }
     )
 }

@@ -264,6 +264,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 onOriginSelected = viewModel::setOriginFilter,
                                 onCrTierSelected = viewModel::setCrTierFilter,
                                 onSortOrderSelected = viewModel::setSortOrder,
+                                onCompactCardsChange = viewModel::setCompactCards,
                                 onClearFilters = viewModel::clearFilters,
                                 onMonsterClick = { id -> navController.navigate("detail/$id") },
                                 onToggleFavorite = viewModel::toggleFavorite,

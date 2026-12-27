@@ -15,9 +15,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.text.Normalizer
 
 enum class CrTierFilter(val label: String, val min: Double, val max: Double) {
     ALL("Todos ND", 0.0, 999.0),
@@ -104,13 +106,13 @@ class BestiaryViewModel(
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     val availableSources: StateFlow<List<String>> = allMonsters
-        .combine(_filters) { list, _ ->
+        .map { list ->
             list.map { it.source }.filter { it.isNotBlank() }.distinct().sorted()
         }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     val stats: StateFlow<LibraryStats> = allMonsters
-        .combine(_bundledFiles) { list, _ ->
+        .map { list ->
             LibraryStats(
                 total = list.size,
                 compendium = list.count { it.origin == MonsterOrigin.COMPENDIUM },
@@ -275,19 +277,46 @@ class BestiaryViewModel(
     }
 
     private fun matchesQuery(monster: Monster, rawQuery: String): Boolean {
-        val q = rawQuery.lowercase()
-        if (monster.name.lowercase().contains(q)) return true
-        if (monster.type.lowercase().contains(q)) return true
-        if (monster.subtype.lowercase().contains(q)) return true
-        if (monster.size.lowercase().contains(q)) return true
-        if (monster.alignment.lowercase().contains(q)) return true
-        if (monster.habitat.lowercase().contains(q)) return true
-        if (monster.source.lowercase().contains(q)) return true
-        if (monster.cr.lowercase() == q) return true
-        if (monster.tags.any { it.lowercase().contains(q) }) return true
-        if (monster.traits.any { it.name.lowercase().contains(q) || it.description.lowercase().contains(q) }) return true
-        if (monster.actions.any { it.name.lowercase().contains(q) }) return true
+        val q = normalizeText(rawQuery)
+        if (q.isBlank()) return true
+
+        val crQuery = q.removePrefix("nd").removePrefix("cr").trim()
+        if (crQuery.isNotBlank() && normalizeText(monster.cr) == crQuery) return true
+
+        val searchableFields = sequenceOf(
+            monster.name,
+            monster.type,
+            monster.subtype,
+            monster.size,
+            monster.alignment,
+            monster.habitat,
+            monster.source,
+            monster.skills,
+            monster.resistances,
+            monster.damageImmunities,
+            monster.languages
+        )
+        if (searchableFields.any { normalizeText(it).contains(q) }) return true
+        if (monster.tags.any { normalizeText(it).contains(q) }) return true
+        if (monster.traits.any { normalizeText(it.name).contains(q) || normalizeText(it.description).contains(q) }) return true
+        if (monster.actions.any { normalizeText(it.name).contains(q) }) return true
+        if (monster.bonusActions.any { normalizeText(it.name).contains(q) }) return true
+        if (monster.reactions.any { normalizeText(it.name).contains(q) }) return true
+        if (monster.legendaryActions.any { normalizeText(it.name).contains(q) }) return true
         return false
+    }
+
+    private fun normalizeText(input: String): String {
+        if (input.isBlank()) return ""
+        return Normalizer.normalize(input, Normalizer.Form.NFD)
+            .replace(DIACRITICS_REGEX, "")
+            .lowercase()
+            .replace('-', ' ')
+            .trim()
+    }
+
+    companion object {
+        private val DIACRITICS_REGEX = Regex("\\p{InCombiningDiacriticalMarks}+")
     }
 
     class Factory(private val container: AppContainer) : ViewModelProvider.Factory {
