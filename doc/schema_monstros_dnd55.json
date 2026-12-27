@@ -1,0 +1,76 @@
+{
+  "source": "Nome do Livro ou Suplemento (ex.: Manual dos Monstros 2024)",
+  "edition": "D&D 5.5 (2024)",
+  "version": 1,
+  "monsters": [
+    {
+      "id": "identificador-unico-em-slug",
+      "name": "Nome do Monstro",
+      "size": "Médio",
+      "type": "Monstruosidade",
+      "subtype": "Opcional (ex.: Goblinóide, Cromático)",
+      "alignment": "Neutro",
+      "habitat": "Floresta, Subterrâneo",
+      "treasure": "Armamentos, Individual",
+      "source": "Manual dos Monstros 2024",
+      "ac": 15,
+      "acNote": "Armadura Natural",
+      "initiativeBonus": 2,
+      "hp": 45,
+      "hitDice": "6d8 + 18",
+      "speed": "9 m, Escalada 9 m",
+      "abilities": {
+        "str": 16,
+        "dex": 14,
+        "con": 16,
+        "int": 8,
+        "wis": 12,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": 4,
+        "con": 5,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Percepção +3, Furtividade +4",
+      "vulnerabilities": "",
+      "resistances": "Fogo",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
+      "languages": "Comum",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Nome da Característica",
+          "description": "Descrição clara da regra passiva ou especial."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiataque",
+          "description": "O monstro realiza dois ataques de Garra.",
+          "recharge": ""
+        },
+        {
+          "name": "Garra",
+          "description": "Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 (1d10 + 3) de dano Cortante.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Notas de interpretação, ecologia, táticas de combate ou informações de covil.",
+      "tags": ["combate", "floresta"]
+    }
+  ]
+}

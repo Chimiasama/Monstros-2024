@@ -1,0 +1,64 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Brand Core — Archival Grimoire & D&D 5.5 (2024) Crimson + Antique Gold
+val CrimsonPrimary = Color(0xFF8A1C1C)
+val CrimsonContainerLight = Color(0xFFF9E1DE)
+val OnCrimsonContainerLight = Color(0xFF3E0A0A)
+
+val GoldSecondary = Color(0xFF8F6124)
+val GoldContainerLight = Color(0xFFF6E7CE)
+val OnGoldContainerLight = Color(0xFF321E04)
+
+val SlateTertiary = Color(0xFF3F535E)
+val SlateContainerLight = Color(0xFFDDE7EC)
+val OnSlateContainerLight = Color(0xFF14252E)
+
+// Light Surface Ramp ("Pergaminho")
+val ParchmentBg = Color(0xFFFAF7F2)
+val ParchmentSurface = Color(0xFFFAF7F2)
+val ParchmentSurfaceLowest = Color(0xFFFFFFFF)
+val ParchmentSurfaceLow = Color(0xFFF4EFE6)
+val ParchmentSurfaceContainer = Color(0xFFEEE7DA)
+val ParchmentSurfaceHigh = Color(0xFFE7DEC9)
+val ParchmentSurfaceHighest = Color(0xFFDFD5BE)
+val InkOnParchment = Color(0xFF1D1714)
+val InkMutedLight = Color(0xFF5D5047)
+val OutlineLight = Color(0xFF85756A)
+val OutlineVariantLight = Color(0xFFDAD0C0)
+
+// Dark Core ("Obsidiana")
+val EmberPrimary = Color(0xFFE36B63)
+val OnEmberDark = Color(0xFF470808)
+val EmberContainerDark = Color(0xFF631918)
+val OnEmberContainerDark = Color(0xFFFFDAD6)
+
+val BurnishedGold = Color(0xFFE0B166)
+val OnBurnishedGoldDark = Color(0xFF3E2600)
+val GoldContainerDark = Color(0xFF573B0B)
+val OnGoldContainerDark = Color(0xFFFFDEAA)
+
+val MistSlate = Color(0xFFA7C2D1)
+val MistSlateContainerDark = Color(0xFF283C46)
+val OnMistSlateContainerDark = Color(0xFFCDE6F4)
+
+// Dark Surface Ramp ("Obsidiana")
+val ObsidianBg = Color(0xFF14110F)
+val ObsidianSurface = Color(0xFF14110F)
+val ObsidianSurfaceLowest = Color(0xFF0E0C0B)
+val ObsidianSurfaceLow = Color(0xFF1C1815)
+val ObsidianSurfaceContainer = Color(0xFF221D1A)
+val ObsidianSurfaceHigh = Color(0xFF2C2622)
+val ObsidianSurfaceHighest = Color(0xFF37302B)
+val ParchmentOnObsidian = Color(0xFFF3ECE2)
+val InkMutedDark = Color(0xFFC6B8AA)
+val OutlineDark = Color(0xFF938477)
+val OutlineVariantDark = Color(0xFF433932)
+
+// Semantic Stat Block Colors
+val StatAccentSuccessLight = Color(0xFF266141)
+val StatAccentSuccessDark = Color(0xFF7FD1A0)
+val HeroOverlayScrimStart = Color(0xE61A1210)
+val HeroOverlayScrimMid = Color(0xAA1F1412)
+val HeroOverlayScrimEnd = Color(0x401D1412)

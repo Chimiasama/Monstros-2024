@@ -1,0 +1,469 @@
+{
+  "source": "SRD 5.2 / Base 2024 (Exemplo)",
+  "edition": "D&D 5.5 (2024)",
+  "version": 1,
+  "monsters": [
+    {
+      "id": "srd55-goblin-guerreiro",
+      "name": "Goblin Guerreiro",
+      "size": "Pequeno",
+      "type": "Fada",
+      "subtype": "Goblinóide",
+      "alignment": "Caótico e Neutro",
+      "habitat": "Floresta, Planície, Subterrâneo",
+      "treasure": "Implementos, Individual",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 15,
+      "acNote": "Armadura de Couro, Escudo",
+      "initiativeBonus": 2,
+      "hp": 10,
+      "hitDice": "3d6",
+      "speed": "9 m",
+      "abilities": { "str": 8, "dex": 15, "con": 10, "int": 10, "wis": 8, "cha": 8 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "Furtividade +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
+      "languages": "Comum, Goblin",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Cimitarra",
+          "description": "Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 5 (1d6 + 2) de dano Cortante, ou 7 (1d6 + 4) se tiver Vantagem na jogada de ataque.",
+          "recharge": ""
+        },
+        {
+          "name": "Arco Curto",
+          "description": "Ataque à Distância: +4, alcance 24/96 m. Acerto: 5 (1d6 + 2) de dano Perfurante, ou 7 (1d6 + 4) se tiver Vantagem na jogada de ataque.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Escapada Ágil",
+          "description": "O goblin executa a ação Desengajar ou Esconder.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Na revisão 2024, goblins pertencem ao tipo Fada e se destacam em emboscadas coordenadas, aproveitando Vantagem e Escapada Ágil para atacar e recuar.",
+      "tags": ["emboscada", "inicial", "goblin"]
+    },
+    {
+      "id": "srd55-esqueleto",
+      "name": "Esqueleto",
+      "size": "Médio",
+      "type": "Morto-vivo",
+      "subtype": "",
+      "alignment": "Leal e Mau",
+      "habitat": "Subterrâneo, Urbano",
+      "treasure": "Nenhum",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 13,
+      "hitDice": "2d8 + 4",
+      "speed": "9 m",
+      "abilities": { "str": 10, "dex": 16, "con": 15, "int": 6, "wis": 8, "cha": 5 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "",
+      "vulnerabilities": "Contundente",
+      "resistances": "",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Exaustão, Envenenado",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
+      "languages": "Compreende os idiomas que conhecia em vida, mas não fala",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Espada Curta",
+          "description": "Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 6 (1d6 + 3) de dano Perfurante.",
+          "recharge": ""
+        },
+        {
+          "name": "Arco Curto",
+          "description": "Ataque à Distância: +5, alcance 24/96 m. Acerto: 6 (1d6 + 3) de dano Perfurante.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Guardas animados por necromancia simples. Seguem ordens literais até serem destruídos.",
+      "tags": ["masmorra", "necromancia", "inicial"]
+    },
+    {
+      "id": "srd55-lobo-atroz",
+      "name": "Lobo Atroz",
+      "size": "Grande",
+      "type": "Besta",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "Floresta, Colina",
+      "treasure": "Nenhum",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 22,
+      "hitDice": "3d10 + 6",
+      "speed": "15 m",
+      "abilities": { "str": 17, "dex": 15, "con": 15, "int": 3, "wis": 12, "cha": 7 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "Percepção +5, Furtividade +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 15",
+      "languages": "—",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Tática de Matilha",
+          "description": "O lobo tem Vantagem em jogadas de ataque contra uma criatura se pelo menos um aliado do lobo estiver a até 1,5 m do alvo e não estiver Incapacitado."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Mordida",
+          "description": "Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 (1d10 + 3) de dano Perfurante. Se o alvo for uma criatura Grande ou menor, ele fica Caído.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Predadores colossais que caçam em grupos organizados, derrubando presas automaticamente com sua Mordida na edição 2024.",
+      "tags": ["matilha", "floresta", "montaria"]
+    },
+    {
+      "id": "srd55-cubo-gelatinoso",
+      "name": "Cubo Gelatinoso",
+      "size": "Grande",
+      "type": "Gosma",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "Subterrâneo",
+      "treasure": "Qualquer",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 6,
+      "acNote": "",
+      "initiativeBonus": -4,
+      "hp": 63,
+      "hitDice": "6d10 + 30",
+      "speed": "4,5 m",
+      "abilities": { "str": 14, "dex": 3, "con": 20, "int": 1, "wis": 6, "cha": 1 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Ácido",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Caído",
+      "senses": "Percepção às Cegas 18 m; Percepção Passiva 8",
+      "languages": "—",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Corpo de Gosma",
+          "description": "O cubo ocupa todo o seu espaço. Outras criaturas podem entrar no espaço, mas sofrem os efeitos de Engolfar e têm Desvantagem no teste de resistência."
+        },
+        {
+          "name": "Transparente",
+          "description": "Mesmo quando o cubo está à vista, é necessário um teste bem-sucedido de Sabedoria (Percepção) CD 15 para notá-lo caso não tenha se movido nem atacado."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Pseudópode",
+          "description": "Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 12 (3d6 + 2) de dano de Ácido.",
+          "recharge": ""
+        },
+        {
+          "name": "Engolfar",
+          "description": "O cubo move-se até seu deslocamento sem provocar Ataques de Oportunidade e tenta engolfar criaturas Grandes ou menores (Teste de Destreza CD 12). Em falha, sofre 10 (3d6) de dano de Ácido e fica Agarrado (CD 12 para escapar) e Contido.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Clássica armadilha viva de masmorras que limpa corredores inteiros e preserva moedas e itens mágicos flutuando em seu interior.",
+      "tags": ["masmorra", "armadilha", "acido"]
+    },
+    {
+      "id": "srd55-urso-coruja",
+      "name": "Urso-Coruja",
+      "size": "Grande",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "Floresta",
+      "treasure": "Nenhum",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 59,
+      "hitDice": "7d10 + 21",
+      "speed": "12 m",
+      "abilities": { "str": 20, "dex": 12, "con": 17, "int": 3, "wis": 12, "cha": 7 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "Percepção +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 15",
+      "languages": "—",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiataque",
+          "description": "O urso-coruja realiza dois ataques de Rasgar.",
+          "recharge": ""
+        },
+        {
+          "name": "Rasgar",
+          "description": "Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 14 (2d8 + 5) de dano Cortante.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Feroz e territorial, o urso-coruja ataca praticamente qualquer intruso que invada sua clareira ou ninho.",
+      "tags": ["floresta", "bruto"]
+    },
+    {
+      "id": "srd55-manticora",
+      "name": "Manticora",
+      "size": "Grande",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Leal e Mau",
+      "habitat": "Ártico, Costeiro, Planície, Colina, Montanha",
+      "treasure": "Qualquer",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 68,
+      "hitDice": "8d10 + 24",
+      "speed": "9 m, Voo 15 m",
+      "abilities": { "str": 17, "dex": 16, "con": 17, "int": 7, "wis": 12, "cha": 8 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
+      "languages": "Comum",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Regeneração de Espinhos",
+          "description": "A manticora possui 24 espinhos na cauda. Os espinhos usados se regeneram quando ela termina um Descanso Longo."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiataque",
+          "description": "A manticora realiza três ataques, usando Rasgar ou Espinho de Cauda em qualquer combinação.",
+          "recharge": ""
+        },
+        {
+          "name": "Rasgar",
+          "description": "Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano Cortante.",
+          "recharge": ""
+        },
+        {
+          "name": "Espinho de Cauda",
+          "description": "Ataque à Distância: +5, alcance 30/60 m. Acerto: 7 (1d8 + 3) de dano Perfurante.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Predador alado que prefere fustigar inimigos à distância antes de barganhar ou mergulhar para o golpe final.",
+      "tags": ["voador", "distancia", "chefe-inicial"]
+    },
+    {
+      "id": "srd55-gorgona",
+      "name": "Górgona",
+      "size": "Grande",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "Floresta, Planície, Colina",
+      "treasure": "Nenhum",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 19,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 114,
+      "hitDice": "12d10 + 48",
+      "speed": "12 m",
+      "abilities": { "str": 20, "dex": 11, "con": 18, "int": 2, "wis": 12, "cha": 7 },
+      "saves": { "str": null, "dex": null, "con": null, "int": null, "wis": null, "cha": null },
+      "skills": "Percepção +7",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Exaustão, Petrificado",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 17",
+      "languages": "—",
+      "cr": "5",
+      "xp": 1800,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Chifrada",
+          "description": "Ataque Corpo a Corpo: +8, alcance 1,5 m. Acerto: 18 (2d12 + 5) de dano Perfurante. Se a górgona moveu pelo menos 6 m em linha reta até o alvo, o alvo Grande ou menor fica Caído.",
+          "recharge": ""
+        },
+        {
+          "name": "Sopro Petrificante",
+          "description": "Cone de 9 m. Teste de Constituição CD 15. Primeira falha: Contido (começa a petrificar) e repete o teste ao final do próximo turno; segunda falha: Petrificado.",
+          "recharge": "Recarrega 5–6"
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Atropelar",
+          "description": "Ataque Corpo a Corpo: +8, alcance 1,5 m, alvo Caído. Acerto: 16 (2d10 + 5) de dano Contundente.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Um touro blindado com placas de ferro sombrio que exala nuvens esverdeadas petrificantes. Na edição 2024, atua como Constructo.",
+      "tags": ["petrificacao", "blindado", "construto"]
+    },
+    {
+      "id": "srd55-dragao-vermelho-adulto",
+      "name": "Dragão Vermelho Adulto",
+      "size": "Enorme",
+      "type": "Dragão",
+      "subtype": "Cromático",
+      "alignment": "Caótico e Mau",
+      "habitat": "Colina, Montanha",
+      "treasure": "Qualquer",
+      "source": "SRD 5.2 / Base 2024",
+      "ac": 19,
+      "acNote": "",
+      "initiativeBonus": 12,
+      "hp": 256,
+      "hitDice": "19d12 + 133",
+      "speed": "12 m, Escalada 12 m, Voo 24 m",
+      "abilities": { "str": 27, "dex": 10, "con": 25, "int": 16, "wis": 13, "cha": 23 },
+      "saves": { "str": null, "dex": 6, "con": null, "int": null, "wis": 7, "cha": null },
+      "skills": "Percepção +13, Furtividade +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Fogo",
+      "conditionImmunities": "",
+      "senses": "Percepção às Cegas 18 m, Visão no Escuro 36 m; Percepção Passiva 23",
+      "languages": "Comum, Dracônico",
+      "cr": "17",
+      "xp": 18000,
+      "lairXp": 20000,
+      "proficiencyBonus": 6,
+      "traits": [
+        {
+          "name": "Resistência Lendária (3/Dia, ou 4/Dia no Covil)",
+          "description": "Se o dragão falhar em um teste de resistência, pode escolher ser bem-sucedido."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiataque",
+          "description": "O dragão realiza três ataques de Rasgar. Ele pode substituir um deles por um uso de Feitiçaria (Comando ou Bola de Fogo em versão dracônica).",
+          "recharge": ""
+        },
+        {
+          "name": "Rasgar",
+          "description": "Ataque Corpo a Corpo: +14, alcance 3 m. Acerto: 17 (2d8 + 8) de dano Cortante mais 7 (2d6) de dano de Fogo.",
+          "recharge": ""
+        },
+        {
+          "name": "Sopro de Fogo",
+          "description": "Cone de 18 m. Teste de Destreza CD 21. Falha: 59 (17d6) de dano de Fogo. Sucesso: metade do dano.",
+          "recharge": "Recarrega 5–6"
+        },
+        {
+          "name": "Conjuração",
+          "description": "O dragão conjura uma das magias a seguir sem componentes materiais (CD 20): Comando (nível 2), Detectar Magia, Raio Chamuscante (nível 3).",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 3,
+      "legendaryNote": "4 no Covil. Imediatamente após o turno de outra criatura, o dragão pode gastar 1 uso para executar uma ação abaixo. Ele recupera todos os usos no início de cada turno.",
+      "legendaryActions": [
+        {
+          "name": "Presença Comandante",
+          "description": "O dragão usa Conjuração para conjurar Comando (nível 2). Não pode usar novamente até o início de seu próximo turno.",
+          "recharge": "1 uso"
+        },
+        {
+          "name": "Golpe Ardente",
+          "description": "O dragão move-se até metade de seu deslocamento e faz um ataque de Rasgar.",
+          "recharge": "1 uso"
+        },
+        {
+          "name": "Sopro Incandescente",
+          "description": "O dragão exala chamas em linha de 9 m (CD 21 Destreza): 17 (5d6) de dano de Fogo em falha.",
+          "recharge": "1 uso"
+        }
+      ],
+      "lore": "Arrogante e territorial, o dragão vermelho estabelece covis em picos vulcânicos. Na revisão 2024, sua Iniciativa inclui proficiência dupla (+12, passivo 22) e oferece XP extra em covil.",
+      "tags": ["chefe", "lendario", "fogo", "dragao"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Bestiário 5.5",
+  "description": "Catálogo e criador de estatísticas de monstros para D&D 5.5 (2024) com busca rápida, suporte a JSON e pasta doc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

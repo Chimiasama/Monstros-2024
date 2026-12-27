@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Bestiário 5.5</string>
+    <string name="nav_bestiary">Bestiário</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_library">Acervo JSON</string>
+    <string name="search_placeholder">Buscar monstro, tipo, habitat…</string>
+    <string name="action_create_monster">Novo monstro</string>
+    <string name="action_import_json">Importar JSON</string>
+    <string name="action_export_json">Exportar JSON</string>
+    <string name="action_sync_assets">Ler pasta do app</string>
+    <string name="empty_bestiary_title">Nenhum monstro encontrado</string>
+    <string name="empty_bestiary_hint">Ajuste os filtros, crie uma ficha personalizada ou importe um arquivo JSON.</string>
+    <string name="empty_favorites_title">Sem favoritos ainda</string>
+    <string name="empty_favorites_hint">Toque no marcador em qualquer ficha para deixar seus monstros da sessão sempre à mão.</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_favorite">Favoritar</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_duplicate">Duplicar</string>
+    <string name="cd_delete">Excluir</string>
+    <string name="cd_share">Exportar JSON</string>
+    <string name="cd_clear_search">Limpar busca</string>
+    <string name="cd_filters">Filtros</string>
+    <string name="cd_hero_banner">Ilustração de um livro bestiário aberto com grifo, dragão e dado d20</string>
+    <string name="cd_empty_illustration">Ilustração de um grimório com lupa e pergaminho</string>
+</resources>
