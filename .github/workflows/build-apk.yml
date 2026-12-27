@@ -23,8 +23,9 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4.0.4
-        with:
-          packages: 'platforms;android-37 build-tools;37.0.0'
+
+      - name: Install Android API 37
+        run: sdkmanager --channel=3 "platforms;android-37" "build-tools;37.0.0"
 
       - name: Create temporary debug keystore
         run: |
