@@ -19,7 +19,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
-          cache: gradle
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6.5.0
+        with:
+          gradle-version: '9.3.1'
+          cache-provider: basic
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4.0.4
@@ -39,7 +44,7 @@ jobs:
             -dname "CN=Android Debug,O=Android,C=US"
 
       - name: Build APK
-        run: ./gradlew --no-daemon assembleDebug
+        run: gradle --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v7.0.2
