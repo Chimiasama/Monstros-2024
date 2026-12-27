@@ -85,6 +85,7 @@ class MonsterRepository(
                 var total = 0
 
                 val existingMap = dao.getAll().associateBy { it.id }
+                val activeAssetIds = mutableSetOf<String>()
 
                 files.forEach { fileName ->
                     val raw = context.assets.open("monsters/$fileName")
@@ -98,6 +99,7 @@ class MonsterRepository(
 
                     total += parsed.size
                     val toUpsert = parsed.mapNotNull { monster ->
+                        activeAssetIds.add(monster.id)
                         val existing = existingMap[monster.id]
                         when {
                             existing == null -> {
@@ -121,6 +123,11 @@ class MonsterRepository(
                         dao.upsertAll(toUpsert)
                     }
                 }
+
+                // Remove old unmodified compendium monsters that were removed from assets/monsters/
+                existingMap.values
+                    .filter { it.origin == MonsterOrigin.COMPENDIUM.name && !it.isModified && it.id !in activeAssetIds }
+                    .forEach { dao.deleteById(it.id) }
 
                 ImportSummary(
                     fileName = if (files.size == 1) files.first() else "${files.size} arquivos",
