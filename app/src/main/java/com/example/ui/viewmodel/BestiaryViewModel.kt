@@ -107,7 +107,24 @@ class BestiaryViewModel(
 
     val availableSources: StateFlow<List<String>> = allMonsters
         .map { list ->
-            list.map { it.source }.filter { it.isNotBlank() }.distinct().sorted()
+            list.map { it.source }.filter { it.isNotBlank() }.distinct()
+                .sortedWith(compareBy({ !it.equals("Monster Manual 2024", ignoreCase = true) }, { it.lowercase() }))
+        }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val availableSourcesWithCounts: StateFlow<List<Pair<String, Int>>> = allMonsters
+        .map { list ->
+            list.filter { it.source.isNotBlank() }
+                .groupingBy { it.source }
+                .eachCount()
+                .entries
+                .sortedWith(
+                    compareBy(
+                        { !it.key.equals("Monster Manual 2024", ignoreCase = true) },
+                        { it.key.lowercase() }
+                    )
+                )
+                .map { it.key to it.value }
         }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 

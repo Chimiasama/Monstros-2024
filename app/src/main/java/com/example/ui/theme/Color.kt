@@ -62,3 +62,48 @@ val StatAccentSuccessDark = Color(0xFF7FD1A0)
 val HeroOverlayScrimStart = Color(0xE61A1210)
 val HeroOverlayScrimMid = Color(0xAA1F1412)
 val HeroOverlayScrimEnd = Color(0x401D1412)
+
+// Source Book Badge Colors — Light Theme
+val BookMmBgLight = Color(0xFFF9E1DE)
+val BookMmFgLight = Color(0xFF7A1717)
+
+val BookFrBgLight = Color(0xFFE0E7FA)
+val BookFrFgLight = Color(0xFF1E3A8A)
+
+val BookEbBgLight = Color(0xFFFBE7D2)
+val BookEbFgLight = Color(0xFF8A3E0A)
+
+val BookAuBgLight = Color(0xFFEFE2F9)
+val BookAuFgLight = Color(0xFF5B2182)
+
+val BookAudBgLight = Color(0xFFD8EFEA)
+val BookAudFgLight = Color(0xFF0F564B)
+
+val BookAucBgLight = Color(0xFFE6EFDA)
+val BookAucFgLight = Color(0xFF335C1E)
+
+val BookOtherBgLight = Color(0xFFE4E9ED)
+val BookOtherFgLight = Color(0xFF334752)
+
+// Source Book Badge Colors — Dark Theme
+val BookMmBgDark = Color(0xFF5E1B1A)
+val BookMmFgDark = Color(0xFFFFD6D1)
+
+val BookFrBgDark = Color(0xFF1E2D5A)
+val BookFrFgDark = Color(0xFFC8D7FF)
+
+val BookEbBgDark = Color(0xFF5A2E11)
+val BookEbFgDark = Color(0xFFFFDAB9)
+
+val BookAuBgDark = Color(0xFF421F5E)
+val BookAuFgDark = Color(0xFFEAD1FF)
+
+val BookAudBgDark = Color(0xFF12413A)
+val BookAudFgDark = Color(0xFFB3EFE4)
+
+val BookAucBgDark = Color(0xFF28421B)
+val BookAucFgDark = Color(0xFFCBEAB9)
+
+val BookOtherBgDark = Color(0xFF2D3941)
+val BookOtherFgDark = Color(0xFFD1DFE8)
+

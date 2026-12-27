@@ -55,6 +55,7 @@ import com.example.data.model.Dnd55Rules
 import com.example.data.model.Monster
 import com.example.data.model.MonsterOrigin
 import com.example.ui.theme.LocalBestiaryColors
+import com.example.ui.theme.LocalSourceBookPalette
 
 @Composable
 fun BestiarySearchBar(
@@ -194,18 +195,27 @@ fun MonsterCard(
 
                     Spacer(modifier = Modifier.height(2.dp))
 
-                    Text(
-                        text = buildString {
-                            append(monster.size)
-                            append(" • ")
-                            append(monster.type)
-                            if (monster.subtype.isNotBlank()) append(" (${monster.subtype})")
-                        },
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = buildString {
+                                append(monster.size)
+                                append(" • ")
+                                append(monster.type)
+                                if (monster.subtype.isNotBlank()) append(" (${monster.subtype})")
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false)
+                        )
+                        if (compact) {
+                            SourceBookBadge(source = monster.source, showFullLabel = false)
+                        }
+                    }
 
                     if (!compact) {
                         Spacer(modifier = Modifier.height(10.dp))
@@ -272,24 +282,10 @@ fun MonsterCard(
                         }
                     }
 
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Outlined.AutoStories,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.size(13.dp)
-                        )
-                        Text(
-                            text = monster.source,
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                    }
+                    SourceBookBadge(
+                        source = monster.source,
+                        showFullLabel = true
+                    )
                 }
             }
         }
@@ -333,6 +329,40 @@ fun OriginBadge(origin: MonsterOrigin) {
         MonsterOrigin.CUSTOM -> MaterialTheme.colorScheme.primaryContainer to MaterialTheme.colorScheme.onPrimaryContainer
     }
     MiniBadge(text = origin.label, bg = bg, fg = fg)
+}
+
+@Composable
+fun SourceBookBadge(
+    source: String,
+    showFullLabel: Boolean = false,
+    modifier: Modifier = Modifier
+) {
+    val bookStyle = LocalSourceBookPalette.current.styleFor(source)
+    val label = if (showFullLabel) bookStyle.chipLabel else bookStyle.shortCode
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+        modifier = modifier
+            .clip(CircleShape)
+            .background(bookStyle.bg)
+            .padding(horizontal = if (showFullLabel) 8.dp else 6.dp, vertical = 3.dp)
+    ) {
+        if (showFullLabel) {
+            Icon(
+                imageVector = Icons.Outlined.AutoStories,
+                contentDescription = "Livro de origem: $source",
+                tint = bookStyle.fg,
+                modifier = Modifier.size(12.dp)
+            )
+        }
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+            color = bookStyle.fg,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+    }
 }
 
 @Composable

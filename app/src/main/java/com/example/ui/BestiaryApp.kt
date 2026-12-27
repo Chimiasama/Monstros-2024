@@ -111,6 +111,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
     val filters by viewModel.filters.collectAsStateWithLifecycle()
     val favoriteQuery by viewModel.favoriteQuery.collectAsStateWithLifecycle()
     val availableSources by viewModel.availableSources.collectAsStateWithLifecycle()
+    val sourceCounts by viewModel.availableSourcesWithCounts.collectAsStateWithLifecycle()
     val stats by viewModel.stats.collectAsStateWithLifecycle()
     val bundledFiles by viewModel.bundledFiles.collectAsStateWithLifecycle()
     val isBusy by viewModel.isBusy.collectAsStateWithLifecycle()
@@ -256,6 +257,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 stats = stats,
                                 filters = filters,
                                 availableSources = availableSources,
+                                sourceCounts = sourceCounts,
                                 compactCards = compactCards,
                                 onQueryChange = viewModel::updateSearchQuery,
                                 onTypeSelected = viewModel::setTypeFilter,

@@ -75,6 +75,7 @@ import com.example.data.model.MonsterFeature
 import com.example.ui.components.MiniBadge
 import com.example.ui.components.OriginBadge
 import com.example.ui.components.SectionHeader
+import com.example.ui.components.SourceBookBadge
 import com.example.ui.theme.LocalBestiaryColors
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
@@ -269,7 +270,16 @@ fun MonsterDetailScreen(
                                     )
                                 }
                                 Spacer(modifier = Modifier.width(8.dp))
-                                OriginBadge(origin = monster.origin)
+                                Column(
+                                    horizontalAlignment = Alignment.End,
+                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    OriginBadge(origin = monster.origin)
+                                    SourceBookBadge(
+                                        source = monster.source,
+                                        showFullLabel = true
+                                    )
+                                }
                             }
 
                             HorizontalDivider(

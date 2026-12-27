@@ -79,9 +79,11 @@ import com.example.data.model.MonsterOrigin
 import com.example.ui.components.BestiarySearchBar
 import com.example.ui.components.EmptyStatePanel
 import com.example.ui.components.MonsterCard
+import androidx.compose.material.icons.outlined.AutoStories
 import com.example.ui.theme.HeroOverlayScrimEnd
 import com.example.ui.theme.HeroOverlayScrimMid
 import com.example.ui.theme.HeroOverlayScrimStart
+import com.example.ui.theme.LocalSourceBookPalette
 import com.example.ui.viewmodel.CrTierFilter
 import com.example.ui.viewmodel.LibraryStats
 import com.example.ui.viewmodel.MonsterFilterState
@@ -94,6 +96,7 @@ fun BestiaryListScreen(
     stats: LibraryStats,
     filters: MonsterFilterState,
     availableSources: List<String>,
+    sourceCounts: List<Pair<String, Int>>,
     compactCards: Boolean,
     onQueryChange: (String) -> Unit,
     onTypeSelected: (String?) -> Unit,
@@ -178,6 +181,76 @@ fun BestiaryListScreen(
                             }
                         }
                     )
+                }
+            }
+
+            // Prominent Source-Book separation chips with live counts
+            if (sourceCounts.isNotEmpty()) {
+                item(key = "quick_source_chips") {
+                    val bookPalette = LocalSourceBookPalette.current
+                    LazyRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("source_chips_row")
+                    ) {
+                        item(key = "source_all") {
+                            val allSelected = filters.selectedSource == null
+                            FilterChip(
+                                selected = allSelected,
+                                onClick = {
+                                    filters.selectedSource?.let { onSourceSelected(it) }
+                                },
+                                leadingIcon = {
+                                    Icon(
+                                        imageVector = Icons.Outlined.AutoStories,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(16.dp)
+                                    )
+                                },
+                                label = {
+                                    Text(
+                                        text = "Todos (${stats.total})",
+                                        style = MaterialTheme.typography.labelLarge
+                                    )
+                                },
+                                colors = FilterChipDefaults.filterChipColors(
+                                    selectedContainerColor = MaterialTheme.colorScheme.primary,
+                                    selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
+                                    selectedLeadingIconColor = MaterialTheme.colorScheme.onPrimary
+                                ),
+                                modifier = Modifier.testTag("source_chip_all")
+                            )
+                        }
+                        items(sourceCounts, key = { it.first }) { (sourceName, count) ->
+                            val selected = filters.selectedSource == sourceName
+                            val bookStyle = bookPalette.styleFor(sourceName)
+                            FilterChip(
+                                selected = selected,
+                                onClick = { onSourceSelected(sourceName) },
+                                label = {
+                                    Text(
+                                        text = "${bookStyle.chipLabel} ($count)",
+                                        style = MaterialTheme.typography.labelLarge
+                                    )
+                                },
+                                colors = FilterChipDefaults.filterChipColors(
+                                    containerColor = bookStyle.bg.copy(alpha = 0.55f),
+                                    labelColor = bookStyle.fg,
+                                    selectedContainerColor = bookStyle.bg,
+                                    selectedLabelColor = bookStyle.fg
+                                ),
+                                border = FilterChipDefaults.filterChipBorder(
+                                    enabled = true,
+                                    selected = selected,
+                                    borderColor = bookStyle.fg.copy(alpha = 0.2f),
+                                    selectedBorderColor = bookStyle.fg.copy(alpha = 0.75f),
+                                    selectedBorderWidth = 1.5.dp
+                                ),
+                                modifier = Modifier.testTag("source_chip_${Dnd55Rules.slugify(sourceName)}")
+                            )
+                        }
+                    }
                 }
             }
 
@@ -370,6 +443,7 @@ fun BestiaryListScreen(
         FilterBottomSheet(
             filters = filters,
             availableSources = availableSources,
+            sourceCounts = sourceCounts,
             onTypeSelected = onTypeSelected,
             onSizeSelected = onSizeSelected,
             onSourceSelected = onSourceSelected,
@@ -460,6 +534,7 @@ private fun BestiaryHeroHeader(
 private fun FilterBottomSheet(
     filters: MonsterFilterState,
     availableSources: List<String>,
+    sourceCounts: List<Pair<String, Int>>,
     onTypeSelected: (String?) -> Unit,
     onSizeSelected: (String?) -> Unit,
     onSourceSelected: (String?) -> Unit,
@@ -584,15 +659,35 @@ private fun FilterBottomSheet(
             if (availableSources.isNotEmpty()) {
                 HorizontalDivider()
                 FilterGroupTitle("Livro / Fonte")
+                val bookPalette = LocalSourceBookPalette.current
+                val countLookup = remember(sourceCounts) { sourceCounts.toMap() }
                 FlowRow(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     availableSources.forEach { source ->
+                        val bookStyle = bookPalette.styleFor(source)
+                        val count = countLookup[source]
+                        val selected = filters.selectedSource == source
                         FilterChip(
-                            selected = filters.selectedSource == source,
+                            selected = selected,
                             onClick = { onSourceSelected(source) },
-                            label = { Text(source) }
+                            label = {
+                                Text(
+                                    text = if (count != null) "${bookStyle.chipLabel} ($count)" else source
+                                )
+                            },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = bookStyle.bg,
+                                selectedLabelColor = bookStyle.fg
+                            ),
+                            border = FilterChipDefaults.filterChipBorder(
+                                enabled = true,
+                                selected = selected,
+                                borderColor = bookStyle.fg.copy(alpha = 0.25f),
+                                selectedBorderColor = bookStyle.fg.copy(alpha = 0.75f),
+                                selectedBorderWidth = 1.5.dp
+                            )
                         )
                     }
                 }

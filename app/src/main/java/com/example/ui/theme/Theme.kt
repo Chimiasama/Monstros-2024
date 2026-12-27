@@ -113,6 +113,73 @@ private val DarkBestiaryColors = BestiaryColors(
 
 val LocalBestiaryColors = staticCompositionLocalOf { LightBestiaryColors }
 
+@Immutable
+data class SourceBookStyle(
+    val shortCode: String,
+    val chipLabel: String,
+    val bg: Color,
+    val fg: Color
+)
+
+@Immutable
+data class SourceBookPalette(
+    val mm24: SourceBookStyle,
+    val frFaerun: SourceBookStyle,
+    val eberron: SourceBookStyle,
+    val arcanaUnleashed: SourceBookStyle,
+    val arcanaDeadfall: SourceBookStyle,
+    val arcanaCompendium: SourceBookStyle,
+    val fallbackBg: Color,
+    val fallbackFg: Color
+) {
+    fun styleFor(source: String): SourceBookStyle {
+        val norm = source.trim().lowercase()
+        return when {
+            norm.contains("monster manual") -> mm24
+            norm.contains("faer") || norm.contains("adventures in") -> frFaerun
+            norm.contains("eberron") -> eberron
+            norm.contains("deadfall") -> arcanaDeadfall
+            norm.contains("compendium") -> arcanaCompendium
+            norm.contains("arcana unleashed") -> arcanaUnleashed
+            else -> SourceBookStyle(
+                shortCode = source.trim()
+                    .split(Regex("\\s+"))
+                    .filter { it.isNotBlank() }
+                    .take(2)
+                    .joinToString("") { it.first().uppercase() }
+                    .ifBlank { "HB" },
+                chipLabel = source.ifBlank { "Homebrew" },
+                bg = fallbackBg,
+                fg = fallbackFg
+            )
+        }
+    }
+}
+
+private val LightSourceBookPalette = SourceBookPalette(
+    mm24 = SourceBookStyle("MM24", "MM 2024", BookMmBgLight, BookMmFgLight),
+    frFaerun = SourceBookStyle("FR:AF", "FR: Faerûn", BookFrBgLight, BookFrFgLight),
+    eberron = SourceBookStyle("EB:FA", "Eberron", BookEbBgLight, BookEbFgLight),
+    arcanaUnleashed = SourceBookStyle("AU", "Arcana Unl.", BookAuBgLight, BookAuFgLight),
+    arcanaDeadfall = SourceBookStyle("AU:D", "Deadfall", BookAudBgLight, BookAudFgLight),
+    arcanaCompendium = SourceBookStyle("AU:C", "AU Comp. (HB)", BookAucBgLight, BookAucFgLight),
+    fallbackBg = BookOtherBgLight,
+    fallbackFg = BookOtherFgLight
+)
+
+private val DarkSourceBookPalette = SourceBookPalette(
+    mm24 = SourceBookStyle("MM24", "MM 2024", BookMmBgDark, BookMmFgDark),
+    frFaerun = SourceBookStyle("FR:AF", "FR: Faerûn", BookFrBgDark, BookFrFgDark),
+    eberron = SourceBookStyle("EB:FA", "Eberron", BookEbBgDark, BookEbFgDark),
+    arcanaUnleashed = SourceBookStyle("AU", "Arcana Unl.", BookAuBgDark, BookAuFgDark),
+    arcanaDeadfall = SourceBookStyle("AU:D", "Deadfall", BookAudBgDark, BookAudFgDark),
+    arcanaCompendium = SourceBookStyle("AU:C", "AU Comp. (HB)", BookAucBgDark, BookAucFgDark),
+    fallbackBg = BookOtherBgDark,
+    fallbackFg = BookOtherFgDark
+)
+
+val LocalSourceBookPalette = staticCompositionLocalOf { LightSourceBookPalette }
+
 @Composable
 fun BestiaryTheme(
     themeMode: ThemeMode = ThemeMode.SYSTEM,
@@ -125,8 +192,12 @@ fun BestiaryTheme(
     }
     val colorScheme = if (isDark) DarkColorScheme else LightColorScheme
     val extraColors = if (isDark) DarkBestiaryColors else LightBestiaryColors
+    val bookPalette = if (isDark) DarkSourceBookPalette else LightSourceBookPalette
 
-    CompositionLocalProvider(LocalBestiaryColors provides extraColors) {
+    CompositionLocalProvider(
+        LocalBestiaryColors provides extraColors,
+        LocalSourceBookPalette provides bookPalette
+    ) {
         MaterialTheme(
             colorScheme = colorScheme,
             typography = AppTypography,
@@ -135,3 +206,4 @@ fun BestiaryTheme(
         )
     }
 }
+
