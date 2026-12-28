@@ -1,6 +1,7 @@
 package com.example.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -30,9 +31,12 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Close
+import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.FilterList
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.SortByAlpha
+import androidx.compose.material.icons.outlined.UnfoldLess
+import androidx.compose.material.icons.outlined.UnfoldMore
 import androidx.compose.material.icons.outlined.ViewAgenda
 import androidx.compose.material.icons.outlined.ViewStream
 import androidx.compose.material3.Badge
@@ -58,10 +62,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
@@ -83,11 +90,13 @@ import androidx.compose.material.icons.outlined.AutoStories
 import com.example.ui.theme.HeroOverlayScrimEnd
 import com.example.ui.theme.HeroOverlayScrimMid
 import com.example.ui.theme.HeroOverlayScrimStart
+import com.example.ui.theme.LocalBestiaryColors
 import com.example.ui.theme.LocalSourceBookPalette
 import com.example.ui.viewmodel.CrTierFilter
 import com.example.ui.viewmodel.LibraryStats
 import com.example.ui.viewmodel.MonsterFilterState
 import com.example.ui.viewmodel.SortOrder
+import java.text.Normalizer
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
@@ -114,6 +123,24 @@ fun BestiaryListScreen(
 ) {
     var showFilterSheet by remember { mutableStateOf(false) }
     var showSortMenu by remember { mutableStateOf(false) }
+
+    val useLetterGrouping = filters.sortOrder == SortOrder.NAME_ASC
+    val groupedByLetter = remember(monsters) {
+        monsters.groupBy { monsterInitialLetter(it.name) }
+            .toSortedMap(compareBy({ it == "#" }, { it }))
+    }
+    val stringSetSaver = remember {
+        listSaver<Set<String>, String>(
+            save = { it.toList() },
+            restore = { it.toSet() }
+        )
+    }
+    var expandedLetters by rememberSaveable(stateSaver = stringSetSaver) {
+        mutableStateOf(emptySet())
+    }
+    val forceExpandAll = filters.query.isNotBlank()
+    val allExpanded = groupedByLetter.isNotEmpty() &&
+        groupedByLetter.keys.all { it in expandedLetters }
 
     Box(
         modifier = modifier
@@ -378,6 +405,24 @@ fun BestiaryListScreen(
                                 }
                             }
                         }
+                        if (useLetterGrouping && groupedByLetter.isNotEmpty() && !forceExpandAll) {
+                            IconButton(
+                                onClick = {
+                                    expandedLetters = if (allExpanded) {
+                                        emptySet()
+                                    } else {
+                                        groupedByLetter.keys.toSet()
+                                    }
+                                },
+                                modifier = Modifier.testTag("toggle_expand_all_button")
+                            ) {
+                                Icon(
+                                    imageVector = if (allExpanded) Icons.Outlined.UnfoldLess else Icons.Outlined.UnfoldMore,
+                                    contentDescription = if (allExpanded) "Recolher todas as letras" else "Expandir todas as letras",
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
                         IconButton(
                             onClick = { onCompactCardsChange(!compactCards) },
                             modifier = Modifier.testTag("toggle_compact_catalog_button")
@@ -407,6 +452,38 @@ fun BestiaryListScreen(
                         else stringResource(R.string.action_create_monster),
                         onAction = if (hasSearchOrFilter) onClearFilters else onCreateMonster
                     )
+                }
+            } else if (useLetterGrouping) {
+                groupedByLetter.forEach { (letter, groupMonsters) ->
+                    val isExpanded = forceExpandAll || letter in expandedLetters
+                    item(key = "letter_header_$letter") {
+                        LetterAccordionHeader(
+                            letter = letter,
+                            count = groupMonsters.size,
+                            expanded = isExpanded,
+                            onClick = {
+                                expandedLetters = if (letter in expandedLetters) {
+                                    expandedLetters - letter
+                                } else {
+                                    expandedLetters + letter
+                                }
+                            },
+                            modifier = Modifier.animateItem()
+                        )
+                    }
+                    if (isExpanded) {
+                        items(groupMonsters, key = { it.id }) { monster ->
+                            MonsterCard(
+                                monster = monster,
+                                compact = compactCards,
+                                onClick = { onMonsterClick(monster.id) },
+                                onToggleFavorite = { onToggleFavorite(monster) },
+                                modifier = Modifier
+                                    .padding(start = 10.dp)
+                                    .animateItem()
+                            )
+                        }
+                    }
                 }
             } else {
                 items(monsters, key = { it.id }) { monster ->
@@ -734,3 +811,102 @@ private fun ActiveFilterPill(
         }
     )
 }
+
+@Composable
+private fun LetterAccordionHeader(
+    letter: String,
+    count: Int,
+    expanded: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val bestiaryColors = LocalBestiaryColors.current
+    val rotation by animateFloatAsState(
+        targetValue = if (expanded) 180f else 0f,
+        label = "letter_chevron_rotation"
+    )
+    val countLabel = if (count == 1) "1 criatura" else "$count criaturas"
+
+    Surface(
+        shape = RoundedCornerShape(14.dp),
+        color = if (expanded) {
+            MaterialTheme.colorScheme.surfaceContainerHigh
+        } else {
+            MaterialTheme.colorScheme.surfaceContainerLow
+        },
+        border = BorderStroke(
+            width = if (expanded) 1.25.dp else 1.dp,
+            color = if (expanded) {
+                bestiaryColors.statRule.copy(alpha = 0.5f)
+            } else {
+                MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.8f)
+            }
+        ),
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(14.dp))
+            .clickable(onClick = onClick)
+            .testTag("letter_group_$letter")
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 10.dp)
+        ) {
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier
+                    .size(40.dp)
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(
+                        if (expanded) MaterialTheme.colorScheme.primary
+                        else MaterialTheme.colorScheme.primaryContainer
+                    )
+            ) {
+                Text(
+                    text = letter,
+                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
+                    color = if (expanded) MaterialTheme.colorScheme.onPrimary
+                    else MaterialTheme.colorScheme.onPrimaryContainer
+                )
+            }
+
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = if (letter == "#") "Outros" else "Letra $letter",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+                Text(
+                    text = countLabel,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            Icon(
+                imageVector = Icons.Outlined.ExpandMore,
+                contentDescription = if (expanded) "Recolher letra $letter" else "Expandir letra $letter",
+                tint = if (expanded) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier
+                    .size(24.dp)
+                    .rotate(rotation)
+            )
+        }
+    }
+}
+
+private val DIACRITICS_REGEX = Regex("\\p{InCombiningDiacriticalMarks}+")
+
+private fun monsterInitialLetter(name: String): String {
+    val trimmed = name.trim()
+    if (trimmed.isEmpty()) return "#"
+    val normalized = Normalizer.normalize(trimmed.substring(0, 1), Normalizer.Form.NFD)
+        .replace(DIACRITICS_REGEX, "")
+        .uppercase()
+    val ch = normalized.firstOrNull() ?: '#'
+    return if (ch in 'A'..'Z') ch.toString() else "#"
+}
+
