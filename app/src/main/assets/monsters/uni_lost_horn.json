@@ -74,7 +74,8 @@
       "tags": [
         "Fada",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-blink-dog"
     },
     {
       "id": "uni-bugbear-warrior",
@@ -147,7 +148,8 @@
       "tags": [
         "Fada",
         "ND 1"
-      ]
+      ],
+      "imageAsset": "mm24-bugbear-warrior"
     },
     {
       "id": "uni-bullywug-bog-sage",
@@ -310,7 +312,8 @@
       "tags": [
         "Fada",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-bullywug-warrior"
     },
     {
       "id": "uni-mage",
@@ -398,7 +401,8 @@
       "tags": [
         "Humanoide",
         "ND 6"
-      ]
+      ],
+      "imageAsset": "mm24-mage"
     },
     {
       "id": "uni-sprite",
@@ -475,7 +479,8 @@
       "tags": [
         "Fada",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-sprite"
     },
     {
       "id": "uni-warhorse",
@@ -537,7 +542,8 @@
       "tags": [
         "Besta",
         "ND 1/2"
-      ]
+      ],
+      "imageAsset": "mm24-warhorse"
     },
     {
       "id": "uni-worg",
@@ -604,7 +610,8 @@
       "tags": [
         "Fada",
         "ND 1/2"
-      ]
+      ],
+      "imageAsset": "mm24-worg"
     }
   ]
 }

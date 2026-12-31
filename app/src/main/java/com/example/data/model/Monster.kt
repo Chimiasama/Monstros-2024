@@ -80,6 +80,8 @@ data class Monster(
     val legendaryActions: List<MonsterFeature> = emptyList(),
     val lore: String = "",
     val tags: List<String> = emptyList(),
+    val imageAsset: String? = null,
+    val imageUri: String? = null,
     val origin: MonsterOrigin = MonsterOrigin.CUSTOM,
     val isFavorite: Boolean = false,
     val isModified: Boolean = false,

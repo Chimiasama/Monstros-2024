@@ -20,19 +20,24 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.outlined.BookmarkBorder
+import androidx.compose.material.icons.outlined.Circle
 import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Download
 import androidx.compose.material.icons.outlined.Edit
+import androidx.compose.material.icons.outlined.Fullscreen
 import androidx.compose.material.icons.outlined.MoreVert
+import androidx.compose.material.icons.outlined.PictureAsPdf
 import androidx.compose.material.icons.outlined.RestartAlt
 import androidx.compose.material.icons.outlined.Share
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -58,6 +63,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -72,11 +78,16 @@ import com.example.R
 import com.example.data.model.Dnd55Rules
 import com.example.data.model.Monster
 import com.example.data.model.MonsterFeature
+import com.example.ui.components.AcShieldBadge
+import com.example.ui.components.CrMedallion
+import com.example.ui.components.CreatureArtView
 import com.example.ui.components.MiniBadge
 import com.example.ui.components.OriginBadge
+import com.example.ui.components.PlayerArtLightbox
 import com.example.ui.components.SectionHeader
 import com.example.ui.components.SourceBookBadge
 import com.example.ui.theme.LocalBestiaryColors
+import com.example.ui.theme.LocalStatMonoStyle
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
@@ -89,10 +100,14 @@ fun MonsterDetailScreen(
     onDelete: (Monster) -> Unit,
     onCopyJson: (Monster) -> Unit,
     onExportJsonFile: (Monster) -> Unit,
+    onExportPdf: (Monster) -> Unit,
+    showPlayerArtName: Boolean,
+    onShowPlayerArtNameChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier
 ) {
     var showMenu by remember { mutableStateOf(false) }
     var showDeleteDialog by remember { mutableStateOf(false) }
+    var showLightbox by remember { mutableStateOf(false) }
 
     Scaffold(
         topBar = {
@@ -152,6 +167,14 @@ fun MonsterDetailScreen(
                                 onDismissRequest = { showMenu = false }
                             ) {
                                 DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.action_export_pdf)) },
+                                    leadingIcon = { Icon(Icons.Outlined.PictureAsPdf, null) },
+                                    onClick = {
+                                        showMenu = false
+                                        onExportPdf(monster)
+                                    }
+                                )
+                                DropdownMenuItem(
                                     text = { Text("Duplicar ficha") },
                                     leadingIcon = { Icon(Icons.Outlined.ContentCopy, null) },
                                     onClick = {
@@ -200,11 +223,11 @@ fun MonsterDetailScreen(
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.background
+                    containerColor = Color.Transparent
                 )
             )
         },
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         modifier = modifier
     ) { innerPadding ->
         if (monster == null) {
@@ -238,6 +261,54 @@ fun MonsterDetailScreen(
                     .align(Alignment.TopCenter)
                     .testTag("monster_detail_scroll")
             ) {
+                // Artwork hero banner with "Mostrar aos Jogadores" lightbox action
+                item(key = "artwork") {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .aspectRatio(16f / 9f)
+                            .clip(RoundedCornerShape(18.dp))
+                    ) {
+                        CreatureArtView(
+                            monster = monster,
+                            showTypeCaption = true,
+                            onClick = { showLightbox = true },
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .testTag("detail_artwork_banner")
+                        )
+                        Surface(
+                            shape = CircleShape,
+                            color = Color(0xB80E0E12),
+                            border = BorderStroke(1.dp, Color(0x55FFFFFF)),
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .padding(10.dp)
+                                .clip(CircleShape)
+                                .clickable { showLightbox = true }
+                                .testTag("show_players_button")
+                        ) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(5.dp),
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Outlined.Fullscreen,
+                                    contentDescription = null,
+                                    tint = Color(0xFFF6F1E9),
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Text(
+                                    text = stringResource(R.string.action_show_players),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = Color(0xFFF6F1E9)
+                                )
+                            }
+                        }
+                    }
+                }
+
                 // Header card framed like 2024 Monster Manual stat block
                 item(key = "header") {
                     Surface(
@@ -268,18 +339,20 @@ fun MonsterDetailScreen(
                                         style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
+                                    Spacer(modifier = Modifier.height(6.dp))
+                                    Row(
+                                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        OriginBadge(origin = monster.origin)
+                                        SourceBookBadge(
+                                            source = monster.source,
+                                            showFullLabel = true
+                                        )
+                                    }
                                 }
                                 Spacer(modifier = Modifier.width(8.dp))
-                                Column(
-                                    horizontalAlignment = Alignment.End,
-                                    verticalArrangement = Arrangement.spacedBy(4.dp)
-                                ) {
-                                    OriginBadge(origin = monster.origin)
-                                    SourceBookBadge(
-                                        source = monster.source,
-                                        showFullLabel = true
-                                    )
-                                }
+                                CrMedallion(cr = monster.cr, size = 54.dp)
                             }
 
                             HorizontalDivider(
@@ -287,16 +360,16 @@ fun MonsterDetailScreen(
                                 color = bestiaryColors.statRule
                             )
 
-                            // Core 2024 Combat Strip
+                            // Core 2024 Combat Strip with heraldic AC shield
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalAlignment = Alignment.CenterVertically
                             ) {
-                                CoreStatBox(
-                                    label = "CA",
-                                    value = monster.ac.toString(),
-                                    sub = monster.acNote.ifBlank { null },
-                                    modifier = Modifier.weight(1f)
+                                AcShieldBadge(
+                                    ac = monster.ac,
+                                    acNote = monster.acNote.ifBlank { null },
+                                    modifier = Modifier.weight(0.95f)
                                 )
                                 CoreStatBox(
                                     label = "Iniciativa",
@@ -489,11 +562,12 @@ fun MonsterDetailScreen(
                                                         spentLegendary = if (index < spentLegendary) index else index + 1
                                                     }
                                             ) {
-                                                Text(
-                                                    text = if (isSpent) "○" else "✦",
-                                                    style = MaterialTheme.typography.labelMedium,
-                                                    color = if (isSpent) MaterialTheme.colorScheme.onSurfaceVariant
-                                                    else MaterialTheme.colorScheme.onSecondary
+                                                Icon(
+                                                    imageVector = if (isSpent) Icons.Outlined.Circle else Icons.Rounded.AutoAwesome,
+                                                    contentDescription = if (isSpent) "Uso lendário gasto" else "Uso lendário disponível",
+                                                    tint = if (isSpent) MaterialTheme.colorScheme.onSurfaceVariant
+                                                    else MaterialTheme.colorScheme.onSecondary,
+                                                    modifier = Modifier.size(16.dp)
                                                 )
                                             }
                                         }
@@ -577,6 +651,15 @@ fun MonsterDetailScreen(
             }
         )
     }
+
+    if (showLightbox && monster != null) {
+        PlayerArtLightbox(
+            monster = monster,
+            initialShowName = showPlayerArtName,
+            onShowNameChange = onShowPlayerArtNameChange,
+            onDismiss = { showLightbox = false }
+        )
+    }
 }
 
 @Composable
@@ -607,7 +690,10 @@ private fun CoreStatBox(
             )
             Text(
                 text = value,
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
+                style = LocalStatMonoStyle.current.copy(
+                    fontSize = MaterialTheme.typography.headlineSmall.fontSize,
+                    fontWeight = FontWeight.Bold
+                ),
                 color = if (highlight) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
             )
             if (!sub.isNullOrBlank()) {
@@ -754,19 +840,26 @@ private fun AbilityScoreTable2024(monster: Monster) {
                             )
                             Text(
                                 text = row.score.toString(),
-                                style = MaterialTheme.typography.bodyMedium,
+                                style = LocalStatMonoStyle.current.copy(
+                                    fontSize = MaterialTheme.typography.bodyMedium.fontSize,
+                                    fontWeight = FontWeight.Normal
+                                ),
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
                             )
                             Text(
                                 text = Dnd55Rules.formatSigned(row.mod),
-                                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                style = LocalStatMonoStyle.current.copy(
+                                    fontSize = MaterialTheme.typography.bodyMedium.fontSize,
+                                    fontWeight = FontWeight.SemiBold
+                                ),
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
                             )
                             Text(
                                 text = Dnd55Rules.formatSigned(saveValue),
-                                style = MaterialTheme.typography.bodyMedium.copy(
+                                style = LocalStatMonoStyle.current.copy(
+                                    fontSize = MaterialTheme.typography.bodyMedium.fontSize,
                                     fontWeight = if (hasProf) FontWeight.Bold else FontWeight.Normal
                                 ),
                                 color = if (hasProf) colors.statHeaderText else MaterialTheme.colorScheme.onSurface,

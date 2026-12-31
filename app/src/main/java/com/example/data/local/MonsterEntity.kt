@@ -71,7 +71,9 @@ data class MonsterEntity(
     val origin: String,
     val isFavorite: Boolean,
     val isModified: Boolean,
-    val updatedAt: Long
+    val updatedAt: Long,
+    val imageAsset: String? = null,
+    val imageUri: String? = null
 )
 
 fun MonsterEntity.toDomain(codec: MonsterJsonCodec): Monster = Monster(
@@ -115,7 +117,9 @@ fun MonsterEntity.toDomain(codec: MonsterJsonCodec): Monster = Monster(
     origin = MonsterOrigin.entries.firstOrNull { it.name == origin } ?: MonsterOrigin.CUSTOM,
     isFavorite = isFavorite,
     isModified = isModified,
-    updatedAt = updatedAt
+    updatedAt = updatedAt,
+    imageAsset = imageAsset,
+    imageUri = imageUri
 )
 
 fun Monster.toEntity(codec: MonsterJsonCodec): MonsterEntity = MonsterEntity(
@@ -170,5 +174,7 @@ fun Monster.toEntity(codec: MonsterJsonCodec): MonsterEntity = MonsterEntity(
     origin = origin.name,
     isFavorite = isFavorite,
     isModified = isModified,
-    updatedAt = updatedAt
+    updatedAt = updatedAt,
+    imageAsset = imageAsset,
+    imageUri = imageUri
 )

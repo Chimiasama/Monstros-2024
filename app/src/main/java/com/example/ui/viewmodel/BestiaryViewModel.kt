@@ -5,8 +5,11 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.example.data.AppContainer
 import com.example.data.local.ThemeMode
+import com.example.data.local.UserPreferences
 import com.example.data.model.Monster
 import com.example.data.model.MonsterOrigin
+import com.example.ui.theme.BestiaryPalettes
+import com.example.ui.theme.BestiaryThemePalette
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
@@ -88,6 +91,19 @@ class BestiaryViewModel(
 
     val themeMode: StateFlow<ThemeMode> = preferences.themeMode
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), ThemeMode.SYSTEM)
+
+    val paletteId: StateFlow<String> = preferences.paletteId
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), UserPreferences.DEFAULT_PALETTE_ID)
+
+    val themePalette: StateFlow<BestiaryThemePalette> = paletteId
+        .map { BestiaryPalettes.findById(it) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), BestiaryPalettes.TOMO_CLASSICO)
+
+    val pdfThemeId: StateFlow<String?> = preferences.pdfThemeId
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
+
+    val showPlayerArtName: StateFlow<Boolean> = preferences.showPlayerArtName
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), true)
 
     val compactCards: StateFlow<Boolean> = preferences.compactCards
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
@@ -264,6 +280,18 @@ class BestiaryViewModel(
 
     fun setThemeMode(mode: ThemeMode) {
         viewModelScope.launch { preferences.setThemeMode(mode) }
+    }
+
+    fun setPaletteId(id: String) {
+        viewModelScope.launch { preferences.setPaletteId(id) }
+    }
+
+    fun setPdfThemeId(id: String?) {
+        viewModelScope.launch { preferences.setPdfThemeId(id) }
+    }
+
+    fun setShowPlayerArtName(show: Boolean) {
+        viewModelScope.launch { preferences.setShowPlayerArtName(show) }
     }
 
     fun setCompactCards(compact: Boolean) {

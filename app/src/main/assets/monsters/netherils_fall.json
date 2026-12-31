@@ -417,7 +417,8 @@
       "tags": [
         "Aberração",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "fraf-phaerimm-hatchling"
     },
     {
       "id": "nf-phaerimm-scout",
@@ -601,7 +602,8 @@
       "tags": [
         "Aberração",
         "ND 8"
-      ]
+      ],
+      "imageAsset": "fraf-phaerimm-agent"
     },
     {
       "id": "nf-phaerimm-elder",

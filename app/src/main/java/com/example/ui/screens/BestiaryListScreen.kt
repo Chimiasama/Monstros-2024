@@ -33,6 +33,7 @@ import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.FilterList
+import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.SortByAlpha
 import androidx.compose.material.icons.outlined.UnfoldLess
@@ -119,6 +120,7 @@ fun BestiaryListScreen(
     onMonsterClick: (String) -> Unit,
     onToggleFavorite: (Monster) -> Unit,
     onCreateMonster: () -> Unit,
+    onOpenThemePicker: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var showFilterSheet by remember { mutableStateOf(false) }
@@ -145,7 +147,7 @@ fun BestiaryListScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
+            .background(Color.Transparent)
     ) {
         LazyColumn(
             contentPadding = PaddingValues(
@@ -166,7 +168,8 @@ fun BestiaryListScreen(
                 BestiaryHeroHeader(
                     totalCount = stats.total,
                     customCount = stats.custom,
-                    favoriteCount = stats.favorites
+                    favoriteCount = stats.favorites,
+                    onOpenThemePicker = onOpenThemePicker
                 )
             }
 
@@ -175,7 +178,7 @@ fun BestiaryListScreen(
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .background(MaterialTheme.colorScheme.background)
+                        .background(MaterialTheme.colorScheme.background.copy(alpha = 0.88f))
                         .padding(top = 4.dp, bottom = 6.dp)
                 ) {
                     BestiarySearchBar(
@@ -540,7 +543,8 @@ fun BestiaryListScreen(
 private fun BestiaryHeroHeader(
     totalCount: Int,
     customCount: Int,
-    favoriteCount: Int
+    favoriteCount: Int,
+    onOpenThemePicker: () -> Unit
 ) {
     val previewPainter = if (LocalInspectionMode.current) {
         painterResource(R.drawable.img_compendium_hero_1798394370385)
@@ -575,19 +579,39 @@ private fun BestiaryHeroHeader(
             verticalArrangement = Arrangement.SpaceBetween,
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = 20.dp, vertical = 16.dp)
+                .padding(horizontal = 20.dp, vertical = 14.dp)
         ) {
-            Surface(
-                shape = CircleShape,
-                color = Color(0xCC3D1815),
-                border = BorderStroke(1.dp, Color(0x80E0B166))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                Text(
-                    text = "D&D 5.5 • Edição 2024 • Offline",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = Color(0xFFF6DFB5),
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
-                )
+                Surface(
+                    shape = CircleShape,
+                    color = Color(0xCC3D1815),
+                    border = BorderStroke(1.dp, Color(0x80E0B166))
+                ) {
+                    Text(
+                        text = "D&D 5.5 • Edição 2024 • Offline",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = Color(0xFFF6DFB5),
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                    )
+                }
+                IconButton(
+                    onClick = onOpenThemePicker,
+                    modifier = Modifier
+                        .size(48.dp)
+                        .clip(CircleShape)
+                        .background(Color(0x66000000))
+                        .testTag("hero_theme_picker_button")
+                ) {
+                    Icon(
+                        imageVector = Icons.Outlined.Palette,
+                        contentDescription = stringResource(R.string.cd_open_themes),
+                        tint = Color(0xFFF6DFB5)
+                    )
+                }
             }
             Column {
                 Text(

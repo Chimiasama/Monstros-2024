@@ -22,4 +22,10 @@
     <string name="cd_filters">Filtros</string>
     <string name="cd_hero_banner">Ilustração de um livro bestiário aberto com grifo, dragão e dado d20</string>
     <string name="cd_empty_illustration">Ilustração de um grimório com lupa e pergaminho</string>
+    <string name="cd_open_themes">Escolher tema visual</string>
+    <string name="action_show_players">Mostrar aos jogadores</string>
+    <string name="action_export_pdf">Exportar PDF / Cartão</string>
+    <string name="action_export_session_pdf">Exportar PDF da Sessão</string>
+    <string name="action_pick_portrait">Selecionar retrato</string>
+    <string name="action_remove_portrait">Remover retrato</string>
 </resources>

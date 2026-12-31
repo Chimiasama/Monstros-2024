@@ -68,7 +68,8 @@
       "tags": [
         "Humanoide",
         "ND 1/8"
-      ]
+      ],
+      "imageAsset": "mm24-cultist"
     },
     {
       "id": "see-cultist-fanatic",
@@ -138,7 +139,8 @@
       "tags": [
         "Humanoide",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-cultist-fanatic"
     },
     {
       "id": "see-fire-elemental",
@@ -220,7 +222,8 @@
       "tags": [
         "Elemental",
         "ND 5"
-      ]
+      ],
+      "imageAsset": "mm24-fire-elemental"
     },
     {
       "id": "see-gray-ooze",
@@ -370,7 +373,8 @@
       "tags": [
         "Corruptor",
         "ND 4"
-      ]
+      ],
+      "imageAsset": "mm24-incubus"
     },
     {
       "id": "see-knight",
@@ -443,7 +447,8 @@
       "tags": [
         "Humanoide",
         "ND 3"
-      ]
+      ],
+      "imageAsset": "mm24-knight"
     },
     {
       "id": "see-ogre",
@@ -508,7 +513,8 @@
       "tags": [
         "Gigante",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-ogre"
     },
     {
       "id": "see-pirate",
@@ -575,7 +581,8 @@
       "tags": [
         "Humanoide",
         "ND 1"
-      ]
+      ],
+      "imageAsset": "mm24-pirate"
     },
     {
       "id": "see-pirate-captain",
@@ -654,7 +661,8 @@
       "tags": [
         "Humanoide",
         "ND 6"
-      ]
+      ],
+      "imageAsset": "mm24-pirate-captain"
     },
     {
       "id": "see-stone-golem",
@@ -742,7 +750,8 @@
       "tags": [
         "Constructo",
         "ND 10"
-      ]
+      ],
+      "imageAsset": "mm24-stone-golem"
     },
     {
       "id": "see-succubus",
@@ -831,7 +840,8 @@
       "tags": [
         "Corruptor",
         "ND 4"
-      ]
+      ],
+      "imageAsset": "mm24-succubus"
     },
     {
       "id": "see-tough-boss",
@@ -914,7 +924,8 @@
       "tags": [
         "Humanoide",
         "ND 4"
-      ]
+      ],
+      "imageAsset": "mm24-tough-boss"
     }
   ]
 }

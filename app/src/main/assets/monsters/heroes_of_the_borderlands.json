@@ -63,7 +63,8 @@
       "tags": [
         "Constructo",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-animated-flying-sword"
     },
     {
       "id": "hotb-bandit",
@@ -131,7 +132,8 @@
         "Humanoide",
         "ND 1/8",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-bandit"
     },
     {
       "id": "hotb-bugbear-warrior",
@@ -205,7 +207,8 @@
         "Fada",
         "ND 1",
         "Goblinoid"
-      ]
+      ],
+      "imageAsset": "mm24-bugbear-warrior"
     },
     {
       "id": "hotb-carrion-crawler",
@@ -283,7 +286,8 @@
       "tags": [
         "Monstruosidade",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-carrion-crawler"
     },
     {
       "id": "hotb-commoner",
@@ -352,7 +356,8 @@
         "Humanoide",
         "ND 0",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-commoner"
     },
     {
       "id": "hotb-copper-dragon-wyrmling",
@@ -420,7 +425,8 @@
         "Dragão",
         "ND 1",
         "Metallic"
-      ]
+      ],
+      "imageAsset": "mm24-copper-dragon-wyrmling"
     },
     {
       "id": "hotb-cultist",
@@ -483,7 +489,8 @@
         "Humanoide",
         "ND 1/8",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-cultist"
     },
     {
       "id": "hotb-curate",
@@ -644,7 +651,8 @@
       "tags": [
         "Gosma",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-gelatinous-cube"
     },
     {
       "id": "hotb-giant-centipede",
@@ -706,7 +714,8 @@
       "tags": [
         "Besta",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-giant-centipede"
     },
     {
       "id": "hotb-giant-fire-beetle",
@@ -774,7 +783,8 @@
       "tags": [
         "Besta",
         "ND 0"
-      ]
+      ],
+      "imageAsset": "mm24-giant-fire-beetle"
     },
     {
       "id": "hotb-giant-spider",
@@ -852,7 +862,8 @@
       "tags": [
         "Besta",
         "ND 1"
-      ]
+      ],
+      "imageAsset": "mm24-giant-spider"
     },
     {
       "id": "hotb-gnoll-warrior",
@@ -925,7 +936,8 @@
       "tags": [
         "Corruptor",
         "ND 1/2"
-      ]
+      ],
+      "imageAsset": "mm24-gnoll-warrior"
     },
     {
       "id": "hotb-goblin-warrior",
@@ -999,7 +1011,8 @@
         "Fada",
         "ND 1/4",
         "Goblinoid"
-      ]
+      ],
+      "imageAsset": "mm24-goblin-warrior"
     },
     {
       "id": "hotb-goblin-boss",
@@ -1084,7 +1097,8 @@
         "Fada",
         "ND 1",
         "Goblinoid"
-      ]
+      ],
+      "imageAsset": "mm24-goblin-boss"
     },
     {
       "id": "hotb-gray-ooze-glob",
@@ -1220,7 +1234,8 @@
         "Humanoide",
         "ND 1/8",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-guard"
     },
     {
       "id": "hotb-guard-captain",
@@ -1293,7 +1308,8 @@
         "Humanoide",
         "ND 4",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-guard-captain"
     },
     {
       "id": "hotb-hobgoblin-warrior",
@@ -1367,7 +1383,8 @@
         "Fada",
         "ND 1/2",
         "Goblinoid"
-      ]
+      ],
+      "imageAsset": "mm24-hobgoblin-warrior"
     },
     {
       "id": "hotb-ivlis",
@@ -1447,7 +1464,7 @@
       "name": "Jacko",
       "size": "Pequeno",
       "type": "Humanoide",
-      "subtype": "Halfl ing",
+      "subtype": "Halfling",
       "alignment": "Caótico e Neutro",
       "habitat": "",
       "treasure": "",
@@ -1599,7 +1616,8 @@
         "Humanoide",
         "ND 3",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-knight"
     },
     {
       "id": "hotb-kobold-warrior",
@@ -1672,7 +1690,8 @@
       "tags": [
         "Dragão",
         "ND 1/8"
-      ]
+      ],
+      "imageAsset": "mm24-kobold-warrior"
     },
     {
       "id": "hotb-kuo-toa-marauder",
@@ -1913,7 +1932,8 @@
       "tags": [
         "Monstruosidade",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-mimic"
     },
     {
       "id": "hotb-minotaur-of-baphomet",
@@ -1980,7 +2000,8 @@
       "tags": [
         "Monstruosidade",
         "ND 3"
-      ]
+      ],
+      "imageAsset": "mm24-minotaur-of-baphomet"
     },
     {
       "id": "hotb-narthus",
@@ -2122,7 +2143,8 @@
         "Humanoide",
         "ND 1/8",
         "ou Pequeno"
-      ]
+      ],
+      "imageAsset": "mm24-noble"
     },
     {
       "id": "hotb-nothic",
@@ -2200,7 +2222,8 @@
       "tags": [
         "Aberração",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-nothic"
     },
     {
       "id": "hotb-ogre",
@@ -2267,7 +2290,8 @@
       "tags": [
         "Gigante",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-ogre"
     },
     {
       "id": "hotb-ogre-zombie",
@@ -2335,7 +2359,8 @@
       "tags": [
         "Morto-vivo",
         "ND 2"
-      ]
+      ],
+      "imageAsset": "mm24-ogre-zombie"
     },
     {
       "id": "hotb-owlbear",
@@ -2402,7 +2427,8 @@
       "tags": [
         "Monstruosidade",
         "ND 3"
-      ]
+      ],
+      "imageAsset": "mm24-owlbear"
     },
     {
       "id": "hotb-pral",
@@ -2549,7 +2575,8 @@
         "Dragão",
         "ND 4",
         "Chromatic"
-      ]
+      ],
+      "imageAsset": "mm24-red-dragon-wyrmling"
     },
     {
       "id": "hotb-skeleton",
@@ -2616,7 +2643,8 @@
       "tags": [
         "Morto-vivo",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-skeleton"
     },
     {
       "id": "hotb-sprite-skirmisher",
@@ -2833,7 +2861,8 @@
       "tags": [
         "Monstruosidade",
         "ND 1/8"
-      ]
+      ],
+      "imageAsset": "mm24-stirge"
     },
     {
       "id": "hotb-vinx",
@@ -3057,7 +3086,8 @@
       "tags": [
         "Morto-vivo",
         "ND 1/4"
-      ]
+      ],
+      "imageAsset": "mm24-zombie"
     }
   ]
 }

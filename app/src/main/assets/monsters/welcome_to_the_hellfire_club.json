@@ -68,7 +68,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-ankheg"
     },
     {
       "id": "whc-barbed-devil",
@@ -151,7 +152,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-barbed-devil"
     },
     {
       "id": "whc-bearded-devil",
@@ -222,7 +224,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-bearded-devil"
     },
     {
       "id": "whc-cultist-of-demogorgon",
@@ -343,7 +346,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-commoner"
     },
     {
       "id": "whc-corrupted-rat",
@@ -1032,7 +1036,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-giant-spider"
     },
     {
       "id": "whc-gnoll-warrior",
@@ -1099,7 +1104,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-gnoll-warrior"
     },
     {
       "id": "whc-goblin-warrior",
@@ -1166,7 +1172,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-goblin-warrior"
     },
     {
       "id": "whc-guard",
@@ -1224,7 +1231,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-guard"
     },
     {
       "id": "whc-hell-hound",
@@ -1295,7 +1303,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-hell-hound"
     },
     {
       "id": "whc-imp-trickster",
@@ -1509,7 +1518,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-medusa"
     },
     {
       "id": "whc-myconid-adult",
@@ -1580,7 +1590,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-myconid-adult"
     },
     {
       "id": "whc-needle-blight",
@@ -1642,7 +1653,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-needle-blight"
     },
     {
       "id": "whc-rilly-june",
@@ -1766,7 +1778,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-scarecrow"
     },
     {
       "id": "whc-shadow",
@@ -1838,7 +1851,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-shadow"
     },
     {
       "id": "whc-shrieker-fungus",
@@ -1896,7 +1910,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-shrieker-fungus"
     },
     {
       "id": "whc-swarm-of-corrupted-rats",
@@ -2087,7 +2102,8 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [],
+      "imageAsset": "mm24-violet-fungus"
     }
   ]
 }

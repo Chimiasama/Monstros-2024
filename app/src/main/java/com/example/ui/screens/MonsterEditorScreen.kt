@@ -1,5 +1,10 @@
 package com.example.ui.screens
 
+import android.content.Context
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -20,6 +25,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.AddPhotoAlternate
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Remove
@@ -45,8 +51,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -60,7 +70,12 @@ import com.example.data.model.Dnd55Rules
 import com.example.data.model.Monster
 import com.example.data.model.MonsterFeature
 import com.example.data.model.MonsterOrigin
+import com.example.ui.components.CreatureArtView
 import com.example.ui.components.SectionHeader
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
 import java.util.UUID
 
 private data class MonsterFormState(
@@ -114,7 +129,9 @@ private data class MonsterFormState(
     val legendaryUsesText: String = "0",
     val legendaryNote: String = "",
     val legendaryActions: List<MonsterFeature> = emptyList(),
-    val lore: String = ""
+    val lore: String = "",
+    val imageAsset: String? = null,
+    val imageUri: String? = null
 ) {
     fun toMonster(existing: Monster?): Monster {
         val scores = AbilityScores(str = str, dex = dex, con = con, int = intel, wis = wis, cha = cha)
@@ -163,6 +180,8 @@ private data class MonsterFormState(
             legendaryActions = legendaryActions.filter { it.name.isNotBlank() || it.description.isNotBlank() },
             lore = lore.trim(),
             tags = tagsText.split(",").map { it.trim().removePrefix("#") }.filter { it.isNotBlank() }.distinct(),
+            imageAsset = imageAsset,
+            imageUri = imageUri,
             origin = existing?.origin ?: MonsterOrigin.CUSTOM,
             isFavorite = existing?.isFavorite ?: false,
             isModified = existing?.origin == MonsterOrigin.COMPENDIUM || existing?.isModified == true,
@@ -219,7 +238,9 @@ private data class MonsterFormState(
                 legendaryUsesText = m.legendaryUses.toString(),
                 legendaryNote = m.legendaryNote,
                 legendaryActions = m.legendaryActions,
-                lore = m.lore
+                lore = m.lore,
+                imageAsset = m.imageAsset,
+                imageUri = m.imageUri
             )
         }
     }
@@ -234,8 +255,25 @@ fun MonsterEditorScreen(
     modifier: Modifier = Modifier
 ) {
     val isEditing = existingMonster != null
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     var form by remember(existingMonster?.id) { mutableStateOf(MonsterFormState.from(existingMonster)) }
     var nameError by remember { mutableStateOf(false) }
+
+    val photoPickerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickVisualMedia()
+    ) { uri: Uri? ->
+        if (uri != null) {
+            scope.launch {
+                val localPath = withContext(Dispatchers.IO) {
+                    copyPortraitToAppStorage(context, uri, existingMonster?.id ?: UUID.randomUUID().toString())
+                }
+                if (localPath != null) {
+                    form = form.copy(imageUri = localPath)
+                }
+            }
+        }
+    }
 
     fun submitSave() {
         if (form.name.isBlank()) {
@@ -278,11 +316,11 @@ fun MonsterEditorScreen(
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.background
+                    containerColor = Color.Transparent
                 )
             )
         },
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = Color.Transparent,
         modifier = modifier
     ) { innerPadding ->
         Box(modifier = Modifier.fillMaxSize().padding(innerPadding)) {
@@ -294,6 +332,63 @@ fun MonsterEditorScreen(
                     .widthIn(max = 820.dp)
                     .align(Alignment.TopCenter)
             ) {
+                item(key = "sec_portrait") {
+                    val previewMonster = remember(form.name, form.type, form.imageAsset, form.imageUri) {
+                        Monster(
+                            id = existingMonster?.id ?: "preview",
+                            name = form.name.ifBlank { "Nova Criatura" },
+                            type = form.type,
+                            imageAsset = form.imageAsset,
+                            imageUri = form.imageUri
+                        )
+                    }
+                    EditorCard(title = "Retrato da Criatura (Offline)") {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            CreatureArtView(
+                                monster = previewMonster,
+                                showTypeCaption = false,
+                                modifier = Modifier
+                                    .size(72.dp)
+                                    .clip(RoundedCornerShape(14.dp))
+                            )
+                            Column(
+                                verticalArrangement = Arrangement.spacedBy(6.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                OutlinedButton(
+                                    onClick = {
+                                        photoPickerLauncher.launch(
+                                            PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                                        )
+                                    },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("pick_portrait_button")
+                                ) {
+                                    Icon(Icons.Outlined.AddPhotoAlternate, null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text(stringResource(R.string.action_pick_portrait))
+                                }
+                                if (!form.imageUri.isNullOrBlank()) {
+                                    TextButton(
+                                        onClick = { form = form.copy(imageUri = null) },
+                                        modifier = Modifier.align(Alignment.End)
+                                    ) {
+                                        Text(
+                                            text = stringResource(R.string.action_remove_portrait),
+                                            color = MaterialTheme.colorScheme.error
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
                 item(key = "sec_identity") {
                     IdentitySection(
                         form = form,
@@ -912,3 +1007,14 @@ private fun SimpleDropdownField(
         }
     }
 }
+
+private fun copyPortraitToAppStorage(context: Context, sourceUri: Uri, creatureKey: String): String? =
+    runCatching {
+        val dir = File(context.filesDir, "art_packs/creatures").apply { mkdirs() }
+        val safeKey = Dnd55Rules.slugify(creatureKey)
+        val outFile = File(dir, "${safeKey}_${System.currentTimeMillis()}.jpg")
+        context.contentResolver.openInputStream(sourceUri)?.use { input ->
+            outFile.outputStream().use { output -> input.copyTo(output) }
+        } ?: return null
+        Uri.fromFile(outFile).toString()
+    }.getOrNull()

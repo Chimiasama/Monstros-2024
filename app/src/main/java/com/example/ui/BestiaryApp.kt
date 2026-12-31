@@ -39,6 +39,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
@@ -53,12 +54,18 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.R
 import com.example.data.model.Dnd55Rules
+import com.example.data.model.Monster
+import com.example.ui.components.ThemePickerSheet
+import com.example.ui.export.PdfExportRequest
+import com.example.ui.export.PdfExportRunner
+import com.example.ui.export.PdfExportSheet
 import com.example.ui.screens.BestiaryListScreen
 import com.example.ui.screens.FavoritesScreen
 import com.example.ui.screens.LibraryJsonScreen
 import com.example.ui.screens.MonsterDetailScreen
 import com.example.ui.screens.MonsterEditorScreen
 import com.example.ui.theme.BestiaryTheme
+import com.example.ui.theme.ThemeBackdrop
 import com.example.ui.viewmodel.BestiaryViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -105,6 +112,9 @@ private val TopDestinations = listOf(
 @Composable
 fun BestiaryApp(viewModel: BestiaryViewModel) {
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
+    val themePalette by viewModel.themePalette.collectAsStateWithLifecycle()
+    val pdfThemeId by viewModel.pdfThemeId.collectAsStateWithLifecycle()
+    val showPlayerArtName by viewModel.showPlayerArtName.collectAsStateWithLifecycle()
     val compactCards by viewModel.compactCards.collectAsStateWithLifecycle()
     val filteredMonsters by viewModel.filteredMonsters.collectAsStateWithLifecycle()
     val favoriteMonsters by viewModel.favoriteMonsters.collectAsStateWithLifecycle()
@@ -124,6 +134,9 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
     val currentRoute = backStackEntry?.destination?.route
 
     var pendingExportJson by remember { mutableStateOf<String?>(null) }
+    var pendingPdfRequest by remember { mutableStateOf<PdfExportRequest?>(null) }
+    var showThemePicker by remember { mutableStateOf(false) }
+    var pdfDialogTarget by remember { mutableStateOf<Triple<String, String, List<Monster>>?>(null) }
 
     val importFileLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
@@ -173,6 +186,29 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
         }
     }
 
+    val exportPdfLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/pdf")
+    ) { uri: Uri? ->
+        val req = pendingPdfRequest
+        pendingPdfRequest = null
+        if (uri != null && req != null) {
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    runCatching {
+                        context.contentResolver.openOutputStream(uri)?.use { out ->
+                            PdfExportRunner.writeToStream(context, req, out)
+                        } ?: error("Não foi possível criar o PDF.")
+                    }
+                }
+                result.onSuccess {
+                    viewModel.emitMessage("PDF salvo com sucesso!")
+                }.onFailure { err ->
+                    viewModel.emitMessage("Erro ao gerar PDF: ${err.message}")
+                }
+            }
+        }
+    }
+
     LaunchedEffect(viewModel) {
         viewModel.messages.collect { message ->
             snackbarHostState.showSnackbar(message)
@@ -189,11 +225,12 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
         }
     }
 
-    BestiaryTheme(themeMode = themeMode) {
-        BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
-            val useRail = showTopLevelNav && maxWidth >= 840.dp
+    BestiaryTheme(themeMode = themeMode, palette = themePalette) {
+        ThemeBackdrop(showCorners = showTopLevelNav) {
+            BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+                val useRail = showTopLevelNav && maxWidth >= 840.dp
 
-            Row(modifier = Modifier.fillMaxSize()) {
+                Row(modifier = Modifier.fillMaxSize()) {
                 if (useRail) {
                     NavigationRail(
                         modifier = Modifier
@@ -219,6 +256,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                 }
 
                 Scaffold(
+                    containerColor = Color.Transparent,
                     snackbarHost = { SnackbarHost(snackbarHostState) },
                     bottomBar = {
                         if (showTopLevelNav && !useRail) {
@@ -270,7 +308,8 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 onClearFilters = viewModel::clearFilters,
                                 onMonsterClick = { id -> navController.navigate("detail/$id") },
                                 onToggleFavorite = viewModel::toggleFavorite,
-                                onCreateMonster = { navController.navigate("editor") }
+                                onCreateMonster = { navController.navigate("editor") },
+                                onOpenThemePicker = { showThemePicker = true }
                             )
                         }
 
@@ -282,7 +321,16 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 onQueryChange = viewModel::updateFavoriteQuery,
                                 onMonsterClick = { id -> navController.navigate("detail/$id") },
                                 onToggleFavorite = viewModel::toggleFavorite,
-                                onGoToBestiary = { navigateTop(ROUTE_BESTIARY) }
+                                onGoToBestiary = { navigateTop(ROUTE_BESTIARY) },
+                                onExportSessionPdf = {
+                                    if (favoriteMonsters.isNotEmpty()) {
+                                        pdfDialogTarget = Triple(
+                                            "Pacote da Sessão",
+                                            "sessao_favoritos",
+                                            favoriteMonsters
+                                        )
+                                    }
+                                }
                             )
                         }
 
@@ -292,6 +340,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 bundledFiles = bundledFiles,
                                 isBusy = isBusy,
                                 themeMode = themeMode,
+                                activePalette = themePalette,
                                 compactCards = compactCards,
                                 onPickJsonFile = {
                                     importFileLauncher.launch(arrayOf("application/json", "text/plain", "*/*"))
@@ -316,6 +365,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                     viewModel.syncBundledAssets(overwrite)
                                 },
                                 onThemeModeChange = viewModel::setThemeMode,
+                                onOpenThemePicker = { showThemePicker = true },
                                 onCompactCardsChange = viewModel::setCompactCards
                             )
                         }
@@ -354,7 +404,16 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                     pendingExportJson = viewModel.getExportSingleJson(target)
                                     val fileName = "${Dnd55Rules.slugify(target.name)}.json"
                                     exportFileLauncher.launch(fileName)
-                                }
+                                },
+                                onExportPdf = { target ->
+                                    pdfDialogTarget = Triple(
+                                        target.name,
+                                        Dnd55Rules.slugify(target.name),
+                                        listOf(target)
+                                    )
+                                },
+                                showPlayerArtName = showPlayerArtName,
+                                onShowPlayerArtNameChange = viewModel::setShowPlayerArtName
                             )
                         }
 
@@ -389,7 +448,56 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                         }
                     }
                 }
+                }
             }
+        }
+
+        if (showThemePicker) {
+            ThemePickerSheet(
+                selectedPaletteId = themePalette.id,
+                onSelect = { selected -> viewModel.setPaletteId(selected.id) },
+                onDismiss = { showThemePicker = false }
+            )
+        }
+
+        pdfDialogTarget?.let { (dialogTitle, baseName, targets) ->
+            PdfExportSheet(
+                title = dialogTitle,
+                monsters = targets,
+                suggestedBaseName = baseName,
+                activeAppPaletteId = themePalette.id,
+                savedPdfThemeId = pdfThemeId,
+                onSavePdfThemeId = viewModel::setPdfThemeId,
+                onSaveToDevice = { req ->
+                    pendingPdfRequest = req
+                    exportPdfLauncher.launch(req.suggestedFileName)
+                },
+                onSharePdf = { req ->
+                    scope.launch {
+                        val result = withContext(Dispatchers.IO) {
+                            runCatching { PdfExportRunner.writeCacheFile(context, req) }
+                        }
+                        result.onSuccess { file ->
+                            PdfExportRunner.sharePdfFile(context, file, req.title)
+                        }.onFailure { err ->
+                            viewModel.emitMessage("Erro ao compartilhar PDF: ${err.message}")
+                        }
+                    }
+                },
+                onPrintPdf = { req ->
+                    scope.launch {
+                        val result = withContext(Dispatchers.IO) {
+                            runCatching { PdfExportRunner.writeCacheFile(context, req) }
+                        }
+                        result.onSuccess { file ->
+                            PdfExportRunner.printPdfFile(context, file, req.title)
+                        }.onFailure { err ->
+                            viewModel.emitMessage("Erro ao imprimir PDF: ${err.message}")
+                        }
+                    }
+                },
+                onDismiss = { pdfDialogTarget = null }
+            )
         }
     }
 }

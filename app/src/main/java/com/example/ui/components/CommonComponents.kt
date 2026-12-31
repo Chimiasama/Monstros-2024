@@ -38,6 +38,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalInspectionMode
@@ -56,6 +57,7 @@ import com.example.data.model.Monster
 import com.example.data.model.MonsterOrigin
 import com.example.ui.theme.LocalBestiaryColors
 import com.example.ui.theme.LocalSourceBookPalette
+import com.example.ui.theme.LocalStatMonoStyle
 
 @Composable
 fun BestiarySearchBar(
@@ -148,34 +150,16 @@ fun MonsterCard(
                 verticalAlignment = Alignment.Top,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                // Signature CR medallion badge
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier
-                        .size(if (compact) 44.dp else 50.dp)
-                        .clip(RoundedCornerShape(12.dp))
-                        .background(
-                            Brush.linearGradient(
-                                listOf(
-                                    MaterialTheme.colorScheme.primaryContainer,
-                                    MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.7f)
-                                )
-                            )
-                        )
-                ) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(
-                            text = "ND",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f)
-                        )
-                        Text(
-                            text = monster.cr,
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                            color = MaterialTheme.colorScheme.onPrimaryContainer,
-                            maxLines = 1
-                        )
-                    }
+                // Signature themed CR medallion badge
+                CrMedallion(
+                    cr = monster.cr,
+                    size = if (compact) 44.dp else 50.dp
+                )
+                if (!compact) {
+                    CreatureArtThumbnail(
+                        monster = monster,
+                        size = 46.dp
+                    )
                 }
 
                 Column(modifier = Modifier.weight(1f)) {
@@ -314,7 +298,10 @@ private fun StatPill(
             )
             Text(
                 text = label,
-                style = MaterialTheme.typography.labelMedium,
+                style = LocalStatMonoStyle.current.copy(
+                    fontSize = MaterialTheme.typography.labelMedium.fontSize,
+                    fontWeight = FontWeight.SemiBold
+                ),
                 color = MaterialTheme.colorScheme.onSurface
             )
         }
@@ -466,20 +453,8 @@ fun SectionHeader(
             style = MaterialTheme.typography.headlineSmall,
             color = LocalBestiaryColors.current.statHeaderText
         )
-        Spacer(modifier = Modifier.height(4.dp))
-        Box(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(1.5.dp)
-                .background(
-                    Brush.horizontalGradient(
-                        listOf(
-                            LocalBestiaryColors.current.statRule,
-                            LocalBestiaryColors.current.statRule.copy(alpha = 0.15f)
-                        )
-                    )
-                )
-        )
+        Spacer(modifier = Modifier.height(2.dp))
+        ThemedDivider()
         if (!subtitle.isNullOrBlank()) {
             Spacer(modifier = Modifier.height(6.dp))
             Text(

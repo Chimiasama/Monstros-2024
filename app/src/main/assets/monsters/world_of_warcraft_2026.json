@@ -2972,8 +2972,8 @@
       "tags": []
     },
     {
-      "id": "wow-ar",
-      "name": "ar",
+      "id": "wow-ancient-of-war",
+      "name": "Ancient of War",
       "size": "Enorme",
       "type": "Planta",
       "subtype": "",
@@ -3269,7 +3269,7 @@
     {
       "id": "wow-black-dragonflight-dragon",
       "name": "Black Dragonflight Dragon",
-      "size": "Médio",
+      "size": "Imenso",
       "type": "Dragão",
       "subtype": "",
       "alignment": "Neutro e Mau",
@@ -3499,7 +3499,7 @@
     {
       "id": "wow-blue-dragonflight-dragon",
       "name": "Blue Dragonflight Dragon",
-      "size": "Médio",
+      "size": "Imenso",
       "type": "Dragão",
       "subtype": "",
       "alignment": "Neutro",
@@ -3723,7 +3723,7 @@
     {
       "id": "wow-bronze-dragonflight-dragon",
       "name": "Bronze Dragonflight Dragon",
-      "size": "Médio",
+      "size": "Imenso",
       "type": "Dragão",
       "subtype": "",
       "alignment": "Leal e Neutro",
@@ -4406,7 +4406,7 @@
     {
       "id": "wow-green-dragonflight-dragon",
       "name": "Green Dragonflight Dragon",
-      "size": "Médio",
+      "size": "Imenso",
       "type": "Dragão",
       "subtype": "",
       "alignment": "Neutro e Bom",
@@ -5275,8 +5275,8 @@
       "tags": []
     },
     {
-      "id": "wow-arrior",
-      "name": "arrior",
+      "id": "wow-nerubian-warrior",
+      "name": "Nerubian Warrior",
       "size": "Grande",
       "type": "Aberração",
       "subtype": "",
@@ -6106,7 +6106,7 @@
     {
       "id": "wow-red-dragonflight-dragon",
       "name": "Red Dragonflight Dragon",
-      "size": "Médio",
+      "size": "Imenso",
       "type": "Dragão",
       "subtype": "",
       "alignment": "Leal e Bom",

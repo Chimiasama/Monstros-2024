@@ -16,12 +16,16 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AutoStories
 import androidx.compose.material.icons.outlined.ContentPaste
 import androidx.compose.material.icons.outlined.Download
 import androidx.compose.material.icons.outlined.FolderOpen
+import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material.icons.outlined.Sync
 import androidx.compose.material.icons.outlined.UploadFile
 import androidx.compose.material3.AlertDialog
@@ -44,12 +48,16 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.data.local.ThemeMode
 import com.example.ui.components.SectionHeader
+import com.example.ui.theme.BestiaryThemePalette
+import com.example.ui.theme.BestiaryThemeSkinRegistry
 import com.example.ui.theme.LocalBestiaryColors
 import com.example.ui.viewmodel.LibraryStats
 
@@ -59,6 +67,7 @@ fun LibraryJsonScreen(
     bundledFiles: List<String>,
     isBusy: Boolean,
     themeMode: ThemeMode,
+    activePalette: BestiaryThemePalette,
     compactCards: Boolean,
     onPickJsonFile: () -> Unit,
     onPasteJson: (String) -> Unit,
@@ -66,6 +75,7 @@ fun LibraryJsonScreen(
     onCopySchemaExample: () -> Unit,
     onSyncAssets: (Boolean) -> Unit,
     onThemeModeChange: (ThemeMode) -> Unit,
+    onOpenThemePicker: () -> Unit,
     onCompactCardsChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -76,7 +86,7 @@ fun LibraryJsonScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
+            .background(Color.Transparent)
     ) {
         LazyColumn(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
@@ -313,7 +323,7 @@ fun LibraryJsonScreen(
                     ) {
                         SectionHeader(title = "Aparência e Leitura")
                         Text(
-                            text = "Tema visual",
+                            text = "Modo de luminosidade",
                             style = MaterialTheme.typography.titleSmall
                         )
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -322,6 +332,55 @@ fun LibraryJsonScreen(
                                     selected = themeMode == mode,
                                     onClick = { onThemeModeChange(mode) },
                                     label = { Text(mode.label) }
+                                )
+                            }
+                        }
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = MaterialTheme.colorScheme.surfaceContainerLow,
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(14.dp))
+                                .clickable(onClick = onOpenThemePicker)
+                                .testTag("open_theme_picker_card")
+                        ) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)
+                            ) {
+                                Row(horizontalArrangement = Arrangement.spacedBy((-8).dp)) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(26.dp)
+                                            .clip(CircleShape)
+                                            .background(activePalette.light.bg)
+                                            .border(2.dp, activePalette.light.accent, CircleShape)
+                                    )
+                                    Box(
+                                        modifier = Modifier
+                                            .size(26.dp)
+                                            .clip(CircleShape)
+                                            .background(activePalette.dark.bg)
+                                            .border(2.dp, activePalette.dark.accent, CircleShape)
+                                    )
+                                }
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = activePalette.name + if (BestiaryThemeSkinRegistry.isIllustrated(activePalette.id)) " • Aquarela" else "",
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold)
+                                    )
+                                    Text(
+                                        text = "Toque para escolher entre os 18 temas",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                                Icon(
+                                    imageVector = Icons.Outlined.Palette,
+                                    contentDescription = "Escolher tema visual",
+                                    tint = MaterialTheme.colorScheme.primary
                                 )
                             }
                         }

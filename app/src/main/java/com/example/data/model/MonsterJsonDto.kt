@@ -76,7 +76,9 @@ data class MonsterDto(
     val legendaryNote: String? = null,
     val legendaryActions: List<MonsterFeatureDto>? = null,
     val lore: String? = null,
-    val tags: List<String>? = null
+    val tags: List<String>? = null,
+    val imageAsset: String? = null,
+    val imageUri: String? = null
 )
 
 fun MonsterDto.toDomain(
@@ -146,6 +148,8 @@ fun MonsterDto.toDomain(
         legendaryActions = legendaryActions.orEmpty().map { it.toDomain() }.filter { it.name.isNotBlank() || it.description.isNotBlank() },
         lore = lore?.trim().orEmpty(),
         tags = tags.orEmpty().map { it.trim() }.filter { it.isNotBlank() }.distinct(),
+        imageAsset = imageAsset?.trim()?.takeIf { it.isNotBlank() },
+        imageUri = imageUri?.trim()?.takeIf { it.isNotBlank() },
         origin = origin,
         isFavorite = false,
         isModified = false,
@@ -211,7 +215,9 @@ fun Monster.toDto(): MonsterDto = MonsterDto(
     legendaryNote = legendaryNote,
     legendaryActions = legendaryActions.map { it.toDto() },
     lore = lore,
-    tags = tags
+    tags = tags,
+    imageAsset = imageAsset,
+    imageUri = imageUri
 )
 
 fun MonsterFeature.toDto(): MonsterFeatureDto = MonsterFeatureDto(
