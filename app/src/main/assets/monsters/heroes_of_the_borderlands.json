@@ -1,0 +1,3063 @@
+{
+  "source": "Heroes of the Borderlands",
+  "edition": "D&D 5.5 (2024)",
+  "version": "1.0",
+  "monsters": [
+    {
+      "id": "hotb-animated-flying-sword",
+      "name": "Animated Flying Sword",
+      "size": "Pequeno",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 17,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 14,
+      "hitDice": "4d6",
+      "speed": "5 ft., Fly 50 ft. (hover)",
+      "abilities": {
+        "str": 12,
+        "dex": 15,
+        "con": 11,
+        "int": 1,
+        "wis": 5,
+        "cha": 1
+      },
+      "saves": {
+        "str": null,
+        "dex": 4,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Poison, Psychic",
+      "conditionImmunities": "Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
+      "senses": "Blindsight 60 ft.; Passive Perception 7",
+      "languages": "None",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Slash",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashingdamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Constructo",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "hotb-bandit",
+      "name": "Bandit",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 11,
+      "hitDice": "2d8 + 2",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 11,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 10",
+      "languages": "Common, Thieves’ Cant",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Scimitar",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Slashingdamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Light Crossbow",
+          "description": "Ranged Attack Roll: +3, range 80/320 ft. Hit: 5 (1d8 + 1) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor, Light Crossbow, Scimitar",
+      "tags": [
+        "Humanoide",
+        "ND 1/8",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-bugbear-warrior",
+      "name": "Bugbear Warrior",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "Goblinoid",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 33,
+      "hitDice": "6d8 + 6",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 14,
+        "con": 13,
+        "int": 8,
+        "wis": 11,
+        "cha": 9
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +6, Survival +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 10",
+      "languages": "Common, Goblin",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Abduct",
+          "description": "The bugbear needn’t spend extra movement to move acreature it is grappling.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Grab",
+          "description": "Melee Attack Roll: +4, reach 10 ft. Hit: 9 (2d6 + 2)Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12).",
+          "recharge": ""
+        },
+        {
+          "name": "Light Hammer",
+          "description": "Melee or Ranged Attack Roll: +4 (with Advantage ifthe target is Grappled by the bugbear), reach 10 ft. or range 20/60ft. Hit: 9 (3d4 + 2) Bludgeoning damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Hide Armor, Light Hammers (3)",
+      "tags": [
+        "Fada",
+        "ND 1",
+        "Goblinoid"
+      ]
+    },
+    {
+      "id": "hotb-carrion-crawler",
+      "name": "Carrion Crawler",
+      "size": "Grande",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 51,
+      "hitDice": "6d10 + 18",
+      "speed": "30 ft., Climb 30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 13,
+        "con": 16,
+        "int": 1,
+        "wis": 12,
+        "cha": 5
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 15",
+      "languages": "None",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Spider Climb",
+          "description": "The carrion crawler can climb difficult surfaces, including along ceilings, without needing to make an ability check.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The carrion crawler uses Paralyzing Tentacles andmakes one Bite attack.",
+          "recharge": ""
+        },
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Piercing damage plus 3 (1d6) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Paralyzing Tentacles",
+          "description": "Constitution Saving Throw: DC 12, one creature the carrion crawler can see within 10 feet. Failure: The targethas the Poisoned condition and repeats the save at the end of eachof its turns, ending the eff ect on itself on a success. After 1 minute, it succeeds automatically. While Poisoned, the target has theParalyzed condition.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Monstruosidade",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-commoner",
+      "name": "Commoner",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 10,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 4,
+      "hitDice": "1d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 10",
+      "languages": "Common",
+      "cr": "0",
+      "xp": 10,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Training",
+          "description": "The commoner has proficiency in one skill of the DM’schoice and has Advantage whenever it makes an ability check usingthat skill.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Club",
+          "description": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoningdamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Club",
+      "tags": [
+        "Humanoide",
+        "ND 0",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-copper-dragon-wyrmling",
+      "name": "Copper Dragon Wyrmling",
+      "size": "Médio",
+      "type": "Dragão",
+      "subtype": "Metallic",
+      "alignment": "Caótico e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 16,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 22,
+      "hitDice": "4d8 + 4",
+      "speed": "30 ft., Climb 30 ft., Fly 60 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 12,
+        "con": 13,
+        "int": 14,
+        "wis": 11,
+        "cha": 13
+      },
+      "saves": {
+        "str": null,
+        "dex": 3,
+        "con": null,
+        "int": null,
+        "wis": 2,
+        "cha": null
+      },
+      "skills": "Perception +4, Stealth +3",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Acid",
+      "conditionImmunities": "",
+      "senses": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception14",
+      "languages": "Draconic",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Rend",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashingdamage. Acid Breath (Recharge 5-6). Dexterity Saving Throw: DC 11, eachcreature in a 20-foot-long, 5-foot-wide Line. Failure: 18 (4d8) Aciddamage. Success: Half damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Slowing Breath",
+          "description": "Constitution Saving Throw: DC 11, each creaturein a 15-foot Cone. Failure: The target can’t take Reactions; itsSpeed is halved; and it can take either an action or a Bonus Actionon its turn, not both. This eff ect lasts until the end of its next turn.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Dragão",
+        "ND 1",
+        "Metallic"
+      ]
+    },
+    {
+      "id": "hotb-cultist",
+      "name": "Cultist",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 9,
+      "hitDice": "2d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 11,
+        "dex": 12,
+        "con": 10,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": 2,
+        "cha": null
+      },
+      "skills": "Deception +2, Religion +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 10",
+      "languages": "Common",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Ritual Sickle",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1)Slashing damage plus 1 Necrotic damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor, Sickle",
+      "tags": [
+        "Humanoide",
+        "ND 1/8",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-curate",
+      "name": "Curate",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "",
+      "alignment": "Leal e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 97,
+      "hitDice": "15d8 + 30",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 8,
+        "dex": 14,
+        "con": 14,
+        "int": 14,
+        "wis": 18,
+        "cha": 14
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": 5,
+        "wis": 7,
+        "cha": 5
+      },
+      "skills": "Persuasion +5, Religion +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Charmed, Frightened",
+      "senses": "Passive Perception 14",
+      "languages": "Celestial, Common",
+      "cr": "6",
+      "xp": 2300,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The curate has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        },
+        {
+          "name": "Raise the Dead",
+          "description": "In a ritual that takes 8 hours, the curatetouches a creature that has died within the past 7 days. That creature returns to life with 1 Hit Point. The curate canʼt revive a creaturethat died of old age.",
+          "recharge": "1/Day"
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The curate makes three Celestial Radiance attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Celestial Radiance",
+          "description": "Melee or Ranged Attack Roll: +7, reach 5 ft. orrange 60 ft. Hit: 18 (4d8) Radiant damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Healer’s Touch",
+          "description": "The curate touches another creature. Thatcreature regains 13 (2d8 + 4) Hit Points.",
+          "recharge": "2/Day"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Humanoide",
+        "ND 6"
+      ]
+    },
+    {
+      "id": "hotb-gelatinous-cube",
+      "name": "Gelatinous Cube",
+      "size": "Grande",
+      "type": "Gosma",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 6,
+      "acNote": "",
+      "initiativeBonus": -4,
+      "hp": 63,
+      "hitDice": "6d10 + 30",
+      "speed": "15 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 3,
+        "con": 20,
+        "int": 1,
+        "wis": 6,
+        "cha": 1
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Acid",
+      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone",
+      "senses": "Blindsight 60 ft.; Passive Perception 8",
+      "languages": "None",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Ooze Cube",
+          "description": "The cube fills its entire space and is transparent. Othercreatures can enter that space, but a creature that does so is subjectedto the cube’s Engulf and has Disadvantage on the saving throw. Creatures inside the cube have Total Cover, and the cube can hold oneLarge creature or up to four Medium or Small creatures inside itself at atime. As an action, a creature within 5 feet of the cube can pull a creature oran object out of the cube by succeeding on a DC 12 Strength (Athletics) check, and the puller takes 10 (3d6) Acid damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Transparent",
+          "description": "Even when the cube is in plain sight, a creature mustsucceed on a DC 15 Wisdom (Perception) check to notice the cube ifthe creature hasn’t witnessed the cube move or otherwise act.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Pseudopod",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Aciddamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Engulf",
+          "description": "The cube moves up to its Speed without provokingOpportunity Attacks. The cube can move through the spaces of Largeor smaller creatures if it has room inside itself to contain them (see theOoze Cube trait). Dexterity Saving Throw: DC 12, each creature whosespace the cube enters for the first time during this move. Failure: 10 (3d6) Acid damage, and the target is engulfed. An engulfed target issuff ocating, can’t cast spells with a Verbal component, has theRestrained condition, and takes 10 (3d6) Acid damage at the start ofeach of the cube’s turns. When the cube moves, the engulfed targetmoves with it. An engulfed target can try to escape by taking an actionto make a DC 12 Strength (Athletics) check. On a successful check, thetarget escapes and enters the nearest unoccupied space. Success: Half damage, and the target moves to an unoccupied space within 5feet of the cube. If there is no unoccupied space, the target fails thesave instead.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Gosma",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-giant-centipede",
+      "name": "Giant Centipede",
+      "size": "Pequeno",
+      "type": "Besta",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 9,
+      "hitDice": "2d6 + 2",
+      "speed": "30 ft., Climb 30 ft.",
+      "abilities": {
+        "str": 5,
+        "dex": 14,
+        "con": 12,
+        "int": 1,
+        "wis": 7,
+        "cha": 3
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Blindsight 30 ft.; Passive Perception 8",
+      "languages": "None",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage, and the target has the Poisoned condition until the start of thecentipede’s next turn.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Besta",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "hotb-giant-fire-beetle",
+      "name": "Giant Fire Beetle",
+      "size": "Pequeno",
+      "type": "Besta",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 4,
+      "hitDice": "1d6 + 1",
+      "speed": "30 ft., Climb 30 ft.",
+      "abilities": {
+        "str": 8,
+        "dex": 10,
+        "con": 12,
+        "int": 1,
+        "wis": 7,
+        "cha": 3
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "Fire",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Blindsight 30 ft.; Passive Perception 8",
+      "languages": "None",
+      "cr": "0",
+      "xp": 10,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Illumination",
+          "description": "The beetle sheds Bright Light in a 10-foot radius andDim Light for an additional 10 feet.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 Fire damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Besta",
+        "ND 0"
+      ]
+    },
+    {
+      "id": "hotb-giant-spider",
+      "name": "Giant Spider",
+      "size": "Grande",
+      "type": "Besta",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 26,
+      "hitDice": "4d10 + 4",
+      "speed": "30 ft., Climb 30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 16,
+        "con": 12,
+        "int": 2,
+        "wis": 11,
+        "cha": 4
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +4, Stealth +7",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 14",
+      "languages": "None",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Spider Climb",
+          "description": "The spider can climb difficult surfaces, includingalong ceilings, without needing to make an ability check.",
+          "recharge": ""
+        },
+        {
+          "name": "Web Walker",
+          "description": "The spider ignores movement restrictions caused bywebs, and it knows the location of any other creature in contact withthe same web.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 7 (2d6) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Web",
+          "description": "Dexterity Saving Throw: DC 13, one creaturethe spider can see within 60 feet. Failure: The target has theRestrained condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Poison and Psychicdamage).",
+          "recharge": "Recharge 5-6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Besta",
+        "ND 1"
+      ]
+    },
+    {
+      "id": "hotb-gnoll-warrior",
+      "name": "Gnoll Warrior",
+      "size": "Médio",
+      "type": "Corruptor",
+      "subtype": "",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 27,
+      "hitDice": "6d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 12,
+        "con": 11,
+        "int": 6,
+        "wis": 10,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 10",
+      "languages": "Gnoll",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Rend",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercingdamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Bone Bow",
+          "description": "Ranged Attack Roll: +3, range 150/600 ft. Hit: 6 (1d10 +1) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Rampage",
+          "description": "Immediately after dealing damage to a creaturethat is already Bloodied, the gnoll moves up to half its Speed, and itmakes one Rend attack.",
+          "recharge": "1/Day"
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Corruptor",
+        "ND 1/2"
+      ]
+    },
+    {
+      "id": "hotb-goblin-warrior",
+      "name": "Goblin Warrior",
+      "size": "Pequeno",
+      "type": "Fada",
+      "subtype": "Goblinoid",
+      "alignment": "Caótico e Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 10,
+      "hitDice": "3d6",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 8,
+        "dex": 15,
+        "con": 10,
+        "int": 10,
+        "wis": 8,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 9",
+      "languages": "Common, Goblin",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Scimitar",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashingdamage, plus 2 (1d4) Slashing damage if the attack roll hadAdvantage.",
+          "recharge": ""
+        },
+        {
+          "name": "Shortbow",
+          "description": "Ranged Attack Roll: +4, range 80/320 ft. Hit: 5 (1d6 + 2)Piercing damage, plus 2 (1d4) Piercing damage if the attack roll hadAdvantage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Nimble Escape",
+          "description": "The goblin takes the Disengage or Hide action.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor, Scimitar, Shield, Shortbow",
+      "tags": [
+        "Fada",
+        "ND 1/4",
+        "Goblinoid"
+      ]
+    },
+    {
+      "id": "hotb-goblin-boss",
+      "name": "Goblin Boss",
+      "size": "Pequeno",
+      "type": "Fada",
+      "subtype": "Goblinoid",
+      "alignment": "Caótico e Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 17,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 21,
+      "hitDice": "6d6",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 10,
+        "dex": 15,
+        "con": 10,
+        "int": 10,
+        "wis": 8,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 9",
+      "languages": "Common, Goblin",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The goblin makes two attacks, using Scimitar orShortbow in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Scimitar",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashingdamage, plus 2 (1d4) Slashing damage if the attack roll hadAdvantage.",
+          "recharge": ""
+        },
+        {
+          "name": "Shortbow",
+          "description": "Ranged Attack Roll: +4, range 80/320 ft. Hit: 5 (1d6 + 2)Piercing damage, plus 2 (1d4) Piercing damage if the attack roll hadAdvantage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Nimble Escape",
+          "description": "The goblin takes the Disengage or Hide action.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [
+        {
+          "name": "Redirect Attack",
+          "description": "Trigger: A creature the goblin can see makes anattack roll against it. Response: The goblin chooses a Small orMedium ally within 5 feet of itself. The goblin and that ally swapplaces, and the ally becomes the target of the attack instead.",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Chain Shirt, Scimitar, Shield, Shortbow",
+      "tags": [
+        "Fada",
+        "ND 1",
+        "Goblinoid"
+      ]
+    },
+    {
+      "id": "hotb-gray-ooze-glob",
+      "name": "Gray Ooze Glob",
+      "size": "Pequeno",
+      "type": "Gosma",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 9,
+      "acNote": "",
+      "initiativeBonus": -2,
+      "hp": 19,
+      "hitDice": "3d6 + 9",
+      "speed": "10 ft., Climb 10 ft.",
+      "abilities": {
+        "str": 12,
+        "dex": 6,
+        "con": 16,
+        "int": 1,
+        "wis": 6,
+        "cha": 2
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +2",
+      "vulnerabilities": "",
+      "resistances": "Acid, Cold, Fire",
+      "damageImmunities": "",
+      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained",
+      "senses": "Blindsight 60 ft.; Passive Perception 8",
+      "languages": "None",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Amorphous",
+          "description": "The ooze can move through a space as narrow as 1inch without expending extra movement to do so.",
+          "recharge": ""
+        },
+        {
+          "name": "Corrosive Form",
+          "description": "Whenever a creature hits the ooze with a meleeattack, that creature takes 2 Acid damage.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Pseudopod",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 10 (2d8 + 1) Aciddamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Gosma",
+        "ND 1/2"
+      ]
+    },
+    {
+      "id": "hotb-guard",
+      "name": "Guard",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 16,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 11,
+      "hitDice": "2d8 + 2",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 12",
+      "languages": "Common",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Spear",
+          "description": "Melee or Ranged Attack Roll: +3, reach 5 ft. or range 20/60ft. Hit: 4 (1d6 + 1) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Chain Shirt, Shield, Spear",
+      "tags": [
+        "Humanoide",
+        "ND 1/8",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-guard-captain",
+      "name": "Guard Captain",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 18,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 75,
+      "hitDice": "10d8 + 30",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 18,
+        "dex": 14,
+        "con": 16,
+        "int": 12,
+        "wis": 14,
+        "cha": 13
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Athletics +6, Perception +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 14",
+      "languages": "Common",
+      "cr": "4",
+      "xp": 1100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The guard makes two attacks, using Javelin orLongsword in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Javelin",
+          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range30/120 ft. Hit: 14 (3d6 + 4) Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Longsword",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4)Slashing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Breastplate, Javelins (6), Longsword, Shield",
+      "tags": [
+        "Humanoide",
+        "ND 4",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-hobgoblin-warrior",
+      "name": "Hobgoblin Warrior",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "Goblinoid",
+      "alignment": "Leal e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 18,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 11,
+      "hitDice": "2d8 + 2",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 9
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 10",
+      "languages": "Common, Goblin",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Pack Tactics",
+          "description": "The hobgoblin has Advantage on an attack rollagainst a creature if at least one of the hobgoblin’s allies is within 5feet of the creature and the ally doesn’t have the Incapacitatedcondition.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Longsword",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 12 (2d10 + 1)Slashing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Longbow",
+          "description": "Ranged Attack Roll: +3, range 150/600 ft. Hit: 5 (1d8 + 1)Piercing damage plus 7 (3d4) Poison damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Half-Plate Armor, Longbow, Longsword, Shield",
+      "tags": [
+        "Fada",
+        "ND 1/2",
+        "Goblinoid"
+      ]
+    },
+    {
+      "id": "hotb-ivlis",
+      "name": "Ivlis",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "Human",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 55,
+      "hitDice": "10d8 + 10",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 11,
+        "dex": 14,
+        "con": 12,
+        "int": 10,
+        "wis": 14,
+        "cha": 14
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Deception +4, Persuasion +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 12",
+      "languages": "Common",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "Ivlis makes three Chaos Blast attacks. She can replaceone attack with a use of Sinister Command if available.",
+          "recharge": ""
+        },
+        {
+          "name": "Chaos Blast",
+          "description": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range60 ft. Hit: 7 (2d6) damage. Roll 1d4 to determine the damage type: 1, Acid; 2, Cold; 3, Fire; 4, Lightning.",
+          "recharge": ""
+        },
+        {
+          "name": "Sinister Command",
+          "description": "Wisdom Saving Throw: DC 12, one creature Ivlis can see within 60 feet. Failure: The target has theCharmed condition until the end of its next turn. While Charmed, thetarget has the Incapacitated condition.",
+          "recharge": "Recharge 5-6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor",
+      "tags": [
+        "Humanoide",
+        "ND 2",
+        "Human"
+      ]
+    },
+    {
+      "id": "hotb-jacko",
+      "name": "Jacko",
+      "size": "Pequeno",
+      "type": "Humanoide",
+      "subtype": "Halfl ing",
+      "alignment": "Caótico e Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 22,
+      "hitDice": "5d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 10,
+        "dex": 16,
+        "con": 10,
+        "int": 12,
+        "wis": 14,
+        "cha": 16
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +6, Stealth +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 16",
+      "languages": "Common, Halfling",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Quick Disguise",
+          "description": "Jacko spends 1 minute to disguise himself as adiff erent Humanoid of approximately his height and weight. WhileJacko is disguised, a creature that takes the Study action to inspectJacko’s appearance can make a DC 13 Intelligence (Investigation)check, discerning his disguise on a successful check.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "Jacko makes two Poison Dagger attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Poison Dagger",
+          "description": "Melee or Ranged Attack Roll: +5, reach 5 ft. orrange 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage plus 3 (1d6) Poisondamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Cunning Action",
+          "description": "Jacko takes the Dash, Disengage, or Hide action.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Dagger (6), Disguise Kit",
+      "tags": [
+        "Humanoide",
+        "ND 1",
+        "Halfl ing"
+      ]
+    },
+    {
+      "id": "hotb-knight",
+      "name": "Knight",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 18,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 52,
+      "hitDice": "8d8 + 16",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 16,
+        "dex": 11,
+        "con": 14,
+        "int": 11,
+        "wis": 11,
+        "cha": 15
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": 4,
+        "int": null,
+        "wis": 2,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Frightened",
+      "senses": "Passive Perception 10",
+      "languages": "Common plus one other language",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The knight makes two attacks, using Greatsword orHeavy Crossbow in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Greatsword",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3)Slashing damage plus 4 (1d8) Radiant damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Heavy Crossbow",
+          "description": "Ranged Attack Roll: +2, range 100/400 ft. Hit: 11 (2d10) Piercing damage plus 4 (1d8) Radiant damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Parry",
+          "description": "Trigger: The knight is hit by a melee attack roll while holding aweapon. Response: The knight adds 2 to its AC against that attack, possibly causing it to miss.",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Greatsword, Heavy Crossbow, Plate Armor",
+      "tags": [
+        "Humanoide",
+        "ND 3",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-kobold-warrior",
+      "name": "Kobold Warrior",
+      "size": "Pequeno",
+      "type": "Dragão",
+      "subtype": "",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 7,
+      "hitDice": "3d6 - 3",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 7,
+        "dex": 15,
+        "con": 9,
+        "int": 8,
+        "wis": 7,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 8",
+      "languages": "Common, Draconic",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Pack Tactics",
+          "description": "The kobold has Advantage on an attack roll against acreature if at least one of the kobold’s allies is within 5 feet of thecreature and the ally doesn’t have the Incapacitated condition.",
+          "recharge": ""
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "description": "While in sunlight, the kobold hasDisadvantage on ability checks and attack rolls.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Dagger",
+          "description": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60ft. Hit: 4 (1d4 + 2) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Daggers (3)",
+      "tags": [
+        "Dragão",
+        "ND 1/8"
+      ]
+    },
+    {
+      "id": "hotb-kuo-toa-marauder",
+      "name": "Kuo-Toa Marauder",
+      "size": "Médio",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 22,
+      "hitDice": "4d8 + 4",
+      "speed": "30 ft., Swim 30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 120 ft., Truesight 30 ft.; Passive Perception10",
+      "languages": "Common, Undercommon",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Amphibious",
+          "description": "The kuo-toa can breathe air and water.",
+          "recharge": ""
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "description": "While in sunlight, the kuo-toa hasDisadvantage on ability checks and attack rolls.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Brine Slicer",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2)Slashing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Slippery",
+          "description": "The kuo-toa takes the Disengage action.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 1/2"
+      ]
+    },
+    {
+      "id": "hotb-lizardfolk-warden",
+      "name": "Lizardfolk Warden",
+      "size": "Médio",
+      "type": "Elemental",
+      "subtype": "",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 32,
+      "hitDice": "5d8 + 10",
+      "speed": "30 ft., Swim 30 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 12,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +5, Survival +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 11",
+      "languages": "Common, Draconic, Primordial (Terran)",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Hold Breath",
+          "description": "The lizardfolk can hold its breath for 15 minutes.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The lizardfolk makes one Bite attack and one BonePike attack.",
+          "recharge": ""
+        },
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage plus 3 (1d6) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Bone Pike",
+          "description": "Melee Attack Roll: +4, reach 10 ft. Hit: 7 (1d10 + 2)Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Poison Spit",
+          "description": "Ranged Attack Roll: +4, range 60 ft. Hit: 12 (3d6 + 2)Poison damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Shield",
+      "tags": [
+        "Elemental",
+        "ND 1"
+      ]
+    },
+    {
+      "id": "hotb-mimic",
+      "name": "Mimic",
+      "size": "Médio",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 58,
+      "hitDice": "9d8 + 18",
+      "speed": "20 ft.",
+      "abilities": {
+        "str": 17,
+        "dex": 12,
+        "con": 15,
+        "int": 5,
+        "wis": 13,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Acid",
+      "conditionImmunities": "Prone",
+      "senses": "Darkvision 60 ft.; Passive Perception 11",
+      "languages": "None",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Adhesive (Object Form Only)",
+          "description": "The mimic adheres to anything thattouches it. A Huge or smaller creature adhered to the mimic has theGrappled condition (escape DC 13). Ability checks made to escapethis grapple have Disadvantage.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +5 (with Advantage if the target is Grappledby the mimic), reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage—or 12 (2d8 + 3) Piercing damage if the target is Grappled by the mimic—plus 4 (1d8) Acid damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Pseudopod",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3)Bludgeoning damage plus 4 (1d8) Acid damage. If the target is aLarge or smaller creature, it has the Grappled condition (escape DC13). Ability checks made to escape this grapple have Disadvantage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Shape-Shift",
+          "description": "The mimic shape-shifts to resemble a Medium orSmall object while retaining its game statistics, or it returns to itstrue blob form. Any equipment it is wearing or carrying isn’ttransformed.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Monstruosidade",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-minotaur-of-baphomet",
+      "name": "Minotaur of Baphomet",
+      "size": "Grande",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 85,
+      "hitDice": "10d10 + 30",
+      "speed": "40 ft.",
+      "abilities": {
+        "str": 18,
+        "dex": 11,
+        "con": 16,
+        "int": 6,
+        "wis": 16,
+        "cha": 9
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +7, Survival +7",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 17",
+      "languages": "Abyssal",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Abyssal Glaive",
+          "description": "Melee Attack Roll: +6, reach 10 ft. Hit: 10 (1d12 +4) Slashing damage plus 10 (3d6) Necrotic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Gore",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 18 (4d6+ 4) Piercing damage. If the target is a Large or smaller creature andthe minotaur moved 10+ feet straight toward it immediately beforethe hit, the target takes an extra 10 (3d6) Piercing damage and hasthe Prone condition.",
+          "recharge": "Recharge 5-6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Monstruosidade",
+        "ND 3"
+      ]
+    },
+    {
+      "id": "hotb-narthus",
+      "name": "Narthus",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "Human",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 22,
+      "hitDice": "4d8 + 4",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 11,
+        "con": 12,
+        "int": 10,
+        "wis": 14,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Medicine +4, Religion +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 12",
+      "languages": "Common",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "Narthus makes two attacks using Vile Mace or FatefulBolt in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Vile Mace",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2)Bludgeoning damage plus 3 (1d6) Necrotic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Fateful Bolt",
+          "description": "Ranged Attack Roll: +4, range 120 ft. Hit: 8 (1d12 + 2)Necrotic damage, and the next attack roll made against the targetbefore the end of Narthus’s next turn has Advantage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Chain Shirt, Mace",
+      "tags": [
+        "Humanoide",
+        "ND 1",
+        "Human"
+      ]
+    },
+    {
+      "id": "hotb-noble",
+      "name": "Noble",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 9,
+      "hitDice": "2d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 11,
+        "dex": 12,
+        "con": 11,
+        "int": 12,
+        "wis": 14,
+        "cha": 16
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Deception +5, Insight +4, Persuasion +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 12",
+      "languages": "Common plus two other languages",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Rapier",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercingdamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Parry",
+          "description": "Trigger: The noble is hit by a melee attack roll while holding aweapon. Response: The noble adds 2 to its AC against that attack, possibly causing it to miss.",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Breastplate, Rapier",
+      "tags": [
+        "Humanoide",
+        "ND 1/8",
+        "ou Pequeno"
+      ]
+    },
+    {
+      "id": "hotb-nothic",
+      "name": "Nothic",
+      "size": "Médio",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 45,
+      "hitDice": "6d8 + 18",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 14,
+        "dex": 16,
+        "con": 16,
+        "int": 13,
+        "wis": 10,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Arcana +3, Insight +4, Perception +4, Stealth +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Truesight 120 ft.; Passive Perception 14",
+      "languages": "Undercommon",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The nothic makes two Claw attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Claw",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashingdamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Rotting Gaze",
+          "description": "Constitution Saving Throw: DC 13, one creature thenothic can see within 120 feet. Failure: 17 (5d6) Necrotic damage. Success: Half damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Weird Insight",
+          "description": "Wisdom Saving Throw: DC 14, onecreature the nothic can see within 120 feet. Failure: The nothic magically learns one fact or secret about the target.",
+          "recharge": "Recharge 6"
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-ogre",
+      "name": "Ogre",
+      "size": "Grande",
+      "type": "Gigante",
+      "subtype": "",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 11,
+      "acNote": "",
+      "initiativeBonus": -1,
+      "hp": 68,
+      "hitDice": "8d10 + 24",
+      "speed": "40 ft.",
+      "abilities": {
+        "str": 19,
+        "dex": 8,
+        "con": 16,
+        "int": 5,
+        "wis": 7,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 8",
+      "languages": "Common, Giant",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Greatclub",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4)Bludgeoning damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Javelin",
+          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range30/120 ft. Hit: 11 (2d6 + 4) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Greatclub, Javelins (3)",
+      "tags": [
+        "Gigante",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-ogre-zombie",
+      "name": "Ogre Zombie",
+      "size": "Grande",
+      "type": "Morto-vivo",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 8,
+      "acNote": "",
+      "initiativeBonus": -2,
+      "hp": 85,
+      "hitDice": "9d10 + 36",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 19,
+        "dex": 6,
+        "con": 18,
+        "int": 3,
+        "wis": 6,
+        "cha": 5
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": 0,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Poison",
+      "conditionImmunities": "Exhaustion, Poisoned",
+      "senses": "Darkvision 60 ft.; Passive Perception 8",
+      "languages": "Understands Common and Giant but can’t speak",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Undead Fortitude",
+          "description": "If damage reduces the zombie to 0 Hit Points, itmakes a Constitution saving throw (DC 5 plus the damage taken)unless the damage is Radiant or from a Critical Hit. On a successfulsave, the zombie drops to 1 Hit Point instead.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Slam",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4)Bludgeoning damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Morto-vivo",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "hotb-owlbear",
+      "name": "Owlbear",
+      "size": "Grande",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 59,
+      "hitDice": "7d10 + 21",
+      "speed": "40 ft., Climb 40 ft.",
+      "abilities": {
+        "str": 20,
+        "dex": 12,
+        "con": 17,
+        "int": 3,
+        "wis": 12,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 15",
+      "languages": "None",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The owlbear makes two Rend attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Rend",
+          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d8 + 5) Slashingdamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Monstruosidade",
+        "ND 3"
+      ]
+    },
+    {
+      "id": "hotb-pral",
+      "name": "Pral",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "Human",
+      "alignment": "Leal e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 52,
+      "hitDice": "8d8 +16",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 16,
+        "con": 14,
+        "int": 14,
+        "wis": 11,
+        "cha": 14
+      },
+      "saves": {
+        "str": null,
+        "dex": 5,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Athletics +4, Deception +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 10",
+      "languages": "Common",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Rapier",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercingdamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Light Crossbow",
+          "description": "Ranged Attack Roll: +5, range 80/320 ft. Hit: 7 (1d8 + 3) Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Parry",
+          "description": "Trigger: Pral is hit with a melee attack roll while holding aweapon. Response: Pral adds 2 to his AC against that attack, potentially causing the attack to miss.",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor, Light Crossbow, Rapier",
+      "tags": [
+        "Humanoide",
+        "ND 1",
+        "Human"
+      ]
+    },
+    {
+      "id": "hotb-red-dragon-wyrmling",
+      "name": "Red Dragon Wyrmling",
+      "size": "Médio",
+      "type": "Dragão",
+      "subtype": "Chromatic",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 17,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 75,
+      "hitDice": "10d8 + 30",
+      "speed": "30 ft., Climb 30 ft., Fly 60 ft.",
+      "abilities": {
+        "str": 19,
+        "dex": 10,
+        "con": 17,
+        "int": 12,
+        "wis": 11,
+        "cha": 15
+      },
+      "saves": {
+        "str": null,
+        "dex": 2,
+        "con": null,
+        "int": null,
+        "wis": 2,
+        "cha": null
+      },
+      "skills": "Perception +4, Stealth +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Fire",
+      "conditionImmunities": "",
+      "senses": "Blindsight 10 ft., Darkvision 60 ft.; Passive Perception14",
+      "languages": "Draconic",
+      "cr": "4",
+      "xp": 1100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The dragon makes two Rend attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Rend",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (1d10 + 4) Slashingdamage plus 3 (1d6) Fire damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Fire Breath",
+          "description": "Dexterity Saving Throw: DC 13, eachcreature in a 15-foot Cone. Failure: 24 (7d6) Fire damage. Success: Half damage.",
+          "recharge": "Recharge 5-6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Dragão",
+        "ND 4",
+        "Chromatic"
+      ]
+    },
+    {
+      "id": "hotb-skeleton",
+      "name": "Skeleton",
+      "size": "Médio",
+      "type": "Morto-vivo",
+      "subtype": "",
+      "alignment": "Leal e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 13,
+      "hitDice": "2d8 + 4",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 10,
+        "dex": 16,
+        "con": 15,
+        "int": 6,
+        "wis": 8,
+        "cha": 5
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "Bludgeoning",
+      "resistances": "",
+      "damageImmunities": "Poison",
+      "conditionImmunities": "Exhaustion, Poisoned",
+      "senses": "Darkvision 60 ft.; Passive Perception 9",
+      "languages": "Understands Common plus one other language butcan’t speak",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Shortsword",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3)Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Shortbow",
+          "description": "Ranged Attack Roll: +5, range 80/320 ft. Hit: 6 (1d6 + 3)Piercing damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Shortbow, Shortsword",
+      "tags": [
+        "Morto-vivo",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "hotb-sprite-skirmisher",
+      "name": "Sprite Skirmisher",
+      "size": "Miúdo",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Neutro e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 10,
+      "hitDice": "4d4",
+      "speed": "10 ft., Fly 40 ft.",
+      "abilities": {
+        "str": 3,
+        "dex": 18,
+        "con": 10,
+        "int": 14,
+        "wis": 13,
+        "cha": 11
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +3, Stealth +8",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 13",
+      "languages": "Common, Elvish, Sylvan",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Needle Sword",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4)Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Enchanting Bow",
+          "description": "Ranged Attack Roll: +6, range 40/160 ft. Hit: 1Piercing damage, and the target has the Charmed condition untilthe start of the sprite’s next turn.",
+          "recharge": ""
+        },
+        {
+          "name": "Heart Sight",
+          "description": "Charisma Saving Throw: DC 10, one creature within 5feet the sprite can see (Celestials, Fiends, Undead automatically failthe save). Failure: The sprite knows the target’s emotions.",
+          "recharge": ""
+        },
+        {
+          "name": "Invisibility",
+          "description": "The sprite has the Invisible condition for 1 minute. Thiseff ect ends early immediately after the sprite makes an attack roll ordeals damage, or if the sprite has the Incapacitated condition.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "hotb-steam-mephit",
+      "name": "Steam Mephit",
+      "size": "Pequeno",
+      "type": "Elemental",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 10,
+      "acNote": "",
+      "initiativeBonus": 0,
+      "hp": 17,
+      "hitDice": "5d6",
+      "speed": "30 ft., Fly 30 ft.",
+      "abilities": {
+        "str": 5,
+        "dex": 11,
+        "con": 10,
+        "int": 11,
+        "wis": 10,
+        "cha": 12
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +2",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Fire, Poison",
+      "conditionImmunities": "Exhaustion, Poisoned",
+      "senses": "Darkvision 60 ft.; Passive Perception 10",
+      "languages": "Primordial (Aquan, Ignan)",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Blurred Form",
+          "description": "Attack rolls against the mephit are made withDisadvantage unless the mephit has the Incapacitated condition.",
+          "recharge": ""
+        },
+        {
+          "name": "Death Burst",
+          "description": "The mephit explodes when it dies. Dexterity SavingThrow: DC 10, each creature in a 5-foot Emanation originating fromthe mephit. Failure: 5 (2d4) Fire damage. Success: Half damage.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Claw",
+          "description": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Slashing damage plus 2 (1d4) Fire damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Steam Breath",
+          "description": "Constitution Saving Throw: DC 10, each creature in a 15-foot Cone. Failure: 5 (2d4) Fire damage, andthe target’s Speed decreases by 10 feet until the end of the mephit’s next turn. Success: Half damage only. Failure or Success: Being underwaterdoesn’t grant Resistance to this Fire damage.",
+          "recharge": "Recharge 6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Elemental",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "hotb-stirge",
+      "name": "Stirge",
+      "size": "Miúdo",
+      "type": "Monstruosidade",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 5,
+      "hitDice": "2d4",
+      "speed": "10 ft., Fly 40 ft.",
+      "abilities": {
+        "str": 4,
+        "dex": 16,
+        "con": 11,
+        "int": 2,
+        "wis": 8,
+        "cha": 6
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft.; Passive Perception 9",
+      "languages": "None",
+      "cr": "1/8",
+      "xp": 25,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Proboscis",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3)Piercing damage, and the stirge attaches to the target. While attached, the stirge can’t make Proboscis attacks, and the targettakes 5 (2d4) Necrotic damage at the start of each of the stirge’sturns. The stirge can detach itself by spending 5 feet of its movement. Thetarget or a creature within 5 feet of it can detach the stirge as anaction.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Monstruosidade",
+        "ND 1/8"
+      ]
+    },
+    {
+      "id": "hotb-vinx",
+      "name": "Vinx",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "Dwarf",
+      "alignment": "Caótico e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 11,
+      "hitDice": "2d8 + 2",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 11,
+        "dex": 14,
+        "con": 12,
+        "int": 11,
+        "wis": 13,
+        "cha": 11
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +5, Stealth +6, Survival +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 15",
+      "languages": "Common, Dwarvish",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "Vinx makes two attacks, using Shortsword and Sling inany combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Shortsword",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2)Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Sling",
+          "description": "Ranged Attack Roll: +4, range 30/120 ft. Hit: 4 (1d4 + 2)Bludgeoning damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Leather Armor, Shortsword, Sling",
+      "tags": [
+        "Humanoide",
+        "ND 1/4",
+        "Dwarf"
+      ]
+    },
+    {
+      "id": "hotb-wight-lifedrinker",
+      "name": "Wight Lifedrinker",
+      "size": "Médio",
+      "type": "Morto-vivo",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 82,
+      "hitDice": "11d8 + 33",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 14,
+        "con": 16,
+        "int": 10,
+        "wis": 13,
+        "cha": 15
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +3, Stealth +4",
+      "vulnerabilities": "",
+      "resistances": "Necrotic",
+      "damageImmunities": "Poison",
+      "conditionImmunities": "Exhaustion, Poisoned",
+      "senses": "Darkvision 60 ft.; Passive Perception 13",
+      "languages": "Common plus one other language",
+      "cr": "3",
+      "xp": 700,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Sunlight Sensitivity",
+          "description": "While in sunlight, the wight has Disadvantageon ability checks and attack rolls.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The wight makes two attacks, using Necrotic Sword orNecrotic Bow in any combination. It can replace one attack with ause of Drink Life.",
+          "recharge": ""
+        },
+        {
+          "name": "Necrotic Sword",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2)Slashing damage plus 4 (1d8) Necrotic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Necrotic Bow",
+          "description": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8+ 2) Piercing damage plus 4 (1d8) Necrotic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Drink Life",
+          "description": "Constitution Saving Throw: DC 13, onecreature within 5 feet. Failure: 6 (1d8 + 2) Necrotic damage, and thewight regains a number of Hit Points equal to the Necrotic damagetaken.",
+          "recharge": "Recharge 5-6"
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Studded Leather Armor",
+      "tags": [
+        "Morto-vivo",
+        "ND 3"
+      ]
+    },
+    {
+      "id": "hotb-zombie",
+      "name": "Zombie",
+      "size": "Médio",
+      "type": "Morto-vivo",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Heroes of the Borderlands",
+      "ac": 8,
+      "acNote": "",
+      "initiativeBonus": -2,
+      "hp": 15,
+      "hitDice": "2d8 + 6",
+      "speed": "20 ft.",
+      "abilities": {
+        "str": 13,
+        "dex": 6,
+        "con": 16,
+        "int": 3,
+        "wis": 6,
+        "cha": 5
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": 0,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Poison",
+      "conditionImmunities": "Exhaustion, Poisoned",
+      "senses": "Darkvision 60 ft.; Passive Perception 8",
+      "languages": "Understands Common plus one other language butcan’t speak",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Undead Fortitude",
+          "description": "If damage reduces the zombie to 0 Hit Points, itmakes a Constitution saving throw (DC 5 plus the damage taken)unless the damage is Radiant or from a Critical Hit. On a successfulsave, the zombie drops to 1 Hit Point instead.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Slam",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoningdamage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Morto-vivo",
+        "ND 1/4"
+      ]
+    }
+  ]
+}

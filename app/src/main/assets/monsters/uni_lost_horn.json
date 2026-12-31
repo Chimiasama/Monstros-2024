@@ -1,0 +1,610 @@
+{
+  "source": "Uni and the Hunt for the Lost Horn",
+  "edition": "D&D 5.5 (2024)",
+  "version": "1.0",
+  "monsters": [
+    {
+      "id": "uni-blink-dog",
+      "name": "Blink Dog",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Leal e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 16,
+      "hitDice": "3d8 + 3",
+      "speed": "40 ft.",
+      "abilities": {
+        "str": 12,
+        "dex": 17,
+        "con": 12,
+        "int": 10,
+        "wis": 13,
+        "cha": 11
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +5, Stealth +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 15",
+      "languages": "Blink Dog, understands Sylvan but can’t speak it",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3)",
+          "recharge": ""
+        },
+        {
+          "name": "Piercing damage",
+          "description": "",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Teleport",
+          "description": "The dog teleports up to 40 feet to an unoccupied space it can see.",
+          "recharge": "Recharge 4–6"
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "uni-bugbear-warrior",
+      "name": "Bugbear Warrior",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "Goblinoid",
+      "alignment": "Caótico e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 14,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 33,
+      "hitDice": "6d8 + 6",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 15,
+        "dex": 14,
+        "con": 13,
+        "int": 8,
+        "wis": 11,
+        "cha": 9
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "languages": "Common, Goblin",
+      "cr": "1",
+      "xp": 200,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Abduct",
+          "description": "The bugbear’s Speed isn’t halved when it moves a creature Grappled by it.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Unarmed Strike",
+          "description": "Melee Attack Roll: +4, Reach 10 ft. Hit: 6 (1d8 + 2) Bludgeoning damage, and if the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12). Until this Grappled ends, the bugbear can’t make an Unarmed Strike against another target.",
+          "recharge": ""
+        },
+        {
+          "name": "Light Hammer",
+          "description": "Melee or Ranged Attack Roll: +4 (with Advantage if the target is Grappled by the bugbear), reach 10 ft. or range 20/60 ft. Hit: 9 (3d4 + 2) Bludgeoning damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "Equipamento: Hide Armor, three Light Hammers",
+      "tags": [
+        "Fada",
+        "ND 1"
+      ]
+    },
+    {
+      "id": "uni-bullywug-bog-sage",
+      "name": "Bullywug Bog Sage",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Qualquer Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 16,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 52,
+      "hitDice": "8d8 + 16",
+      "speed": "30 ft., Swim 30 ft.",
+      "abilities": {
+        "str": 8,
+        "dex": 16,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 16
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": 4,
+        "int": null,
+        "wis": null,
+        "cha": 5
+      },
+      "skills": "Stealth +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 11",
+      "languages": "Bullywug, Common",
+      "cr": "4",
+      "xp": 1100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Amphibious",
+          "description": "The bullywug can breathe air and water. Speak with Frogs and Toads. The bullywug can communicate simple concepts to frogs and toads when it speaks in Bullywug.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The bullywug makes two Putrid",
+          "recharge": ""
+        },
+        {
+          "name": "Staff attacks",
+          "description": "",
+          "recharge": ""
+        },
+        {
+          "name": "Putrid Staff",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 10 (3d6) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting (Sorcerer)",
+          "description": "The bullywug casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 13): At Will: Dancing Lights, Ray of Sickness (level 2 version) 2/Day Each: Fog Cloud, Grease 1/Day: Vitriolic Sphere",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Leap",
+          "description": "The bullywug can jump up to 30 feet by spending 10 feet of movement. Appendix B: Creatures Appendix B: Creatures 13",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 4"
+      ]
+    },
+    {
+      "id": "uni-bullywug-warrior",
+      "name": "Bullywug Warrior",
+      "size": "Médio",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Qualquer Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 11,
+      "hitDice": "2d8 + 2",
+      "speed": "30 ft., Swim 40 ft.",
+      "abilities": {
+        "str": 12,
+        "dex": 14,
+        "con": 13,
+        "int": 7,
+        "wis": 10,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Stealth +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 10",
+      "languages": "Bullywug, Common",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Amphibious",
+          "description": "The bullywug can breathe air and water. Speak with Frogs and Toads. The bullywug can communicate simple concepts to frogs and toads when it speaks in Bullywug.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Insectile Rapier",
+          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage plus 2 (1d4) Poison damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Leap",
+          "description": "The bullywug can jump up to 30 feet by spending 10 feet of movement.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "uni-mage",
+      "name": "Mage",
+      "size": "Médio",
+      "type": "Humanoide",
+      "subtype": "ou Pequeno",
+      "alignment": "Qualquer Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 2,
+      "hp": 81,
+      "hitDice": "18d8",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 11
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": 6,
+        "wis": 4,
+        "cha": null
+      },
+      "skills": "Arcana +6, History +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 11",
+      "languages": "Common and any three languages",
+      "cr": "6",
+      "xp": 2300,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The mage makes three Arcane",
+          "recharge": ""
+        },
+        {
+          "name": "Burst attacks",
+          "description": "",
+          "recharge": ""
+        },
+        {
+          "name": "Arcane Burst",
+          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 120 ft. Hit: 16 (3d10) Force damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The mage casts one of the following spells using Intelligence as the spellcasting ability (spell save DC 14): At Will: Detect Magic, Light, Mage Armor (included above), Mage Hand, Prestidigitation 2/Day Each: Fireball, Fly, Suggestion 1/Day: Cone of Cold",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Counterspell",
+          "description": "The mage casts Counterspell in response to that spell’s trigger, using the same spellcasting ability in Spellcasting.",
+          "recharge": "1/Day"
+        },
+        {
+          "name": "Shield",
+          "description": "The mage casts Shield in response to that spell’s trigger, using the same spellcasting ability in Spellcasting. Appendix B: Creatures 14",
+          "recharge": "2/Day"
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Humanoide",
+        "ND 6"
+      ]
+    },
+    {
+      "id": "uni-sprite",
+      "name": "Sprite",
+      "size": "Miúdo",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Neutro e Bom",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 10,
+      "hitDice": "4d4",
+      "speed": "10 ft., Fly 40 ft.",
+      "abilities": {
+        "str": 3,
+        "dex": 18,
+        "con": 10,
+        "int": 14,
+        "wis": 13,
+        "cha": 11
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +3, Stealth +8",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 13",
+      "languages": "Common, Elvish, Sylvan",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Needle Sword",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4) Piercing damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Enchanting Bow",
+          "description": "Ranged Attack Roll: +6, range 40/160 ft. Hit: 1 Piercing damage, and the target has the Charmed condition until the start of the sprite’s next turn.",
+          "recharge": ""
+        },
+        {
+          "name": "Heart Sight",
+          "description": "Charisma Saving Throw: DC 10, one creature within 5 feet the sprite can see. Celestials, Fiends, and Undead automatically fail the save. Failure: The sprite knows the target’s emotions and alignment.",
+          "recharge": ""
+        },
+        {
+          "name": "Invisibility",
+          "description": "The sprite casts Invisibility on itself, requiring no spell components and using Charisma as the spellcasting ability.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "uni-warhorse",
+      "name": "Warhorse",
+      "size": "Grande",
+      "type": "Besta",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 11,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 19,
+      "hitDice": "3d10 + 3",
+      "speed": "60 ft.",
+      "abilities": {
+        "str": 18,
+        "dex": 12,
+        "con": 13,
+        "int": 2,
+        "wis": 12,
+        "cha": 7
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": 3,
+        "cha": null
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Passive Perception 11",
+      "languages": "None",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Hooves",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (2d4 + 4) Bludgeoning damage. If the horse moved at least 20 feet straight toward the target immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and, if it is Huge or smaller, has the Prone condition.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Besta",
+        "ND 1/2"
+      ]
+    },
+    {
+      "id": "uni-worg",
+      "name": "Worg",
+      "size": "Grande",
+      "type": "Fada",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Uni and the Hunt for the Lost Horn",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 26,
+      "hitDice": "4d10 + 4",
+      "speed": "50 ft.",
+      "abilities": {
+        "str": 16,
+        "dex": 13,
+        "con": 13,
+        "int": 7,
+        "wis": 11,
+        "cha": 8
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "",
+      "senses": "Darkvision 60 ft., Passive Perception 14",
+      "languages": "Goblin, Worg",
+      "cr": "1/2",
+      "xp": 100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [],
+      "actions": [
+        {
+          "name": "Bite",
+          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the next attack roll made against the target before the start of the worg’s next turn has",
+          "recharge": ""
+        },
+        {
+          "name": "Advantage",
+          "description": "Bobby Niko Diana Presto Eric Sheila Hank",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Fada",
+        "ND 1/2"
+      ]
+    }
+  ]
+}

@@ -129,6 +129,13 @@ data class SourceBookPalette(
     val arcanaUnleashed: SourceBookStyle,
     val arcanaDeadfall: SourceBookStyle,
     val arcanaCompendium: SourceBookStyle,
+    val lorwyn: SourceBookStyle,
+    val netheril: SourceBookStyle,
+    val scions: SourceBookStyle,
+    val uni: SourceBookStyle,
+    val hellfire: SourceBookStyle,
+    val borderlands: SourceBookStyle,
+    val warcraft: SourceBookStyle,
     val fallbackBg: Color,
     val fallbackFg: Color
 ) {
@@ -141,6 +148,13 @@ data class SourceBookPalette(
             norm.contains("deadfall") -> arcanaDeadfall
             norm.contains("compendium") -> arcanaCompendium
             norm.contains("arcana unleashed") -> arcanaUnleashed
+            norm.contains("lorwyn") -> lorwyn
+            norm.contains("netheril") -> netheril
+            norm.contains("scions") -> scions
+            norm.contains("uni ") || norm.contains("lost horn") -> uni
+            norm.contains("hellfire") -> hellfire
+            norm.contains("borderlands") -> borderlands
+            norm.contains("warcraft") -> warcraft
             else -> SourceBookStyle(
                 shortCode = source.trim()
                     .split(Regex("\\s+"))
@@ -163,6 +177,13 @@ private val LightSourceBookPalette = SourceBookPalette(
     arcanaUnleashed = SourceBookStyle("AU", "Arcana Unl.", BookAuBgLight, BookAuFgLight),
     arcanaDeadfall = SourceBookStyle("AU:D", "Deadfall", BookAudBgLight, BookAudFgLight),
     arcanaCompendium = SourceBookStyle("AU:C", "AU Comp. (HB)", BookAucBgLight, BookAucFgLight),
+    lorwyn = SourceBookStyle("LFL", "Lorwyn", BookLflBgLight, BookLflFgLight),
+    netheril = SourceBookStyle("NF", "Netheril", BookNfBgLight, BookNfFgLight),
+    scions = SourceBookStyle("SEE", "Scions EE", BookSeeBgLight, BookSeeFgLight),
+    uni = SourceBookStyle("UNI", "Uni (2024)", BookUniBgLight, BookUniFgLight),
+    hellfire = SourceBookStyle("WHC", "Hellfire", BookWhcBgLight, BookWhcFgLight),
+    borderlands = SourceBookStyle("HotB", "Borderlands", BookHotbBgLight, BookHotbFgLight),
+    warcraft = SourceBookStyle("WoW", "WoW 2026", BookWowBgLight, BookWowFgLight),
     fallbackBg = BookOtherBgLight,
     fallbackFg = BookOtherFgLight
 )
@@ -174,6 +195,13 @@ private val DarkSourceBookPalette = SourceBookPalette(
     arcanaUnleashed = SourceBookStyle("AU", "Arcana Unl.", BookAuBgDark, BookAuFgDark),
     arcanaDeadfall = SourceBookStyle("AU:D", "Deadfall", BookAudBgDark, BookAudFgDark),
     arcanaCompendium = SourceBookStyle("AU:C", "AU Comp. (HB)", BookAucBgDark, BookAucFgDark),
+    lorwyn = SourceBookStyle("LFL", "Lorwyn", BookLflBgDark, BookLflFgDark),
+    netheril = SourceBookStyle("NF", "Netheril", BookNfBgDark, BookNfFgDark),
+    scions = SourceBookStyle("SEE", "Scions EE", BookSeeBgDark, BookSeeFgDark),
+    uni = SourceBookStyle("UNI", "Uni (2024)", BookUniBgDark, BookUniFgDark),
+    hellfire = SourceBookStyle("WHC", "Hellfire", BookWhcBgDark, BookWhcFgDark),
+    borderlands = SourceBookStyle("HotB", "Borderlands", BookHotbBgDark, BookHotbFgDark),
+    warcraft = SourceBookStyle("WoW", "WoW 2026", BookWowBgDark, BookWowFgDark),
     fallbackBg = BookOtherBgDark,
     fallbackFg = BookOtherFgDark
 )

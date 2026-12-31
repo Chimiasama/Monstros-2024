@@ -85,6 +85,27 @@ val BookAucFgLight = Color(0xFF335C1E)
 val BookOtherBgLight = Color(0xFFE4E9ED)
 val BookOtherFgLight = Color(0xFF334752)
 
+val BookLflBgLight = Color(0xFFFCE3F0)
+val BookLflFgLight = Color(0xFF8F1B57)
+
+val BookNfBgLight = Color(0xFFE3E1FA)
+val BookNfFgLight = Color(0xFF312E81)
+
+val BookSeeBgLight = Color(0xFFFBF0C9)
+val BookSeeFgLight = Color(0xFF6E4E04)
+
+val BookUniBgLight = Color(0xFFD9F1FC)
+val BookUniFgLight = Color(0xFF0A5878)
+
+val BookWhcBgLight = Color(0xFFEBDED9)
+val BookWhcFgLight = Color(0xFF5C2418)
+
+val BookHotbBgLight = Color(0xFFD4F0DE)
+val BookHotbFgLight = Color(0xFF115E38)
+
+val BookWowBgLight = Color(0xFFDDE7F0)
+val BookWowFgLight = Color(0xFF1B4965)
+
 // Source Book Badge Colors — Dark Theme
 val BookMmBgDark = Color(0xFF5E1B1A)
 val BookMmFgDark = Color(0xFFFFD6D1)
@@ -103,6 +124,27 @@ val BookAudFgDark = Color(0xFFB3EFE4)
 
 val BookAucBgDark = Color(0xFF28421B)
 val BookAucFgDark = Color(0xFFCBEAB9)
+
+val BookLflBgDark = Color(0xFF541838)
+val BookLflFgDark = Color(0xFFFFD0E8)
+
+val BookNfBgDark = Color(0xFF27245C)
+val BookNfFgDark = Color(0xFFD2CEFF)
+
+val BookSeeBgDark = Color(0xFF4A3608)
+val BookSeeFgDark = Color(0xFFFDE59B)
+
+val BookUniBgDark = Color(0xFF103F54)
+val BookUniFgDark = Color(0xFFB8EAFF)
+
+val BookWhcBgDark = Color(0xFF4A231B)
+val BookWhcFgDark = Color(0xFFF9CFC5)
+
+val BookHotbBgDark = Color(0xFF12452B)
+val BookHotbFgDark = Color(0xFFB0EECA)
+
+val BookWowBgDark = Color(0xFF1C384B)
+val BookWowFgDark = Color(0xFFC4E1F5)
 
 val BookOtherBgDark = Color(0xFF2D3941)
 val BookOtherFgDark = Color(0xFFD1DFE8)

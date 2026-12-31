@@ -1,0 +1,707 @@
+{
+  "source": "Netheril's Fall",
+  "edition": "D&D 5.5 (2024)",
+  "version": "1.0",
+  "monsters": [
+    {
+      "id": "nf-eldritch-eddy",
+      "name": "Eldritch Eddy",
+      "size": "Grande",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Caótico e Neutro",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 11,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 144,
+      "hitDice": "17d10 + 51",
+      "speed": "10 ft.; Fly 40 ft. (hover)",
+      "abilities": {
+        "str": 10,
+        "dex": 12,
+        "con": 16,
+        "int": 12,
+        "wis": 9,
+        "cha": 17
+      },
+      "saves": {
+        "str": null,
+        "dex": 4,
+        "con": null,
+        "int": 4,
+        "wis": null,
+        "cha": 6
+      },
+      "skills": "",
+      "vulnerabilities": "",
+      "resistances": "Force",
+      "damageImmunities": "Fire, Lightning",
+      "conditionImmunities": "Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
+      "senses": "Blindsight 60 ft.; Passive Perception 9",
+      "languages": "Understands Common plus one other languagebut can’t speak",
+      "cr": "6",
+      "xp": 2300,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The eddy has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The eddy makes two attacks, using Searing Swipe orArcane Bolt in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Searing Swipe",
+          "description": "Melee Attack Roll: +6, reach 10 ft. Hit: 13 (3d6 + 3)Fire or Lightning damage (eddy’s choice).",
+          "recharge": ""
+        },
+        {
+          "name": "Arcane Bolt",
+          "description": "Ranged Attack Roll: +6, range 120 ft. Hit: 14 (2d10 +3) Force damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Eldritch Overload",
+          "description": "Trigger: The eddy takes damage. Response—Strength Saving Throw: DC 14, each creature of the eddy’s choicein a 5-foot Emanation originating from the eddy. Failure: 7 (2d6)Force damage, and the target has the Prone condition. Magen Versatile Servants Formed from Magic",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Constructo",
+        "ND 6"
+      ]
+    },
+    {
+      "id": "nf-caldron-magen",
+      "name": "Caldron Magen",
+      "size": "Médio",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 20,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 67,
+      "hitDice": "9d8 + 27",
+      "speed": "30 ft.",
+      "abilities": {
+        "str": 18,
+        "dex": 13,
+        "con": 16,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +4",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Acid, Poison",
+      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
+      "senses": "Passive Perception 14",
+      "languages": "Understands Common plus two other languages butcan’t speak",
+      "cr": "4",
+      "xp": 1100,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Disintegration",
+          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "recharge": ""
+        },
+        {
+          "name": "Magic Resistance",
+          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The magen makes two attacks, using Extended Fistor Acid Spittle in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Extended Fist",
+          "description": "Melee Attack Roll: +6, reach 15 ft. Hit: 8 (1d8 + 4)Bludgeoning damage plus 5 (1d10) Acid damage. If the target is aMedium or smaller creature, it has the Grappled condition (escapeDC 14) from one of two fi sts.",
+          "recharge": ""
+        },
+        {
+          "name": "Acid Spittle",
+          "description": "Ranged Attack Roll: +6, range 60 ft. Hit: 13 (2d8 + 4)Acid damage.",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Constructo",
+        "ND 4"
+      ]
+    },
+    {
+      "id": "nf-terran-magen",
+      "name": "Terran Magen",
+      "size": "Médio",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 21,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 121,
+      "hitDice": "22d8 + 22",
+      "speed": "30 ft., Fly 20 ft. (hover)",
+      "abilities": {
+        "str": 16,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 18,
+        "cha": 10
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": 7,
+        "cha": null
+      },
+      "skills": "Perception +7",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Poison, Thunder",
+      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
+      "senses": "Passive Perception 17",
+      "languages": "Understands Common plus two other languagesbut can’t speak",
+      "cr": "8",
+      "xp": 3900,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [
+        {
+          "name": "Disintegration",
+          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "recharge": ""
+        },
+        {
+          "name": "Magic Resistance",
+          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The magen makes two attacks, using Hammer Fist orThunderous Boom in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Hammer Fist",
+          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 16 (3d8 + 3)Bludgeoning damage plus 13 (3d8) Force damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Thunderous Boom",
+          "description": "Ranged Attack Roll: +7, range 60 ft. Hit: 28 (8d6) Thunder damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The magen casts one of the following spells, requiring no Material components and using Wisdom as the spellcastingability (spell save DC 15): At Will: Mage Hand, Mending, Prestidigitation 1/Day Each: Disintegrate, Move Earth, Stone Shape",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Constructo",
+        "ND 8"
+      ]
+    },
+    {
+      "id": "nf-virvos-magen",
+      "name": "Virvos Magen",
+      "size": "Médio",
+      "type": "Constructo",
+      "subtype": "",
+      "alignment": "Sem Tendência",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 21,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 110,
+      "hitDice": "17d8 + 34",
+      "speed": "30 ft., Fly 20 ft. (hover)",
+      "abilities": {
+        "str": 12,
+        "dex": 10,
+        "con": 14,
+        "int": 10,
+        "wis": 10,
+        "cha": 16
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "Poison, Psychic",
+      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
+      "senses": "Passive Perception 16",
+      "languages": "Understands Common plus two other languagesbut can’t speak",
+      "cr": "6",
+      "xp": 2300,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [
+        {
+          "name": "Disintegration",
+          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "recharge": ""
+        },
+        {
+          "name": "Magic Resistance",
+          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The magen makes two Psychic Blast attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Psychic Blast",
+          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. orrange 60 ft. Hit: 21 (6d6) Psychic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The magen casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14): At Will: Dancing Lights, Minor Illusion 1/Day Each: Hypnotic Pattern, Major Image Phaerimm Alien, Magic-Obsessed Manipulators",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Constructo",
+        "ND 6"
+      ]
+    },
+    {
+      "id": "nf-phaerimm-hatchling",
+      "name": "Phaerimm Hatchling",
+      "size": "Pequeno",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 12,
+      "acNote": "",
+      "initiativeBonus": 1,
+      "hp": 13,
+      "hitDice": "3d6 + 3",
+      "speed": "10 ft., Fly 30 ft. (hover)",
+      "abilities": {
+        "str": 11,
+        "dex": 12,
+        "con": 12,
+        "int": 14,
+        "wis": 16,
+        "cha": 14
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": null,
+        "wis": null,
+        "cha": null
+      },
+      "skills": "Perception +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Charmed",
+      "senses": "Truesight 60 ft.; Passive Perception 15",
+      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 30 ft.",
+      "cr": "1/4",
+      "xp": 50,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The phaerimm has Advantage on savingthrows against spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The phaerimm makes two Stinger attacks.",
+          "recharge": ""
+        },
+        {
+          "name": "Stinger",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Piercingdamage.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 12): At Will: Detect Thoughts, Mage Hand",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 1/4"
+      ]
+    },
+    {
+      "id": "nf-phaerimm-scout",
+      "name": "Phaerimm Scout",
+      "size": "Médio",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 13,
+      "acNote": "",
+      "initiativeBonus": 3,
+      "hp": 44,
+      "hitDice": "8d8 + 8",
+      "speed": "10 ft., Fly 40 ft.",
+      "abilities": {
+        "str": 12,
+        "dex": 13,
+        "con": 12,
+        "int": 15,
+        "wis": 16,
+        "cha": 16
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": null,
+        "int": 4,
+        "wis": null,
+        "cha": 5
+      },
+      "skills": "Perception +5",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Charmed",
+      "senses": "Truesight 60 ft.; Passive Perception 15",
+      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "cr": "2",
+      "xp": 450,
+      "lairXp": null,
+      "proficiencyBonus": 2,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The phaerimm has Advantage on savingthrows against spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The phaerimm makes two attacks, using Stinger orMindwarp Ray in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Stinger",
+          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercingdamage plus 9 (2d8) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Mindwarp Ray",
+          "description": "Ranged Attack Roll: +5, range 120 ft. Hit: 6 (1d6 +3) Psychic damage, and the target has the Charmed condition untilthe start of the phaerimm’s next turn.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 13): At Will: Detect Magic, Detect Thoughts, Mage Hand 1/Day: Clairvoyance",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [],
+      "reactions": [
+        {
+          "name": "Uncanny Dodge",
+          "description": "Trigger: The phaerimm is hit by an attack roll. Response: The phaerimm halves the damage (round down) it takesfrom that attack.",
+          "recharge": ""
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 2"
+      ]
+    },
+    {
+      "id": "nf-phaerimm-agent",
+      "name": "Phaerimm Agent",
+      "size": "Grande",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 15,
+      "acNote": "",
+      "initiativeBonus": 4,
+      "hp": 123,
+      "hitDice": "19d10 + 19",
+      "speed": "10 ft., Fly 40 ft. (hover)",
+      "abilities": {
+        "str": 12,
+        "dex": 18,
+        "con": 12,
+        "int": 17,
+        "wis": 16,
+        "cha": 18
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": 4,
+        "int": 6,
+        "wis": 6,
+        "cha": 7
+      },
+      "skills": "Arcana +9, Insight +6, Perception +6",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Charmed",
+      "senses": "Truesight 120 ft.; Passive Perception 16",
+      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "cr": "8",
+      "xp": 3900,
+      "lairXp": null,
+      "proficiencyBonus": 3,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The phaerimm has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The phaerimm makes three attacks, using Dread Stingeror Mindwarp Ray in any combination.",
+          "recharge": ""
+        },
+        {
+          "name": "Dread Stinger",
+          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4)Piercing damage plus 13 (2d12) Poison damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Mindwarp Ray",
+          "description": "Ranged Attack Roll: +7, range 120 ft. Hit: 13 (2d8 + 4)Psychic damage, and the target has the Charmed condition until thestart of the phaerimm’s next turn.",
+          "recharge": ""
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15): At Will: Detect Magic, Detect Thoughts, Mage Hand 1/Day Each: Clairvoyance, Major Image, Synaptic Static",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Teleport",
+          "description": "The phaerimm teleports up to 30 feet to an unoccupiedspace it can see.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [
+        {
+          "name": "Protective Magic",
+          "description": "The phaerimm casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability asSpellcasting.",
+          "recharge": "3/Day"
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 8"
+      ]
+    },
+    {
+      "id": "nf-phaerimm-elder",
+      "name": "Phaerimm Elder",
+      "size": "Enorme",
+      "type": "Aberração",
+      "subtype": "",
+      "alignment": "Neutro e Mau",
+      "habitat": "",
+      "treasure": "",
+      "source": "Netheril's Fall",
+      "ac": 17,
+      "acNote": "",
+      "initiativeBonus": 8,
+      "hp": 218,
+      "hitDice": "23d12 + 69",
+      "speed": "30 ft., Fly 60 ft. (hover)",
+      "abilities": {
+        "str": 18,
+        "dex": 16,
+        "con": 17,
+        "int": 17,
+        "wis": 16,
+        "cha": 18
+      },
+      "saves": {
+        "str": null,
+        "dex": null,
+        "con": 8,
+        "int": 8,
+        "wis": 8,
+        "cha": 9
+      },
+      "skills": "Arcana +13, Insight +8, Perception +8",
+      "vulnerabilities": "",
+      "resistances": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Charmed, Frightened",
+      "senses": "Truesight 120 ft.; Passive Perception 18",
+      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "cr": "14",
+      "xp": 11500,
+      "lairXp": null,
+      "proficiencyBonus": 5,
+      "traits": [
+        {
+          "name": "Magic Resistance",
+          "description": "The phaerimm has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "recharge": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Multiattack",
+          "description": "The phaerimm makes three Mind Lash attacks. It can replace one attack with either (A) a Vicious Stinger attack or (B) a use ofSpellcasting to cast Command (level 3 version).",
+          "recharge": ""
+        },
+        {
+          "name": "Mind Lash",
+          "description": "Melee or Ranged Attack Roll: +9, reach 10 ft. or range 120ft. Hit: 32 (6d8 + 4) Psychic damage.",
+          "recharge": ""
+        },
+        {
+          "name": "Vicious Stinger",
+          "description": "Melee Attack Roll: +9, reach 5 ft. Hit: 11 (2d6 + 4)Piercing damage plus 26 (4d12) Poison damage, and the target’sSpeed is reduced to 0 feet until the start of the phaerimm’s next turn.",
+          "recharge": ""
+        },
+        {
+          "name": "Siphon Magic",
+          "description": "The phaerimm focuses on a magicitem it can see within 10 feet. When it does, the phaerimm drains themagic item of any charges. Regardless of whether charges aredrained, the phaerimm can cast Clairvoyance, Geas, Major Image, and Mirage Arcane one additional time that day.",
+          "recharge": "Recharge 5-6"
+        },
+        {
+          "name": "Spellcasting",
+          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 17): At Will: Command (level 3 version), Detect Magic, Detect Thoughts, Mage Hand 1/Day Each: Clairvoyance, Geas, Major Image, Mirage Arcane",
+          "recharge": ""
+        }
+      ],
+      "bonusActions": [
+        {
+          "name": "Teleport",
+          "description": "The phaerimm teleports up to 30 feet to an unoccupiedspace it can see.",
+          "recharge": ""
+        }
+      ],
+      "reactions": [
+        {
+          "name": "Protective Magic",
+          "description": "The phaerimm casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability asSpellcasting. Credits Lead Designer: Amanda Hamon Designers: Ron Lundeen, David Somerville Rules Developer: Makenzie De Armas Editors: Adrian Ng Di Spaltro (lead), Ayla Bondora, AmandaFrechin, Sadie Lowry, James Wyatt Art Director: Josh Herman Graphic Designers: Trystan Falcone (lead), Matt Cole Cover Illustrator: Olivier Bernard Interior Illustrators: Luca Bancone, Adam Cook, Álvaro CalvoEscudero, Julian Kok, Alejandro Pacheco, Samuel Perin, JohnTedrick, Zuzanna Wuzyk Cartographer: Mike Schley Consultants: Sameer Joseph, Alyssa Visscher Producers: Rob Hawkey (lead), Dan Tovar (lead), Bill Benham, Siera Bruggeman, Vanessa Hoskins DUNGEONS & DRAGONS, D&D, Wizards of the Coast, thedragon ampersand, Forgotten Realms, Player’s Handbook, Monster Manual, Dungeon Master’s Guide, all other Wizards ofthe Coast product names, and their respective logos are trademarks of Wizards of the Coast in the USA andother countries. All characters and their distinctive likenessesare property of Wizards of the Coast. This material is protected under the copyright laws of the United States of America.Any reproduction or unauthorized use of the material or artwork contained herein is prohibited without the express written permission of Wizards of the Coast. ©2025 Wizards of the Coast LLC, PO Box 707, Renton, WA98057-0707, USA. Manufactured by: Hasbro SA, Rue Emile-Boéchat 31, 2800 Delémont. CH. 50 CREDITS",
+          "recharge": "3/Day"
+        }
+      ],
+      "legendaryUses": 0,
+      "legendaryNote": "",
+      "legendaryActions": [],
+      "lore": "",
+      "tags": [
+        "Aberração",
+        "ND 14"
+      ]
+    }
+  ]
+}
