@@ -18,11 +18,15 @@ import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import android.util.Log
 import org.json.JSONObject
 import java.io.BufferedInputStream
+import java.io.InputStream
 import java.util.zip.GZIPInputStream
 
-private const val VECTOR_ASSET_FILE = "vector_creatures.json.gz"
+private const val TAG = "VectorCreatureArt"
+private const val VECTOR_ASSET_JSON = "vector_creatures.json"
+private const val VECTOR_ASSET_GZIP = "vector_creatures.json.gz"
 private const val VIEWPORT_WIDTH = 320f
 private const val VIEWPORT_HEIGHT = 200f
 
@@ -41,8 +45,9 @@ data class PackedVectorArt(
 
 /**
  * Loads all 649 custom creature vector illustrations from a single compact
- * gzipped asset (`assets/vector_creatures.json.gz`, ~83.5 KB instead of 649 XML files).
- * Renders losslessly onto Jetpack Compose Canvas with cached Path objects.
+ * gzipped asset (`assets/vector_creatures.json.gz`, ~83.5 KB in repo instead of 649 XML files).
+ * Android aapt2 strips `.gz` and decompresses it into `assets/vector_creatures.json` inside the APK,
+ * so the loader checks both filenames and auto-detects gzip magic bytes.
  */
 object VectorCreatureArtRegistry {
     @Volatile
@@ -55,7 +60,9 @@ object VectorCreatureArtRegistry {
         synchronized(this) {
             packedById?.let { return it }
             val loaded = loadFromAssets(context)
-            packedById = loaded
+            if (loaded.isNotEmpty()) {
+                packedById = loaded
+            }
             return loaded
         }
     }
@@ -82,13 +89,26 @@ object VectorCreatureArtRegistry {
         return parsed
     }
 
+    private fun openVectorAssetStream(context: Context): InputStream {
+        // aapt2 strips .gz and stores the uncompressed JSON under vector_creatures.json in APKs
+        return runCatching { context.assets.open(VECTOR_ASSET_JSON) }
+            .getOrElse { context.assets.open(VECTOR_ASSET_GZIP) }
+    }
+
+    private fun readJsonText(rawStream: InputStream): String {
+        val buffered = BufferedInputStream(rawStream)
+        buffered.mark(2)
+        val b0 = buffered.read()
+        val b1 = buffered.read()
+        buffered.reset()
+        val isGzip = (b0 == 0x1F && b1 == 0x8B)
+        val stream: InputStream = if (isGzip) GZIPInputStream(buffered) else buffered
+        return stream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+    }
+
     private fun loadFromAssets(context: Context): Map<String, PackedVectorArt> =
         runCatching {
-            val jsonText = context.assets.open(VECTOR_ASSET_FILE).use { raw ->
-                GZIPInputStream(BufferedInputStream(raw)).bufferedReader(Charsets.UTF_8).use {
-                    it.readText()
-                }
-            }
+            val jsonText = openVectorAssetStream(context).use { readJsonText(it) }
             val root = JSONObject(jsonText)
             val result = HashMap<String, PackedVectorArt>(root.length())
             val keys = root.keys()
@@ -117,6 +137,8 @@ object VectorCreatureArtRegistry {
                 result[id] = PackedVectorArt(id = id, paths = paths)
             }
             result
+        }.onFailure { err ->
+            Log.e(TAG, "Failed to load packed vector creature art", err)
         }.getOrDefault(emptyMap())
 
     private fun parseHexColorOrNull(hex: String): Color? {
