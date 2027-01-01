@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-crafted Arachnophobia-Safe cute goofy cartoon spider vector illustration.
+     Strictly smooth, hairless, rounded, happy expression, EXACTLY 2 big silly eyes,
+     bright pastel meadow background — zero image-generation quota used. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="200dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+
+    <!-- Bright cheerful pastel sky -->
+    <path
+        android:fillColor="#BFE9FF"
+        android:pathData="M0,0h320v200h-320z" />
+
+    <!-- Soft warm sun glow -->
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M262,42m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+    <path
+        android:fillColor="#FFE066"
+        android:pathData="M262,42m-17,0a17,17 0,1 1,34 0a17,17 0,1 1,-34 0" />
+
+    <!-- Fluffy pastel clouds -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,54c0,-9 8,-16 17,-16 3,-9 13,-14 23,-11 7,2 12,7 14,14 8,0 15,6 15,13 0,8 -7,14 -16,14H50c-9,0 -16,-6 -16,-14z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.88"
+        android:pathData="M188,68c0,-6 6,-11 12,-11 3,-6 10,-9 16,-7 5,2 8,5 9,10 6,0 10,4 10,9 0,5 -5,10 -11,10h-24c-7,0 -12,-5 -12,-11z" />
+
+    <!-- Rolling sunlit meadow hills -->
+    <path
+        android:fillColor="#9CE07F"
+        android:pathData="M0,148 Q80,120 170,144 T320,136 V200 H0 Z" />
+    <path
+        android:fillColor="#79C963"
+        android:pathData="M0,162 Q105,138 205,160 T320,152 V200 H0 Z" />
+
+    <!-- Cute meadow daisies -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,166m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M56,170m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M48,176m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M40,171m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M48,171m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <path
+        android:fillColor="#FFD6E7"
+        android:pathData="M268,164m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M276,168m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M268,174m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M260,169m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFF07C"
+        android:pathData="M268,169m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Soft ground shadow beneath buddy -->
+    <path
+        android:fillColor="#4E9641"
+        android:fillAlpha="0.35"
+        android:pathData="M160,164m-54,0a54,10 0,1 1,108 0a54,10 0,1 1,-108 0" />
+
+    <!-- Stubby rounded hairless noodle legs (LEFT side) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M126,110 Q96,86 78,104" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M122,120 Q88,116 74,136" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M128,132 Q98,138 92,158" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M140,140 Q122,148 118,164" />
+
+    <!-- Stubby rounded hairless noodle legs (RIGHT side) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M194,110 Q224,86 242,104" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M198,120 Q232,116 246,136" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M192,132 Q222,138 228,158" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#8E6FD8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M180,140 Q198,148 202,164" />
+
+    <!-- Cheerful tiny colorful socks/feet tips -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M78,104m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M74,136m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M92,158m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M118,164m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M242,104m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M246,136m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M228,158m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0 M202,164m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+
+    <!-- Plump smooth hairless round pastel body (plush cushion look) -->
+    <path
+        android:fillColor="#A78BFA"
+        android:strokeColor="#6D4BC3"
+        android:strokeWidth="3"
+        android:pathData="M160,104m-48,0a48,44 0,1 1,96 0a48,44 0,1 1,-96 0" />
+
+    <!-- Soft cute belly highlight -->
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M160,118m-32,0a32,24 0,1 1,64 0a32,24 0,1 1,-64 0" />
+
+    <!-- Cute glossy marshmallow sheen on top of head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.45"
+        android:pathData="M132,76c8,-8 22,-11 33,-8 -9,1 -18,6 -24,13 -3,3 -12,0 -9,-5z" />
+
+    <!-- Playful tiny tilted party bow / ribbon on top (extra silly!) -->
+    <path
+        android:fillColor="#FF7AA2"
+        android:strokeColor="#B83B67"
+        android:strokeWidth="2"
+        android:pathData="M180,62 L198,51 L194,69 Z" />
+    <path
+        android:fillColor="#FF7AA2"
+        android:strokeColor="#B83B67"
+        android:strokeWidth="2"
+        android:pathData="M180,62 L166,53 L168,70 Z" />
+    <path
+        android:fillColor="#FFC2D4"
+        android:strokeColor="#B83B67"
+        android:strokeWidth="2"
+        android:pathData="M180,62m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Silly raised eyebrows -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#4C3091"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M128,80 Q138,71 148,79" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#4C3091"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M172,77 Q183,68 193,78" />
+
+    <!-- EXACTLY TWO big silly goofy cartoon eyes (NEVER more than 2!) -->
+    <!-- Left eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4C3091"
+        android:strokeWidth="3"
+        android:pathData="M139,99m-15,0a15,16 0,1 1,30 0a15,16 0,1 1,-30 0" />
+    <!-- Right eye (slightly different size for extra goofiness!) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4C3091"
+        android:strokeWidth="3"
+        android:pathData="M181,98m-17,0a17,17 0,1 1,34 0a17,17 0,1 1,-34 0" />
+
+    <!-- Happy slightly-derpy cross-eyed pupils -->
+    <path
+        android:fillColor="#261C47"
+        android:pathData="M144,101m-6.5,0a6.5,6.5 0,1 1,13 0a6.5,6.5 0,1 1,-13 0" />
+    <path
+        android:fillColor="#261C47"
+        android:pathData="M175,99m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+
+    <!-- Sparkly white catchlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M142,98m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0 M173,96m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+
+    <!-- Rosy pastel cheeks -->
+    <path
+        android:fillColor="#FF99B8"
+        android:fillAlpha="0.72"
+        android:pathData="M124,116m-9,0a9,5.5 0,1 1,18 0a9,5.5 0,1 1,-18 0 M196,116m-9,0a9,5.5 0,1 1,18 0a9,5.5 0,1 1,-18 0" />
+
+    <!-- Big happy goofy open smile -->
+    <path
+        android:fillColor="#6B2158"
+        android:strokeColor="#4C3091"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M141,120 Q160,126 179,120 Q177,139 160,139 Q143,139 141,120 Z" />
+
+    <!-- Cute little happy pink tongue -->
+    <path
+        android:fillColor="#FF7AA2"
+        android:pathData="M151,134 Q160,127 169,134 Q165,139 160,139 Q155,139 151,134 Z" />
+
+    <!-- One tiny cute goofy buck-tooth (not fangs!) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M156,122 h8 v4 q0,2 -2,2 h-4 q-2,0 -2,-2 z" />
+
+    <!-- Tiny floating happy sparkles -->
+    <path
+        android:fillColor="#FFE066"
+        android:pathData="M88,70 L91,77 L98,80 L91,83 L88,90 L85,83 L78,80 L85,77 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M232,74 L234,79 L239,81 L234,83 L232,88 L230,83 L225,81 L230,79 Z" />
+
+</vector>

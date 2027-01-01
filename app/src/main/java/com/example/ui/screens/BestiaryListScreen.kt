@@ -34,6 +34,7 @@ import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.FilterList
 import androidx.compose.material.icons.outlined.Palette
+import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.SortByAlpha
 import androidx.compose.material.icons.outlined.UnfoldLess
@@ -121,6 +122,7 @@ fun BestiaryListScreen(
     onToggleFavorite: (Monster) -> Unit,
     onCreateMonster: () -> Unit,
     onOpenThemePicker: () -> Unit,
+    onOpenGallery: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var showFilterSheet by remember { mutableStateOf(false) }
@@ -169,7 +171,8 @@ fun BestiaryListScreen(
                     totalCount = stats.total,
                     customCount = stats.custom,
                     favoriteCount = stats.favorites,
-                    onOpenThemePicker = onOpenThemePicker
+                    onOpenThemePicker = onOpenThemePicker,
+                    onOpenGallery = onOpenGallery
                 )
             }
 
@@ -544,7 +547,8 @@ private fun BestiaryHeroHeader(
     totalCount: Int,
     customCount: Int,
     favoriteCount: Int,
-    onOpenThemePicker: () -> Unit
+    onOpenThemePicker: () -> Unit,
+    onOpenGallery: () -> Unit
 ) {
     val previewPainter = if (LocalInspectionMode.current) {
         painterResource(R.drawable.img_compendium_hero_1798394370385)
@@ -613,18 +617,50 @@ private fun BestiaryHeroHeader(
                     )
                 }
             }
-            Column {
-                Text(
-                    text = "Bestiário 5.5",
-                    style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.Bold),
-                    color = Color(0xFFFBF6EE)
-                )
-                Spacer(modifier = Modifier.height(2.dp))
-                Text(
-                    text = "$totalCount fichas • $customCount criadas • $favoriteCount favoritas",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color(0xFFE7DAC6)
-                )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.Bottom
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = "Bestiário 5.5",
+                        style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.Bold),
+                        color = Color(0xFFFBF6EE)
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = "$totalCount fichas • $customCount criadas • $favoriteCount favoritas",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color(0xFFE7DAC6)
+                    )
+                }
+                Spacer(modifier = Modifier.width(8.dp))
+                Surface(
+                    onClick = onOpenGallery,
+                    shape = CircleShape,
+                    color = Color(0xCC3D1815),
+                    border = BorderStroke(1.dp, Color(0xB3E0B166)),
+                    modifier = Modifier.testTag("hero_gallery_button")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Outlined.PhotoLibrary,
+                            contentDescription = stringResource(R.string.cd_open_gallery),
+                            tint = Color(0xFFF6DFB5),
+                            modifier = Modifier.size(18.dp)
+                        )
+                        Text(
+                            text = stringResource(R.string.action_open_gallery),
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                            color = Color(0xFFF6DFB5)
+                        )
+                    }
+                }
             }
         }
     }

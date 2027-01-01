@@ -61,6 +61,7 @@ import com.example.ui.export.PdfExportRunner
 import com.example.ui.export.PdfExportSheet
 import com.example.ui.screens.BestiaryListScreen
 import com.example.ui.screens.FavoritesScreen
+import com.example.ui.screens.GalleryScreen
 import com.example.ui.screens.LibraryJsonScreen
 import com.example.ui.screens.MonsterDetailScreen
 import com.example.ui.screens.MonsterEditorScreen
@@ -74,6 +75,7 @@ import kotlinx.coroutines.withContext
 const val ROUTE_BESTIARY = "bestiary"
 const val ROUTE_FAVORITES = "favorites"
 const val ROUTE_LIBRARY = "library"
+const val ROUTE_GALLERY = "gallery"
 const val ROUTE_DETAIL = "detail/{monsterId}"
 const val ROUTE_EDITOR = "editor?monsterId={monsterId}"
 
@@ -116,6 +118,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
     val pdfThemeId by viewModel.pdfThemeId.collectAsStateWithLifecycle()
     val showPlayerArtName by viewModel.showPlayerArtName.collectAsStateWithLifecycle()
     val compactCards by viewModel.compactCards.collectAsStateWithLifecycle()
+    val allMonsters by viewModel.allMonsters.collectAsStateWithLifecycle()
     val filteredMonsters by viewModel.filteredMonsters.collectAsStateWithLifecycle()
     val favoriteMonsters by viewModel.favoriteMonsters.collectAsStateWithLifecycle()
     val filters by viewModel.filters.collectAsStateWithLifecycle()
@@ -309,7 +312,18 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 onMonsterClick = { id -> navController.navigate("detail/$id") },
                                 onToggleFavorite = viewModel::toggleFavorite,
                                 onCreateMonster = { navController.navigate("editor") },
-                                onOpenThemePicker = { showThemePicker = true }
+                                onOpenThemePicker = { showThemePicker = true },
+                                onOpenGallery = { navController.navigate(ROUTE_GALLERY) }
+                            )
+                        }
+
+                        composable(ROUTE_GALLERY) {
+                            GalleryScreen(
+                                allMonsters = allMonsters,
+                                showPlayerArtName = showPlayerArtName,
+                                onShowPlayerArtNameChange = viewModel::setShowPlayerArtName,
+                                onBack = { navController.popBackStack() },
+                                onOpenMonsterSheet = { id -> navController.navigate("detail/$id") }
                             )
                         }
 

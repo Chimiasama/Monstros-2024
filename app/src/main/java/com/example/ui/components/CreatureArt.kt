@@ -101,6 +101,37 @@ object CreatureArtRegistry {
 
     fun hasRealArtwork(context: Context, monster: Monster): Boolean =
         resolveModel(context, monster) != null
+
+    private val SAFE_SPIDER_IDS = setOf(
+        "mm24-giant-spider", "hotb-giant-spider", "whc-giant-spider",
+        "mm24-spider", "mm24-giant-wolf-spider", "mm24-phase-spider",
+        "mm24-drider", "mm24-ettercap", "mm24-yochlol",
+        "fraf-aranea",
+        "auc-web-weaver", "auc-cloudweb-tarantula", "auc-frostbite-spider",
+        "auc-sandtrap-spider", "auc-scorch-spider",
+        "wow-nerubian-warrior", "wow-nerubian-venomancer", "wow-nerubian-crypt-fiend",
+        "wow-hadronox", "wow-krikthir-the-gatewatcher", "wow-anubarak"
+    )
+
+    fun isSafeVectorSpider(monster: Monster): Boolean {
+        if (monster.id in SAFE_SPIDER_IDS) return true
+        val n = monster.name.lowercase()
+        return "spider" in n || "aranha" in n || "tarantula" in n || "aranea" in n || "nerubian" in n
+    }
+
+    fun resolveSafeSpiderDrawable(monster: Monster): Int? =
+        if (isSafeVectorSpider(monster)) com.example.R.drawable.ic_creature_spider_safe else null
+
+    fun resolvePackedVector(context: Context, monster: Monster): PackedVectorArt? {
+        if (isSafeVectorSpider(monster)) return null
+        return VectorCreatureArtRegistry.getVectorArt(context, monster.id)
+    }
+
+    fun hasVectorOrSafeSpider(context: Context, monster: Monster): Boolean =
+        resolveSafeSpiderDrawable(monster) != null || resolvePackedVector(context, monster) != null
+
+    fun hasAnyIllustratedArt(context: Context, monster: Monster): Boolean =
+        hasRealArtwork(context, monster) || hasVectorOrSafeSpider(context, monster)
 }
 
 data class MonsterTypeVisual(
@@ -139,6 +170,14 @@ fun CreatureArtView(
     val model = remember(monster.id, monster.imageUri, monster.imageAsset) {
         CreatureArtRegistry.resolveModel(context, monster)
     }
+    val safeSpiderRes = remember(monster.id, monster.name, model) {
+        if (model == null) CreatureArtRegistry.resolveSafeSpiderDrawable(monster) else null
+    }
+    val packedVector = remember(monster.id, monster.name, model, safeSpiderRes) {
+        if (model == null && safeSpiderRes == null) {
+            CreatureArtRegistry.resolvePackedVector(context, monster)
+        } else null
+    }
     val visual = remember(monster.type) { typeVisualFor(monster.type) }
     val isDark = LocalBestiaryColors.current.isDark
     val tint = if (isDark) visual.tintDark else visual.tintLight
@@ -155,6 +194,20 @@ fun CreatureArtView(
             AsyncImage(
                 model = model,
                 contentDescription = "Ilustração de ${monster.name}",
+                contentScale = contentScale,
+                modifier = Modifier.fillMaxSize()
+            )
+        } else if (safeSpiderRes != null) {
+            androidx.compose.foundation.Image(
+                painter = androidx.compose.ui.res.painterResource(safeSpiderRes),
+                contentDescription = "Ilustração vetorial amigável de ${monster.name}",
+                contentScale = contentScale,
+                modifier = Modifier.fillMaxSize()
+            )
+        } else if (packedVector != null) {
+            PackedVectorArtView(
+                art = packedVector,
+                contentDescription = "Ilustração vetorial de ${monster.name}",
                 contentScale = contentScale,
                 modifier = Modifier.fillMaxSize()
             )
@@ -221,7 +274,7 @@ fun CreatureArtThumbnail(
 ) {
     val context = LocalContext.current
     val hasArt = remember(monster.id, monster.imageUri, monster.imageAsset) {
-        CreatureArtRegistry.hasRealArtwork(context, monster)
+        CreatureArtRegistry.hasAnyIllustratedArt(context, monster)
     }
     if (!hasArt) return
     CreatureArtView(

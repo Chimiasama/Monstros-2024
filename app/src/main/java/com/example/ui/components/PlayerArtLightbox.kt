@@ -47,20 +47,36 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.example.data.model.Monster
 
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
+import androidx.compose.material.icons.automirrored.outlined.ArrowBack
+import androidx.compose.material.icons.automirrored.outlined.ArrowForward
+import androidx.compose.material.icons.outlined.Description
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.ui.text.style.TextOverflow
+
 /**
  * Fullscreen player-facing lightbox ("Mostrar aos Jogadores").
  * Strictly hides ALL combat statistics (AC, HP, CR, attacks, saves, traits).
- * Supports pinch-to-zoom (1x-3x), double-tap zoom, pan, and toggling the creature's name.
+ * Supports pinch-to-zoom (1x-3x), double-tap zoom, pan, toggling the creature's name,
+ * and optional Gallery stepping (previous / next / open stat sheet).
  */
 @Composable
 fun PlayerArtLightbox(
     monster: Monster,
     initialShowName: Boolean,
     onShowNameChange: (Boolean) -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    counterLabel: String? = null,
+    onPrevious: (() -> Unit)? = null,
+    onNext: (() -> Unit)? = null,
+    onOpenSheet: (() -> Unit)? = null
 ) {
-    var scale by remember { mutableFloatStateOf(1f) }
-    var offset by remember { mutableStateOf(Offset.Zero) }
+    var scale by remember(monster.id) { mutableFloatStateOf(1f) }
+    var offset by remember(monster.id) { mutableStateOf(Offset.Zero) }
     var showName by remember(initialShowName) { mutableStateOf(initialShowName) }
 
     val transformState = rememberTransformableState { zoomChange, panChange, _ ->
@@ -92,7 +108,7 @@ fun PlayerArtLightbox(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
                     .fillMaxSize()
-                    .pointerInput(Unit) {
+                    .pointerInput(monster.id) {
                         detectTapGestures(
                             onDoubleTap = {
                                 if (scale > 1.2f) {
@@ -124,7 +140,7 @@ fun PlayerArtLightbox(
                 )
             }
 
-            // Top bar: toggle creature name + close
+            // Top bar: toggle creature name + optional counter + close
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -143,7 +159,7 @@ fun PlayerArtLightbox(
                         Icon(
                             imageVector = if (showName) Icons.Outlined.Visibility else Icons.Outlined.VisibilityOff,
                             contentDescription = null,
-                            modifier = Modifier.padding(0.dp)
+                            modifier = Modifier.size(18.dp)
                         )
                     },
                     label = { Text(if (showName) "Ocultar nome" else "Mostrar nome") },
@@ -158,6 +174,14 @@ fun PlayerArtLightbox(
                     modifier = Modifier.testTag("lightbox_toggle_name")
                 )
 
+                if (counterLabel != null) {
+                    Text(
+                        text = counterLabel,
+                        style = MaterialTheme.typography.labelLarge,
+                        color = Color(0xFFD9CFC0)
+                    )
+                }
+
                 IconButton(
                     onClick = onDismiss,
                     modifier = Modifier.testTag("lightbox_close")
@@ -171,17 +195,79 @@ fun PlayerArtLightbox(
             }
 
             // Bottom subtle caption — creature name ONLY, never CR/AC/HP/type secrets
-            if (showName) {
-                Text(
-                    text = monster.name,
-                    style = MaterialTheme.typography.headlineLarge.copy(fontWeight = FontWeight.Bold),
-                    color = Color(0xFFF7F2EA),
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier
-                        .align(Alignment.BottomCenter)
-                        .fillMaxWidth()
-                        .padding(horizontal = 24.dp, vertical = 28.dp)
-                )
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp, vertical = 20.dp)
+            ) {
+                if (showName) {
+                    Text(
+                        text = monster.name,
+                        style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.Bold),
+                        color = Color(0xFFF7F2EA),
+                        textAlign = TextAlign.Center,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+                if (onPrevious != null || onNext != null || onOpenSheet != null) {
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        if (onPrevious != null) {
+                            IconButton(
+                                onClick = onPrevious,
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .background(Color(0xCC1E1E24))
+                                    .testTag("lightbox_prev")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Outlined.ArrowBack,
+                                    contentDescription = "Criatura anterior",
+                                    tint = Color(0xFFF3ECE2)
+                                )
+                            }
+                        }
+                        if (onOpenSheet != null) {
+                            FilledTonalButton(
+                                onClick = onOpenSheet,
+                                colors = ButtonDefaults.filledTonalButtonColors(
+                                    containerColor = Color(0xCC2E2B36),
+                                    contentColor = Color(0xFFFDF8F0)
+                                ),
+                                modifier = Modifier.testTag("lightbox_open_sheet")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Outlined.Description,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(modifier = Modifier.size(6.dp))
+                                Text("Ver ficha")
+                            }
+                        }
+                        if (onNext != null) {
+                            IconButton(
+                                onClick = onNext,
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .background(Color(0xCC1E1E24))
+                                    .testTag("lightbox_next")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Outlined.ArrowForward,
+                                    contentDescription = "Próxima criatura",
+                                    tint = Color(0xFFF3ECE2)
+                                )
+                            }
+                        }
+                    }
+                }
             }
         }
     }

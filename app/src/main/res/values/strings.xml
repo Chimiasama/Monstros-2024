@@ -28,4 +28,10 @@
     <string name="action_export_session_pdf">Exportar PDF da Sessão</string>
     <string name="action_pick_portrait">Selecionar retrato</string>
     <string name="action_remove_portrait">Remover retrato</string>
+    <string name="action_open_gallery">Galeria</string>
+    <string name="gallery_title">Galeria de Artes</string>
+    <string name="cd_open_gallery">Abrir galeria de artes dos monstros</string>
+    <string name="gallery_filter_with_art">Só com arte</string>
+    <string name="gallery_filter_all">Todos os bichos</string>
+    <string name="gallery_vector_badge">Vetor</string>
 </resources>

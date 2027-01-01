@@ -42,6 +42,20 @@
 
 Todas as artes compartilham uma base técnica comum: **ilustração digital pictórica de fantasia** sem texto, sem moldura de carta, sem números de ficha (para manter o modo *"Mostrar aos Jogadores"* livre de spoilers!), composição em **16:10** com a criatura centralizada para recortar bem tanto no banner da ficha quanto no cartão MTG/Tarô e no *lightbox* em tela cheia.
 
+### Regra Obrigatória de Acessibilidade — Aracnofobia Zero *(EXCEÇÃO ABSOLUTA)*
+- **Vale para:** **qualquer** criatura que seja uma aranha, aracnídeo ou tenha aparência/descrição semelhante a aranha — sobrepõe **todas** as escolas visuais (A, B, E e F).
+- **Estilo obrigatório:** ilustração **infantil, fofa, extremamente inofensiva, bobona e cartunesca** (estilo livro infantil colorido / desenho animado amigável).
+  - **Corpo:** liso, arredondado e fofinho (**zero pelos**, zero textura realista de inseto, zero quitina assustadora, zero garras/presas pingando veneno).
+  - **Olhos:** **EXATAMENTE 2 olhos** grandes, redondos e expressivos (**proibido** ter 4, 6, 8 ou múltiplos olhos!).
+  - **Expressão:** sorriso bobalhão, feliz e abobado (língua de fora opcional, sobrancelhas patetas, pose desajeitada/saltitante e amigável).
+  - **Cenário:** iluminado, alegre e pastel (sem cavernas escuras, sem teias macabras ou crânios).
+- **Escopo mapeado no catálogo (21 entradas aracnídeas + 4 elfos de Lolth):**
+  - *MM2024 (6 únicas + 2 reúsos):* `mm24-giant-spider` *(reusada por `hotb-giant-spider` e `whc-giant-spider`)*, `mm24-spider`, `mm24-giant-wolf-spider`, `mm24-phase-spider`, `mm24-drider`, `mm24-ettercap`, `mm24-yochlol` *(na forma amigável/boba, nunca aranha realista)*.
+  - *FR: Adventures in Faerûn (1):* `fraf-aranea`. *(Nos 4 `fraf-drow-*-of-lolth`, retratar apenas elfos humanoides — **sem** símbolos, brasões, armaduras ou mascotes de aranha.)*
+  - *Arcana Unleashed: Compendium (5):* `auc-web-weaver`, `auc-cloudweb-tarantula`, `auc-frostbite-spider`, `auc-sandtrap-spider`, `auc-scorch-spider`.
+  - *World of Warcraft (6):* `wow-nerubian-warrior`, `wow-nerubian-venomancer`, `wow-nerubian-crypt-fiend`, `wow-hadronox`, `wow-krikthir-the-gatewatcher`, `wow-anubarak`.
+- **Proibir sempre:** realismo, fotorrealismo, pelos, cerdas, quelíceras/presas gigantes, múltiplos olhos, iluminação de terror, sombras ameaçadoras.
+
 ### Escola A — D&D 5.5 Medieval Fantástico Pictórico
 - **Livros:** *Monster Manual 2024*, *Heroes of the Borderlands*, *Scions of Elemental Evil*, *Uni and the Hunt for the Lost Horn*.
 - **Estética:** Pintura digital realista de fantasia medieval moderna (referência: edição 2024 do *Monster Manual*). Pinceladas orgânicas visíveis em texturas de couro, escamas, tecido gasto e pedra.
@@ -126,6 +140,8 @@ Todas as artes compartilham uma base técnica comum: **ilustração digital pict
 | **Goblins / Bugbears (MM24)** | Orc verde de armadura pesada | `fey-touched expressive features, oversized ears, jagged folklore attire, D&D 2024 Monster Manual style` |
 | **Heróis / Chefes de Warcraft** | Retrato realista medieval cinzento | `stylized World of Warcraft Blizzard painterly art, chunky heroic silhouette, oversized pauldrons, vibrant magic glow` |
 | **Dragões Metálicos (MM24)** | Lagarto atarracado genérico | `sleek elongated mythological silhouette, flowing whiskers/fins, luminous metallic sheen, regal posture` |
+| **Aranhas / Aracnídeos (Drider, Ettercap, Nerubianos, Aranea, etc.)** | Aranha realista, peluda, assustadora ou com vários olhos | `EXTREMELY CUTE goofy silly children's-book cartoon, completely harmless, smooth hairless round pastel body, EXACTLY TWO big silly happy googly eyes (never more than 2 eyes), joyful goofy smile, clumsy friendly pose, bright cheerful background, NO hair, NO fangs, NO venom, NO horror, NO realism` |
+| **Drow of Lolth (FR)** | Brasões, mascotes ou joias de aranha | `humanoid dark elf portrait ONLY, zero spider emblems, zero spider motifs, zero spider companions, zero cobwebs` |
 | **Qualquer criatura** | Texto, logo ou estatística na arte | `no text, no watermark, no border, no UI frame, no numbers` |
 
 ---
@@ -173,10 +189,10 @@ O aplicativo já implementa a cascata de 5 níveis em `CreatureArtRegistry`:
 - [x] Corrigir erro de digitação `"Halfl ing"` → `"Halfling"` em `hotb-jacko` (`heroes_of_the_borderlands.json`) e realinhar os habitats/tesouros deslocados por OCR em `monster_manual_2024.json` (`Aarakocra Aeromancer/Skirmisher`, `Aboleth`, `Bulette Pup`, `Bullywug Warrior`, `Fomorian`, `Frost Giant`, `Scarecrow` e `Scout`).
 
 ### Onda 1 — Os 155 Ícones Essenciais + 66 Reúsos (`221 fichas`)
-- **Progresso atual (checkpoint):** **41 artes únicas geradas** em `app/src/main/assets/creatures/*.webp` (**1,54 MB** total), iluminando **83 fichas no app** (41 em *MM2024*, 22 em *Heroes of the Borderlands*, 11 em *Hellfire Club*, 8 em *Scions* e 1 em *Uni*).
-- **Próximo item após renovação da cota:** retomar em `mm24-bearded-devil` (e depois concluir os 15 reúsos restantes de *HotB/WHC/Scions/Uni* + Dragões Metálicos Adultos).
+- **Progresso atual (checkpoint):** **119 artes únicas geradas** em `app/src/main/assets/creatures/*.webp` (**4,66 MB** total), iluminando **183 / 853 fichas no app (21,5%)** — sendo **117** em *MM2024*, **2** em *FR: Adventures in Faerûn* e **64 dos 66 reúsos (`imageAsset`)** (*Heroes of the Borderlands*: 29/42, *Hellfire Club*: 15/31, *Scions*: 11/12, *Uni*: 7/8 e *Netheril's Fall*: 2/8). *(A antiga arte realista `mm24-giant-spider.webp` foi **removida imediatamente** para cumprir a regra **Aracnofobia Zero**, liberando as 3 fichas de Giant Spider para fallback vetorial seguro até a regeneração em estilo infantil/bobão.)* Todos os **10 Dragões Adultos** (cromáticos e metálicos) e os **4 Elementais clássicos** estão concluídos.
+- **Próximo item após renovação da cota:** regenerar primeiro **`mm24-giant-spider`** *(no novo estilo infantil/bobão de 2 olhos, sem pelos!)* + retomar em **`mm24-imp`** (`mm24-shield-guardian`, `mm24-specter`), depois os **10 Dragões Jovens** + **10 Dragões Anciões** (lembrar de gerar os Anciões como *Gargantuan/Imenso*) + **12 exclusivas de *HotB*** + `see-gray-ooze` + `uni-bullywug-bog-sage` (**38 restantes** na Onda 1).
 - **Foco:** Criaturas clássicas de nível 1–10 e chefes icônicos mais usados em mesa (Goblin, Bugbear, Hobgoblin, Kobold, Skeleton, Zombie, Owlbear, Mimic, Gelatinous Cube, Carrion Crawler, Beholder, Mind Flayer, Lich, Dragões Cromáticos e Metálicos, Demônios/Diabos principais, Elementais, Gigantes, etc.).
-- **Resultado esperado:** Com **155 artes** + `imageAsset` nos **66 reúsos**, **221 fichas** aparecem ilustradas (cobrindo 100% de *Heroes of the Borderlands*, *Scions of Elemental Evil* e *Uni*).
+- **Resultado esperado:** Com **155–157 artes** + `imageAsset` nos **66 reúsos**, **~223 fichas** aparecem ilustradas (cobrindo 100% de *Heroes of the Borderlands*, *Scions of Elemental Evil* e *Uni*).
 
 ### Onda 2 — Suplementos Exclusivos de Cenário (`127 únicas`)
 - *Eberron: Forge of the Artificer* (**27**) — prioridade máxima para testar a **Escola C (Noir Arcanotécnico)** em `Steel Defender`, `Homunculus Servant`, `Vulkoori` e `Umbragen`.
