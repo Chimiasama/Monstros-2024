@@ -59,7 +59,7 @@
         },
         {
           "name": "Jato de Ácido (Recarga 6)",
-          "description": "Salvaguarda de Destreza CD 12, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 14 (4d6) de dano ácido. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 12, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 14 (4d6) de dano ácido. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -234,7 +234,7 @@
     {
       "id": "whc-cultist-of-demogorgon",
       "name": "Cultista de Demogorgon",
-      "size": "Pequeno ou Médio",
+      "size": "Médio",
       "type": "Humanoide",
       "subtype": "",
       "alignment": "Caótico e Mau",
@@ -294,7 +294,7 @@
     {
       "id": "whc-commoner",
       "name": "Plebeu",
-      "size": "Pequeno ou Médio",
+      "size": "Médio",
       "type": "Humanoide",
       "subtype": "",
       "alignment": "Neutro",
@@ -686,7 +686,7 @@
         },
         {
           "name": "Sopro Ácido (Recarga 5–6)",
-          "description": "Salvaguarda de Destreza CD 13, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 22 (4d10) de dano ácido. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 13, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 22 (4d10) de dano ácido. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -962,7 +962,7 @@
       "traits": [
         {
           "name": "Explosão Mortal",
-          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 11, cada criatura em uma Emanação de 1,5 m originando-se de rat. Falha: 5 (2d4) de dano ácido. Sucesso: Metade fazer dano."
+          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 11, cada criatura em uma Emanação de 1,5 m originando-se de rat. Falha: 5 (2d4) de dano ácido. Sucesso: Metade do danor dano."
         }
       ],
       "actions": [
@@ -1198,7 +1198,7 @@
     {
       "id": "whc-guard",
       "name": "Guarda",
-      "size": "Pequeno ou Médio",
+      "size": "Médio",
       "type": "Humanoide",
       "subtype": "",
       "alignment": "Neutro",
@@ -1316,7 +1316,7 @@
         },
         {
           "name": "Sopro de Fogo (Recarga 5–6)",
-          "description": "Salvaguarda de Destreza CD 12, cada criatura em um Cone de 4,5 m. Falha: 17 (5d6) de dano ígneo. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 12, cada criatura em um Cone de 4,5 m. Falha: 17 (5d6) de dano ígneo. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -1455,7 +1455,7 @@
         },
         {
           "name": "Entrancing Pipes",
-          "description": "Salvaguarda de Sabedoria CD 12, uma criatura Korex que possa ver a até 36 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Enfeitiçado até que o início de Korex's próximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Sabedoria CD 12, uma criatura Korex que possa ver a até 36 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Enfeitiçado até que o início de Korex's próximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [
@@ -1737,7 +1737,7 @@
         },
         {
           "name": "Hayfork",
-          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 6 (1d8 + 2) de dano perfurante. G'wan, Git! (1/Dia). Salvaguarda de Sabedoria CD 11, uma criatura Rilly June que possa ver a até 18 m. Falha: 10 (3d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 6 (1d8 + 2) de dano perfurante. G'wan, Git! (1/Dia). Salvaguarda de Sabedoria CD 11, uma criatura Rilly June que possa ver a até 18 m. Falha: 10 (3d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -1995,7 +1995,7 @@
       "traits": [
         {
           "name": "Explosão Mortal",
-          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 10, cada criatura em uma Emanação de 3 m originando-se de rat. Falha: 2d4 dano ácido. Sucesso: Metade fazer dano."
+          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 10, cada criatura em uma Emanação de 3 m originando-se de rat. Falha: 2d4 dano ácido. Sucesso: Metade do danor dano."
         },
         {
           "name": "Enxame",

@@ -208,7 +208,7 @@
         },
         {
           "name": "Teia Mental",
-          "description": "Salvaguarda de Inteligência CD 20, uma criatura a até 18 m. Falha: 27 (5d10) de dano psíquico, e o alvo fica com a condição Atordoado. Krik’thir maintains Concentração em esta habilidade; o Atordoado condição encerra quando seu Concentração é quebrado. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Inteligência CD 20, uma criatura a até 18 m. Falha: 27 (5d10) de dano psíquico, e o alvo fica com a condição Atordoado. Krik’thir maintains Concentração em esta habilidade; o Atordoado condição encerra quando seu Concentração é quebrado. Sucesso: Metade do danor dano apenas."
         },
         {
           "name": "Sacrifice",
@@ -495,7 +495,7 @@
         },
         {
           "name": "Shell Spin (Recarga 5-6)",
-          "description": "Ghamoo-Ra se mover até seu Deslocamento, então retracts para seu shell e spins. Seu CA aumenta para 21 até o final de seu próximo turno, e qualquer criatura ele’s agarrando perde o Agarrado condição e lands com o Caído condição em um desocupado espaço a até 1,5 m de ele. Salvaguarda de Destreza CD 14, cada criatura a até 1,5 m. Falha: 21 (6d6) de dano contundente. Sucesso: Metade fazer dano."
+          "description": "Ghamoo-Ra se mover até seu Deslocamento, então retracts para seu shell e spins. Seu CA aumenta para 21 até o final de seu próximo turno, e qualquer criatura ele’s agarrando perde o Agarrado condição e lands com o Caído condição em um desocupado espaço a até 1,5 m de ele. Salvaguarda de Destreza CD 14, cada criatura a até 1,5 m. Falha: 21 (6d6) de dano contundente. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -839,7 +839,7 @@
         },
         {
           "name": "Tremor na Caverna",
-          "description": "Aku’mai causa o terra para quake e rocks para cair de acima. Salvaguarda de Destreza CD 16, cada criatura a até 9 m de Aku’mai. Falha: 9 (2d8) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Aku’mai não pode realizar esta ação novamente emté o início fazer próximo turno dela. Mythic Ações Se Aku’mai’s Tearing o Void tem activated no último hora, pode usar um de opções abaixo como a Legendary Ação. O primeiro time Tearing o Void activates, Aku’mai ganha access para Void Corpo; o segundo time, ele ganha access para Song de Ny’alotha."
+          "description": "Aku’mai causa o terra para quake e rocks para cair de acima. Salvaguarda de Destreza CD 16, cada criatura a até 9 m de Aku’mai. Falha: 9 (2d8) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Aku’mai não pode realizar esta ação novamente emté o início fazer próximo turno dela. Mythic Ações Se Aku’mai’s Tearing o Void tem activated no último hora, pode usar um de opções abaixo como a Legendary Ação. O primeiro time Tearing o Void activates, Aku’mai ganha access para Void Corpo; o segundo time, ele ganha access para Song de Ny’alotha."
         },
         {
           "name": "Corpo do Vazio",
@@ -908,7 +908,7 @@
         },
         {
           "name": "Arremessar Inimigo",
-          "description": "Rhahk’Zou arremessa a Grande ou criatura menor Agarrado por him para a espaço ele que possa ver a até 9 m de si mesmo que não está no ar. Salvaguarda de Destreza CD 14, a criatura arremessado e cada criatura no destination espaço. Falha: 2 (1d4) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade fazer dano apenas."
+          "description": "Rhahk’Zou arremessa a Grande ou criatura menor Agarrado por him para a espaço ele que possa ver a até 9 m de si mesmo que não está no ar. Salvaguarda de Destreza CD 14, a criatura arremessado e cada criatura no destination espaço. Falha: 2 (1d4) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade do danor dano apenas."
         },
         {
           "name": "Whirlwind Maul (Recarga 5-6)",
@@ -1056,7 +1056,7 @@
           "description": "Gilnid realiza dois ataques de Searing Mace. Hepode substituir um ataque por um uso de Conjuração."
         },
         {
-          "name": "Maça Escaldante",
+          "name": "Maça Esca1d4nte",
           "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 7 (1d6+ 4) de dano contundente mais 3 (1d6) de dano ígneo."
         },
         {
@@ -1310,7 +1310,7 @@
       "legendaryActions": [
         {
           "name": "Fel Inferno",
-          "description": "Salvaguarda de Constituição CD 19, cada criatura em uma Emanação de 18 m originando-se de Alzzin. Falha: 10(3d6) de dano ígneo. Sucesso: Metade fazer dano. Falha orSuccess: Alzzin não pode usar esta ação novamente até que o início ofhis próximo turno. Mythic Ações Se Alzzin’s Fel Wildshape tem activated no último hora, hecan use um de opções abaixo como a Legendary Ação.O primeiro time Fel Wildshape activates, Alzzin ganha accessto Wrath de Mardum; o segundo time, ele ganha access toAlacrity de Xoroth."
+          "description": "Salvaguarda de Constituição CD 19, cada criatura em uma Emanação de 18 m originando-se de Alzzin. Falha: 10(3d6) de dano ígneo. Sucesso: Metade do danor dano. Falha orSuccess: Alzzin não pode usar esta ação novamente até que o início ofhis próximo turno. Mythic Ações Se Alzzin’s Fel Wildshape tem activated no último hora, hecan use um de opções abaixo como a Legendary Ação.O primeiro time Fel Wildshape activates, Alzzin ganha accessto Wrath de Mardum; o segundo time, ele ganha access toAlacrity de Xoroth."
         },
         {
           "name": "Ira de Mardum (apenas Forma de Urso)",
@@ -1409,7 +1409,7 @@
       "legendaryActions": [
         {
           "name": "Armadilha Explosiva",
-          "description": "Illyanna places an Invisível, intangible armadilha no chão na ponto ela que possa ver a até 18 m, que dura até o final de seu próximo turno. Illyanna não pode realizar esta ação novamente até que o início de seu próximo turno. O primeiro time a criatura outro que Illyanna comes a até 1,5 m de armadilha, ele explodes, e cada criatura withem uma Esfera de 6 m de raio centered no armadilha é submetido para o seguintes efeito. Salvaguarda de Destreza CD 15. Falha: 13 (3d8) de dano ígneo. Sucesso: Metade fazer dano."
+          "description": "Illyanna places an Invisível, intangible armadilha no chão na ponto ela que possa ver a até 18 m, que dura até o final de seu próximo turno. Illyanna não pode realizar esta ação novamente até que o início de seu próximo turno. O primeiro time a criatura outro que Illyanna comes a até 1,5 m de armadilha, ele explodes, e cada criatura withem uma Esfera de 6 m de raio centered no armadilha é submetido para o seguintes efeito. Salvaguarda de Destreza CD 15. Falha: 13 (3d8) de dano ígneo. Sucesso: Metade do danor dano."
         },
         {
           "name": "Golpe",
@@ -1475,7 +1475,7 @@
         },
         {
           "name": "Pisotear",
-          "description": "Salvaguarda de Força CD 20, um creatureImmol’thar que possa ver a até 1,5 m. Falha: 19 (3d12) de dano contundente, e o alvo fica com a condição Pronecondition. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Força CD 20, um creatureImmol’thar que possa ver a até 1,5 m. Falha: 19 (3d12) de dano contundente, e o alvo fica com a condição Pronecondition. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [
@@ -1494,7 +1494,7 @@
         },
         {
           "name": "DC 20",
-          "description": "Falha: 11(2d10) de dano contundente mais 7 (2d6) de dano ígneo. Sucesso: Metade fazer dano. Falha ou Sucesso: Immol’thar não podetake esta ação novamente emté o início fazer próximo turno dela."
+          "description": "Falha: 11(2d10) de dano contundente mais 7 (2d6) de dano ígneo. Sucesso: Metade do danor dano. Falha ou Sucesso: Immol’thar não podetake esta ação novamente emté o início fazer próximo turno dela."
         },
         {
           "name": "Olhar de Withering",
@@ -1607,7 +1607,7 @@
         },
         {
           "name": "Fel Rush",
-          "description": "Tortheldrin se mover até seu Deslocamento sem provocar Ataque de Oportunidade. Cada criatura a até 1,5 m de him como ele se mover é targeted uma vez por o seguintes efeito. Salvaguarda de Destreza CD 18. Falha: 14 (4d6) de dano ígneo. Sucesso: Metade fazer dano."
+          "description": "Tortheldrin se mover até seu Deslocamento sem provocar Ataque de Oportunidade. Cada criatura a até 1,5 m de him como ele se mover é targeted uma vez por o seguintes efeito. Salvaguarda de Destreza CD 18. Falha: 14 (4d6) de dano ígneo. Sucesso: Metade do danor dano."
         }
       ],
       "lore": "",
@@ -1767,7 +1767,7 @@
         },
         {
           "name": "Pisoteio de Guerra",
-          "description": "Salvaguarda de Força CD 20, cada criatura em uma Emanação de 4,5 m. Falha: 26 (4d12) de dano contundente, e o alvo fica com a condição Incapacitado até o final de seu próximo turno. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Gordok não pode realizar esta ação novamente até que o início de seu próximo turno."
+          "description": "Salvaguarda de Força CD 20, cada criatura em uma Emanação de 4,5 m. Falha: 26 (4d12) de dano contundente, e o alvo fica com a condição Incapacitado até o final de seu próximo turno. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Gordok não pode realizar esta ação novamente até que o início de seu próximo turno."
         }
       ],
       "lore": "",
@@ -1839,7 +1839,7 @@
         },
         {
           "name": "Spirit Gale (Recarga 5-6)",
-          "description": "Salvaguarda de Destreza CD 17, cada criatura em uma de 3 m de raio Esfera centered na ponto Thalnos que possa ver a até 18 m de him. Falha: 27 (6d8) de dano necrótico, e o alvo fica com a condição Contido até que o início de Thalnos’s próximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Destreza CD 17, cada criatura em uma de 3 m de raio Esfera centered na ponto Thalnos que possa ver a até 18 m de him. Falha: 27 (6d8) de dano necrótico, e o alvo fica com a condição Contido até que o início de Thalnos’s próximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -1999,7 +1999,7 @@
         },
         {
           "name": "Explosão Arcana",
-          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +9, alcance 1,5 m ou alcance 36 m. Acerto: 18 (3d8 + 5) de dano de energia. Detonate (Requires Arcano Bubble; Recarga 5-6). Salvaguarda de Destreza CD 17, cada criatura de Doan à sua escolha withem uma Emanação de 18 m originando-se de him. Falha: 38 (7d10) de dano ígneo. Sucesso: Metade fazer dano."
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +9, alcance 1,5 m ou alcance 36 m. Acerto: 18 (3d8 + 5) de dano de energia. Detonate (Requires Arcano Bubble; Recarga 5-6). Salvaguarda de Destreza CD 17, cada criatura de Doan à sua escolha withem uma Emanação de 18 m originando-se de him. Falha: 38 (7d10) de dano ígneo. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
@@ -2109,7 +2109,7 @@
         },
         {
           "name": "Talho do Devastador",
-          "description": "Salvaguarda de Destreza CD 19, cada criatura em uma Emanação de 3 m originando-se de him. Falha: 26 (4d12) de dano cortante mais 14 (4d6) de dano de energia. Sucesso: Metade fazer dano. Falha ou Sucesso: Herod não pode usar esta ação novamente até que o início de seu próximo turno. ALEX HORLEY-ORLANDELLI"
+          "description": "Salvaguarda de Destreza CD 19, cada criatura em uma Emanação de 3 m originando-se de him. Falha: 26 (4d12) de dano cortante mais 14 (4d6) de dano de energia. Sucesso: Metade do danor dano. Falha ou Sucesso: Herod não pode usar esta ação novamente até que o início de seu próximo turno. ALEX HORLEY-ORLANDELLI"
         }
       ],
       "lore": "",
@@ -2248,7 +2248,7 @@
         },
         {
           "name": "Guardiões Espirituais",
-          "description": "Whitemane é cercado por damned spirits em uma Emanação de 9 m enquanto ela não têm o Incapacitado condição. O Emanação é Terreno Difícil para seus inimigos. Salvaguarda de Sabedoria CD 18, qualquer inimigo que inicia seu turno no Emanação. Falha: 18 (4d8) de dano radiante. Sucesso: Metade fazer dano."
+          "description": "Whitemane é cercado por damned spirits em uma Emanação de 9 m enquanto ela não têm o Incapacitado condição. O Emanação é Terreno Difícil para seus inimigos. Salvaguarda de Sabedoria CD 18, qualquer inimigo que inicia seu turno no Emanação. Falha: 18 (4d8) de dano radiante. Sucesso: Metade do danor dano."
         }
       ],
       "actions": [
@@ -2333,7 +2333,7 @@
         },
         {
           "name": "Asphyxiate (Recarga 6)",
-          "description": "Salvaguarda de Constituição CD 13, cada criatura de Ashbury à sua escolha a até 9 m. Falha: 18 (4d8) de dano necrótico. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Constituição CD 13, cada criatura de Ashbury à sua escolha a até 9 m. Falha: 18 (4d8) de dano necrótico. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -2505,7 +2505,7 @@
         },
         {
           "name": "Shield of the Perfidious (Recarga 5-6)",
-          "description": "Salvaguarda de Destreza CD 14, cada criatura em um Cone de 9 m. Falha: 22 (4d10) de dano necrótico. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 14, cada criatura em um Cone de 9 m. Falha: 22 (4d10) de dano necrótico. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [
@@ -2673,7 +2673,7 @@
         },
         {
           "name": "Dano de Veneno",
-          "description": "O alvo fica com a condição Envenenado e repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente. Enquanto Envenenado, o alvo sofre 3 (1d6) de dano de veneno nenhum início de cada um de seus turnos. Sucesso: Metade fazer dano apenas. 3-4: Frost Mixture. Salvaguarda de Constituição CD 15, cada criatura em uma de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m. Falha: 14 (4d6) de dano gélido, e o alvo’s Deslocamento decreases por 3 m até o final de seu próximo turno. Sucesso: Metade fazer dano apenas. 5: Toxic Coagulant. Toxic coagulant fills a de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m por 1 minuto ou até ele morra. O Esfera é Terreno Difícil. A criatura que entra o Esfera ou inicia seu turno lá é subject para o seguintes efeito: Salvaguarda de Destreza CD 15 (a criatura realiza este salvaguarda apenas uma vez por turno). Falha: 13 (3d8) de dano de veneno, e o alvo fica com a condição Envenenado. Enquanto a criatura fica Envenenado por este efeito, seu Deslocamento decreases por 3 m. A criatura repete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Cada falhou salvaguarda reduz a criatura’s Deslocamento por an adiciona13 m. Sucesso: Metade fazer dano apenas. 6: Toxic Catalyst. Toxic catalyst fills a de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m por 1 minuto ou até ele morra. O Esfera é Terreno Difícil. A criatura que entra ou inicia seu turno no Esfera realiza a Salvaguarda de Destreza CD 15, sofrendo 16 (3d10) de dano ígneo em caso de falha ou metade desse dano em caso de sucessoful um. A criatura realiza este salvaguarda apenas uma vez por turno."
+          "description": "O alvo fica com a condição Envenenado e repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente. Enquanto Envenenado, o alvo sofre 3 (1d6) de dano de veneno nenhum início de cada um de seus turnos. Sucesso: Metade do danor dano apenas. 3-4: Frost Mixture. Salvaguarda de Constituição CD 15, cada criatura em uma de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m. Falha: 14 (4d6) de dano gélido, e o alvo’s Deslocamento decreases por 3 m até o final de seu próximo turno. Sucesso: Metade do danor dano apenas. 5: Toxic Coagulant. Toxic coagulant fills a de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m por 1 minuto ou até ele morra. O Esfera é Terreno Difícil. A criatura que entra o Esfera ou inicia seu turno lá é subject para o seguintes efeito: Salvaguarda de Destreza CD 15 (a criatura realiza este salvaguarda apenas uma vez por turno). Falha: 13 (3d8) de dano de veneno, e o alvo fica com a condição Envenenado. Enquanto a criatura fica Envenenado por este efeito, seu Deslocamento decreases por 3 m. A criatura repete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Cada falhou salvaguarda reduz a criatura’s Deslocamento por an adiciona13 m. Sucesso: Metade do danor dano apenas. 6: Toxic Catalyst. Toxic catalyst fills a de 3 m de raio Esfera centered na ponto Walden que possa ver a até 9 m por 1 minuto ou até ele morra. O Esfera é Terreno Difícil. A criatura que entra ou inicia seu turno no Esfera realiza a Salvaguarda de Destreza CD 15, sofrendo 16 (3d10) de dano ígneo em caso de falha ou metade desse dano em caso de sucessoful um. A criatura realiza este salvaguarda apenas uma vez por turno."
         }
       ],
       "bonusActions": [],
@@ -2759,7 +2759,7 @@
         },
         {
           "name": "Dano Necrótico",
-          "description": "Sucesso: Metade fazer dano."
+          "description": "Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -2972,7 +2972,7 @@
       "resistances": "Necrótico, Veneno, Radiante",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica)",
+      "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica); Percepção Passiva 30",
       "languages": "Comum, Darnassiano, Talassiano",
       "cr": "21",
       "xp": 33000,
@@ -3003,7 +3003,7 @@
         },
         {
           "name": "Grasp of Emptiness (Recarga 5-6)",
-          "description": "Salvaguarda de Inteligência CD 21, cada criatura em uma de 9 m de raio Esfera centered na ponto Alleria que possa ver a até 36 m. Falha: 55 (10d10) de dano psíquico. Até o fim de alvo’s próximo turno, o alvo’s Deslocamento é reduzido pela metade; o alvo não pode realizar Reações; e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Inteligência CD 21, cada criatura em uma de 9 m de raio Esfera centered na ponto Alleria que possa ver a até 36 m. Falha: 55 (10d10) de dano psíquico. Até o fim de alvo’s próximo turno, o alvo’s Deslocamento é reduzido pela metade; o alvo não pode realizar Reações; e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [
@@ -3085,7 +3085,7 @@
         },
         {
           "name": "Nature’s Fury (Recarga 5-6)",
-          "description": "Salvaguarda de Destreza CD 17, cada criatura em uma de 3 m de raio, 12 m-highCilindro originando-se da ponto o ancião pode seea até 60 m. Falha: 27 (5d10) perfurante damageplus 55 (10d10) de dano elétrico, e o alvo hasthe Cego e Surdo conditions até que o início ofthe ancião’s próximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Destreza CD 17, cada criatura em uma de 3 m de raio, 12 m-highCilindro originando-se da ponto o ancião pode seea até 60 m. Falha: 27 (5d10) perfurante damageplus 55 (10d10) de dano elétrico, e o alvo hasthe Cego e Surdo conditions até que o início ofthe ancião’s próximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -3162,7 +3162,7 @@
         },
         {
           "name": "Radiant Volley (Recarga 5-6)",
-          "description": "Anduin desencadeia a onda de radiante energia em uma Emanação de 18 m, restoring 45 (7d12) Pontos de Vida para si mesmo ou an aliado ele pode ver no Emanação. Salvaguarda de Destreza CD 19, cada inimigo no Emanação. Falha: 45 (7d12) de dano radiante. Sucesso: Metade fazer dano."
+          "description": "Anduin desencadeia a onda de radiante energia em uma Emanação de 18 m, restoring 45 (7d12) Pontos de Vida para si mesmo ou an aliado ele pode ver no Emanação. Salvaguarda de Destreza CD 19, cada inimigo no Emanação. Falha: 45 (7d12) de dano radiante. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
@@ -3219,7 +3219,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; PassivePerception 18",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 18",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "9",
       "xp": 5000,
@@ -3237,7 +3237,7 @@
         },
         {
           "name": "Sopro de Magma (Recarga 5–6)",
-          "description": "Salvaguarda de Destreza CD 15, cada criatura em um Cone de 4,5 m. Falha: 27 (6d8) de dano ígneo mais 27 (6d8) de dano contundente. Sucesso: Metade fazer dano. Quem iria têm thought someoneWho someonenamed Deathwing iria bring sobre sonamed somuch destruction? muito -- ChromieChromie"
+          "description": "Salvaguarda de Destreza CD 15, cada criatura em um Cone de 4,5 m. Falha: 27 (6d8) de dano ígneo mais 27 (6d8) de dano contundente. Sucesso: Metade do danor dano. Quem iria têm thought someoneWho someonenamed Deathwing iria bring sobre sonamed somuch destruction? muito -- ChromieChromie"
         }
       ],
       "bonusActions": [],
@@ -3287,7 +3287,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; PassivePerception 22",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 22",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "16",
       "xp": 15000,
@@ -3305,11 +3305,11 @@
         },
         {
           "name": "Sopro de Magma (Recarga 5–6)",
-          "description": "Salvaguarda de Destreza CD 20, cada criatura em um Cone de 18 m. Falha: 35(10d6) de dano ígneo mais 35 (10d6) de dano contundente. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 20, cada criatura em um Cone de 18 m. Falha: 35(10d6) de dano ígneo mais 35 (10d6) de dano contundente. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
-          "description": "O drake conjura uma das seguintes magias,sem componentes Materiais e usando Charismaas o atributo de conjuração (CD 19 para evitar): À Vontade: Esquentar Metal (versão de 7º círculo), Moldar Rochas"
+          "description": "O drake conjura uma das seguintes magias,sem componentes Materiais e usando Charismaas o atributo de conjuração (CD 19 para evitar): À Vontade: Esquentar Metal (versão de 7º círculo), Mo1d4r Rochas"
         }
       ],
       "bonusActions": [],
@@ -3382,11 +3382,11 @@
         },
         {
           "name": "Sopro de Magma (Recarga 5–6)",
-          "description": "Salvaguarda de Destreza CD 23, cada criatura em um Cone de 27 m. Falha: 35 (10d6) de dano ígneo mais 35 (10d6) de dano contundente. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 23, cada criatura em um Cone de 27 m. Falha: 35 (10d6) de dano ígneo mais 35 (10d6) de dano contundente. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
-          "description": "O dragão conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 22 para evitar): À Vontade: Esquentar Metal (versão de 8º círculo), Alterar Forma (Besta ou Humanoide forma apenas, nenhum Pontos de Vida Temporários gained do, e nenhum Concentração ou Pontos de Vida Temporários required para maintain o magia), Moldar Rochas 1/Dia: Nuvem Incendiária"
+          "description": "O dragão conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 22 para evitar): À Vontade: Esquentar Metal (versão de 8º círculo), Alterar Forma (Besta ou Humanoide forma apenas, nenhum Pontos de Vida Temporários gained do, e nenhum Concentração ou Pontos de Vida Temporários required para maintain o magia), Mo1d4r Rochas 1/Dia: Nuvem Incendiária"
         }
       ],
       "bonusActions": [],
@@ -3400,7 +3400,7 @@
         },
         {
           "name": "Erupção Piroclástica",
-          "description": "Salvaguarda de Destreza CD 22, cada criatura em uma 3 m raio, de 18 m de altura Cilindro centered na ponto no chão o dragão que possa ver a até 36 m. Falha: 10 (3d6) de dano ígneo mais 10 (3d6) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela, e o chão no afetado área torna-se molten por 1 minuto. Enquanto molten, o chão é Terreno Difícil, e qualquer criatura que termina seu turno lá inicia queimando. CAIO MONTEIRO"
+          "description": "Salvaguarda de Destreza CD 22, cada criatura em uma 3 m raio, de 18 m de altura Cilindro centered na ponto no chão o dragão que possa ver a até 36 m. Falha: 10 (3d6) de dano ígneo mais 10 (3d6) de dano contundente, e o alvo fica com a condição Caído. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela, e o chão no afetado área torna-se molten por 1 minuto. Enquanto molten, o chão é Terreno Difícil, e qualquer criatura que termina seu turno lá inicia queimando. CAIO MONTEIRO"
         }
       ],
       "lore": "",
@@ -3445,7 +3445,7 @@
       "resistances": "Gélido",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; PassivePerception 16",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 16",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "7",
       "xp": 2900,
@@ -3468,7 +3468,7 @@
         },
         {
           "name": "Sopro Congela-Magia (Recarga 5–6)",
-          "description": "Constitution SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 31 (9d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início fazer próximo turno de whelp’spróximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Constitution SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 31 (9d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início fazer próximo turno de whelp’spróximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -3518,7 +3518,7 @@
       "resistances": "Gélido",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; PassivePerception 22",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 22",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "13",
       "xp": 10000,
@@ -3545,7 +3545,7 @@
         },
         {
           "name": "Sopro Congela-Magia (Recarga 5–6)",
-          "description": "Constitution SavingThrow: CD 20, cada criatura em um Cone de 18 m. Falha: 59 (17d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início fazer próximo turno de drake’spróximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Constitution SavingThrow: CD 20, cada criatura em um Cone de 18 m. Falha: 59 (17d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início fazer próximo turno de drake’spróximo turno. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -3626,7 +3626,7 @@
         },
         {
           "name": "Sopro Congela-Magia (Recarga 5–6)",
-          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 59 (17d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início do próximo turno dele. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 59 (17d6) de dano gélido, e o alvo não pode conjurar magias ou sofrer o Mágico ação até o início do próximo turno dele. Sucesso: Metade do danor dano apenas."
         }
       ],
       "bonusActions": [],
@@ -3685,7 +3685,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; PassivePerception 20",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 20",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "10",
       "xp": 5900,
@@ -3703,7 +3703,7 @@
         },
         {
           "name": "Sopro de Superheated Sand (Recarga 5-6)",
-          "description": "Dexterity SavingThrow: CD 15, cada criatura em um Cone de 4,5 m. Falha: 24 (7d6) de dano ígneo mais 24 (7d6) de dano cortante. Sucesso: Metade fazer dano."
+          "description": "Dexterity SavingThrow: CD 15, cada criatura em um Cone de 4,5 m. Falha: 24 (7d6) de dano ígneo mais 24 (7d6) de dano cortante. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -3753,7 +3753,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; PassivePerception 28",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 28",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "17",
       "xp": 18000,
@@ -3775,7 +3775,7 @@
         },
         {
           "name": "Sopro de Superheated Sand (Recarga 5-6)",
-          "description": "Dexterity SavingThrow: CD 21, cada criatura em um Cone de 18 m. Falha: 38 (11d6) de dano ígneo mais 38 (11d6) de dano cortante. Sucesso: Metade fazer dano."
+          "description": "Dexterity SavingThrow: CD 21, cada criatura em um Cone de 18 m. Falha: 38 (11d6) de dano ígneo mais 38 (11d6) de dano cortante. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -3848,7 +3848,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "O dragão conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 22 para evitar): À Vontade: Augury, Alterar Forma (Besta ou Humanoide forma apenas, nenhum Pontos de Vida Temporários gained do, e nenhum Concentração ou Pontos de Vida Temporários required para maintain o magia), Lentidão 2/Dia cada: Adivinhação, Conhecimento Lendário, Vidência 1/Dia: Parar o Tempo Superheated Sand Sopro (Recarga 5-6). Salvaguarda de Destreza CD 23, cada criatura em um Cone de 27 m. Falha: 38 (11d6) de dano ígneo mais 38 (11d6) de dano cortante. Sucesso: Metade fazer dano."
+          "description": "O dragão conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 22 para evitar): À Vontade: Augury, Alterar Forma (Besta ou Humanoide forma apenas, nenhum Pontos de Vida Temporários gained do, e nenhum Concentração ou Pontos de Vida Temporários required para maintain o magia), Lentidão 2/Dia cada: Adivinhação, Conhecimento Lendário, Vidência 1/Dia: Parar o Tempo Superheated Sand Sopro (Recarga 5-6). Salvaguarda de Destreza CD 23, cada criatura em um Cone de 27 m. Falha: 38 (11d6) de dano ígneo mais 38 (11d6) de dano cortante. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -3862,7 +3862,7 @@
         },
         {
           "name": "Areias do Tempo",
-          "description": "O dragão cria a whirlwind de mágico sand. Salvaguarda de Destreza CD 22, cada criatura em uma 10- pé-raio, de 9 m de altura Cilindro originando-se da ponto o dragão que possa ver a até 36 m. Falha: 15 (6d4) de dano cortante, e o alvo ganha 1 Exaustão nível. Enquanto o alvo tem qualquer Exaustão levels, ele aparece 3d10 anos older. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela."
+          "description": "O dragão cria a whirlwind de mágico sand. Salvaguarda de Destreza CD 22, cada criatura em uma 10- pé-raio, de 9 m de altura Cilindro originando-se da ponto o dragão que possa ver a até 36 m. Falha: 15 (6d4) de dano cortante, e o alvo ganha 1 Exaustão nível. Enquanto o alvo tem qualquer Exaustão levels, ele aparece 3d10 anos older. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela."
         },
         {
           "name": "Lança de Luz",
@@ -3946,7 +3946,7 @@
         },
         {
           "name": "Pisoteio de Guerra",
-          "description": "Salvaguarda de Força CD 17, cada criatura no chão em uma Emanação de 3 m originando-se de doomguard. Falha: 40 (9d8) de dano trovejante, e o alvo fica com a condição Caído. Sucesso: Metade fazer dano apenas. GREG CAPULLO"
+          "description": "Salvaguarda de Força CD 17, cada criatura no chão em uma Emanação de 3 m originando-se de doomguard. Falha: 40 (9d8) de dano trovejante, e o alvo fica com a condição Caído. Sucesso: Metade do danor dano apenas. GREG CAPULLO"
         }
       ],
       "bonusActions": [],
@@ -4384,7 +4384,7 @@
       "resistances": "Ácido, Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; PassivePerception 18",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 18",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "6",
       "xp": 2300,
@@ -4401,8 +4401,8 @@
           "description": "Jogada de Ataque Corpo a Corpo: +7 alcance 1,5 m. Acerto: 14 (3d6+ 4) de dano perfurante."
         },
         {
-          "name": "Sopro de Gás Esmeralda (Recarga 5–6)",
-          "description": "Constitution SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 14(4d6) de dano ácido mais 14 (4d6) de dano de veneno. Sucesso: Metade fazer dano. Spending time com o greenSpending greendragonflight sempre realiza me sleepy. dragonflight -- ChromieChromie"
+          "name": "Sopro de Gás Esmera1d4 (Recarga 5–6)",
+          "description": "Constitution SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 14(4d6) de dano ácido mais 14 (4d6) de dano de veneno. Sucesso: Metade do danor dano. Spending time com o greenSpending greendragonflight sempre realiza me sleepy. dragonflight -- ChromieChromie"
         }
       ],
       "bonusActions": [],
@@ -4452,7 +4452,7 @@
       "resistances": "Ácido, Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; PassivePerception 24",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 24",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "12",
       "xp": 8400,
@@ -4469,8 +4469,8 @@
           "description": "Jogada de Ataque Corpo a Corpo: +12 alcance 3 m. Acerto: 25(5d6 + 8) de dano perfurante."
         },
         {
-          "name": "Sopro de Gás Esmeralda (Recarga 5–6)",
-          "description": "Constitution SavingThrow: CD 19, cada criatura em um Cone de 18 m. Falha: 24(7d6) de dano ácido mais 24 (7d6) de dano de veneno. Sucesso: Metade fazer dano."
+          "name": "Sopro de Gás Esmera1d4 (Recarga 5–6)",
+          "description": "Constitution SavingThrow: CD 19, cada criatura em um Cone de 18 m. Falha: 24(7d6) de dano ácido mais 24 (7d6) de dano de veneno. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
@@ -4546,8 +4546,8 @@
           "description": "Jogada de Ataque Corpo a Corpo: +15 alcance 4,5 m. Acerto: 26 (5d6 + 9) de dano perfurante."
         },
         {
-          "name": "Sopro de Gás Esmeralda (Recarga 5–6)",
-          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 24 (7d6) de dano ácido mais 24 (7d6) de dano de veneno. Sucesso: Metade fazer dano."
+          "name": "Sopro de Gás Esmera1d4 (Recarga 5–6)",
+          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 24 (7d6) de dano ácido mais 24 (7d6) de dano de veneno. Sucesso: Metade do danor dano."
         },
         {
           "name": "Conjuração",
@@ -4662,7 +4662,7 @@
         },
         {
           "name": "Dano Necrótico",
-          "description": "Sucesso: Metade fazer dano."
+          "description": "Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [],
@@ -4672,7 +4672,7 @@
       "legendaryActions": [
         {
           "name": "Agonizing Flames",
-          "description": "Salvaguarda de Destreza CD 22, uma criatura Illidan que possa ver a até 36 m. Falha: 33 (6d10) de dano ígneo, e o alvo inicia queimando, sofrendo 6 (1d12) de dano ígneo nenhum início de cada um de seus turnos em vez disso de normal queimando dano. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Illidan não pode realizar esta ação novamente até que o início de seu próximo turno."
+          "description": "Salvaguarda de Destreza CD 22, uma criatura Illidan que possa ver a até 36 m. Falha: 33 (6d10) de dano ígneo, e o alvo inicia queimando, sofrendo 6 (1d12) de dano ígneo nenhum início de cada um de seus turnos em vez disso de normal queimando dano. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Illidan não pode realizar esta ação novamente até que o início de seu próximo turno."
         },
         {
           "name": "Extrair Alma (apenas Forma Demoníaca)",
@@ -4738,7 +4738,7 @@
         },
         {
           "name": "Explosão Mortal",
-          "description": "O infernal explodes quando ele morra. Salvaguarda de Destreza CD 17, cada criatura em uma Emanação de 4,5 m originando-se de infernal. Falha: 10 (3d6) de dano contundente mais 10 (3d6) de dano ígneo. Sucesso: Metade fazer dano."
+          "description": "O infernal explodes quando ele morra. Salvaguarda de Destreza CD 17, cada criatura em uma Emanação de 4,5 m originando-se de infernal. Falha: 10 (3d6) de dano contundente mais 10 (3d6) de dano ígneo. Sucesso: Metade do danor dano."
         },
         {
           "name": "Forma Imutável",
@@ -4764,7 +4764,7 @@
         },
         {
           "name": "Lob Felfire (Recarga 5-6)",
-          "description": "O infernal arremessa a ball de exploding felfire. Salvaguarda de Destreza CD 19, cada criatura em uma Esfera de 6 m de raio centered na ponto o infernal que possa ver a até 18 m. Falha: 14 (4d6) de dano ígneo mais 14 (4d6) de dano psíquico. Sucesso: Metade fazer dano. ALEX HORLEY-ORLANDELLI"
+          "description": "O infernal arremessa a ball de exploding felfire. Salvaguarda de Destreza CD 19, cada criatura em uma Esfera de 6 m de raio centered na ponto o infernal que possa ver a até 18 m. Falha: 14 (4d6) de dano ígneo mais 14 (4d6) de dano psíquico. Sucesso: Metade do danor dano. ALEX HORLEY-ORLANDELLI"
         }
       ],
       "bonusActions": [],
@@ -4910,7 +4910,20 @@
           "description": "Arthas empunha o Helm de Domination (included em Languages) e Frostmourne. Enquanto empunhando eles, Arthas pode usar o Frostmourne e Helm Conjuração ações."
         }
       ],
-      "actions": [],
+      "actions": [
+        {
+          "name": "Ataques Múltiplos",
+          "description": "Arthas realiza dois ataques usando Frostmourne ou Explosão de Gelo em qualquer combinação. Ele pode substituir um dos ataques por um uso de Conjuração (Dedo da Morte, à vontade)."
+        },
+        {
+          "name": "Frostmourne",
+          "description": "Jogada de Ataque Corpo a Corpo: +18, alcance 3 m. Acerto: 17 (2d6 + 10) de dano cortante mais 13 (2d12) de dano gélido, e o alvo deve fazer uma salvaguarda de Constituição CD 23. Falha: 21 (6d6) de dano de energia; se isso reduzir o alvo a 0 PV, ele morre e sua alma é aprisionada em Frostmourne."
+        },
+        {
+          "name": "Explosão de Gelo",
+          "description": "Jogada de Ataque à Distância: +18, alcance 36 m. Acerto: 40 (9d8) de dano gélido e o alvo é empurrado 3 m para longe de Arthas."
+        }
+      ],
       "bonusActions": [],
       "reactions": [],
       "legendaryUses": 0,
@@ -5536,7 +5549,7 @@
       "reactions": [
         {
           "name": "Venomsplash",
-          "description": "Gatilho: O nerubian é acerto por an jogada de ataque. Resposta: O nerubian reduz o ataque’s totaldamage por 10, e cada criatura a até 1,5 m de thenerubian sofre 10 (3d6) de dano de veneno."
+          "description": "Gatilho: O nerubian é acerto por an jogada de ataque. Resposta: O nerubian reduz o ataque’s tota1d4mage por 10, e cada criatura a até 1,5 m de thenerubian sofre 10 (3d6) de dano de veneno."
         }
       ],
       "legendaryUses": 0,
@@ -5770,7 +5783,7 @@
         },
         {
           "name": "Explosão Mental (Recarga 4-6)",
-          "description": "Salvaguarda de Inteligência CD 23, cada criatura em um Cone de 18 m. Falha: 29 (6d6 + 8) de dano psíquico, e o alvo fica com a condição Atordoado até o final de n’raqi’s próximo turno. Sucesso: Metade fazer dano apenas."
+          "description": "Salvaguarda de Inteligência CD 23, cada criatura em um Cone de 18 m. Falha: 29 (6d6 + 8) de dano psíquico, e o alvo fica com a condição Atordoado até o final de n’raqi’s próximo turno. Sucesso: Metade do danor dano apenas."
         },
         {
           "name": "Conjuração",
@@ -5877,7 +5890,7 @@
         },
         {
           "name": "Chuva de Fogo Vil",
-          "description": "Salvaguarda de Destreza CD 21, cada criatura em uma 9 m raio, de 18 m de altura Cilindro centered na ponto o pit lord que possa ver a até 36 m. Falha: 28 (8d6) de dano ígneo mais 28 (8d6) de dano psíquico. Sucesso: Metade fazer dano."
+          "description": "Salvaguarda de Destreza CD 21, cada criatura em uma 9 m raio, de 18 m de altura Cilindro centered na ponto o pit lord que possa ver a até 36 m. Falha: 28 (8d6) de dano ígneo mais 28 (8d6) de dano psíquico. Sucesso: Metade do danor dano."
         }
       ],
       "bonusActions": [
@@ -6061,7 +6074,7 @@
         },
         {
           "name": "Dano Ígneo",
-          "description": "Sucesso: Metade fazer dano. Falha ou Sucesso: O alvo inicia queimando."
+          "description": "Sucesso: Metade do danor dano. Falha ou Sucesso: O alvo inicia queimando."
         }
       ],
       "bonusActions": [],
@@ -6080,7 +6093,7 @@
         },
         {
           "name": "Ira de Ragnaros",
-          "description": "Salvaguarda de Destreza CD 23, Cada criatura em uma de 9 m de raio Esfera centered na ponto Ragnaros que possa ver a até 45 m. Falha: 11 (2d10) de dano de energia mais 11 (2d10) de dano ígneo, e a criatura é empurrado 9 m para longe do centro de Esfera. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Ragnaros não pode realizar esta ação novamente até que o início de seu próximo turno."
+          "description": "Salvaguarda de Destreza CD 23, Cada criatura em uma de 9 m de raio Esfera centered na ponto Ragnaros que possa ver a até 45 m. Falha: 11 (2d10) de dano de energia mais 11 (2d10) de dano ígneo, e a criatura é empurrado 9 m para longe do centro de Esfera. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Ragnaros não pode realizar esta ação novamente até que o início de seu próximo turno."
         }
       ],
       "lore": "",
@@ -6123,7 +6136,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; PassivePerception 16",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 16",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "8",
       "xp": 3900,
@@ -6141,7 +6154,7 @@
         },
         {
           "name": "Sopro de Fogo Devastador (Recarga 5–6)",
-          "description": "Dexterity SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 42 (12d6) de dano ígneo. Sucesso: Metade fazer dano. Falha orSuccess: Nonmágico plants no Cone são incineratedand regrow em três times seu normal rate, morebountifully que antes de."
+          "description": "Dexterity SavingThrow: CD 14, cada criatura em um Cone de 4,5 m. Falha: 42 (12d6) de dano ígneo. Sucesso: Metade do danor dano. Falha orSuccess: Nonmágico plants no Cone são incineratedand regrow em três times seu normal rate, morebountifully que antes de."
         }
       ],
       "bonusActions": [],
@@ -6191,7 +6204,7 @@
       "resistances": "Ígneo",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; PassivePerception 22",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 22",
       "languages": "Comum, Dracônico, Órquico",
       "cr": "15",
       "xp": 13000,
@@ -6209,7 +6222,7 @@
         },
         {
           "name": "Sopro de Fogo Devastador (Recarga 5–6)",
-          "description": "Dexterity SavingThrow: CD 20, cada criatura em um Cone de 18 m. Falha: 70 (20d6) de dano ígneo. Sucesso: Metade fazer dano. Falha orSuccess: Nonmágico plants no Cone são incineratedand regrow em três times seu normal rate, morebountifully que antes de."
+          "description": "Dexterity SavingThrow: CD 20, cada criatura em um Cone de 18 m. Falha: 70 (20d6) de dano ígneo. Sucesso: Metade do danor dano. Falha orSuccess: Nonmágico plants no Cone são incineratedand regrow em três times seu normal rate, morebountifully que antes de."
         },
         {
           "name": "Conjuração",
@@ -6290,7 +6303,7 @@
         },
         {
           "name": "Dano Ígneo",
-          "description": "Sucesso: Metade fazer dano. Falha ou Sucesso: Nonmágico plants no Cone são incinerated e regrow em três times seu normal rate, mais bountifully que antes de."
+          "description": "Sucesso: Metade do danor dano. Falha ou Sucesso: Nonmágico plants no Cone são incinerated e regrow em três times seu normal rate, mais bountifully que antes de."
         },
         {
           "name": "Conjuração",
@@ -6304,7 +6317,7 @@
       "legendaryActions": [
         {
           "name": "Rugido Estrondoso",
-          "description": "Salvaguarda de Constituição CD 23, cada criatura em um Cubo de 9 m originando-se de dragon. Falha: 22 (5d8) de dano trovejante, e a criatura é empurrado 3 m para longe do dragão. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela."
+          "description": "Salvaguarda de Constituição CD 23, cada criatura em um Cubo de 9 m originando-se de dragon. Falha: 22 (5d8) de dano trovejante, e a criatura é empurrado 3 m para longe do dragão. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: O dragão não pode realizar esta ação novamente emté o início fazer próximo turno dela."
         },
         {
           "name": "Bote",
@@ -6583,7 +6596,7 @@
       "resistances": "Gélido, Necrótico, Psíquico",
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
-      "senses": "Visão no Escuro 45 m (não afetada por escuridão mágica)",
+      "senses": "Visão no Escuro 45 m (não afetada por escuridão mágica); Percepção Passiva 24",
       "languages": "Comum, Darnassiano, Renegados, Órquico, Taurahe",
       "cr": "23",
       "xp": 50000,
@@ -6724,7 +6737,7 @@
       "legendaryActions": [
         {
           "name": "Golpe de Spirit Wolf",
-          "description": "Salvaguarda de Destreza CD 21, uma criatura Thrall que possa ver a até 18 m. Falha: 36 (8d8) de dano de energia, e Thrall tem Vantagem em jogada de ataques contra o alvo até o final de seu próximo turno. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Thrall não pode realizar esta ação novamente até que o início de seu próximo turno."
+          "description": "Salvaguarda de Destreza CD 21, uma criatura Thrall que possa ver a até 18 m. Falha: 36 (8d8) de dano de energia, e Thrall tem Vantagem em jogada de ataques contra o alvo até o final de seu próximo turno. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Thrall não pode realizar esta ação novamente até que o início de seu próximo turno."
         },
         {
           "name": "Golpe",

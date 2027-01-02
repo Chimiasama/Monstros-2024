@@ -159,7 +159,7 @@ object Srd52EncounterEngine {
         17 to EncounterBudget(4500, 7200, 11700),
         18 to EncounterBudget(5000, 8700, 14200),
         19 to EncounterBudget(5500, 10700, 17200),
-        20 to EncounterBudget(6000, 13000, 22000)
+        20 to EncounterBudget(6400, 13200, 22000)
     )
 
     val CONDITIONS_55 = listOf(
@@ -369,7 +369,7 @@ object Srd52EncounterEngine {
         inLair: Boolean,
         random: Random
     ): List<EncounterEntry> {
-        val sorted = candidates.sortedBy { abs(effectiveXp(it, inLair) - budget) }
+        val sorted = candidates.shuffled(random).sortedBy { abs(effectiveXp(it, inLair) - budget) }
         val pool = sorted.take(6)
         val pick = pool[random.nextInt(pool.size)]
         return listOf(EncounterEntry(monsterId = pick.id, quantity = 1))
@@ -385,33 +385,59 @@ object Srd52EncounterEngine {
         if (maxAdditional <= 1) return pickSolo(candidates, budget, inLair, random)
         val bossMin = (budget * 0.35).toInt()
         val bossMax = (budget * 0.72).toInt()
-        val bossPool = candidates
+        val maxMinions = (maxAdditional - 1).coerceAtMost(6).coerceAtLeast(1)
+
+        fun trueMinionsFor(boss: Monster): List<Monster> {
+            val bossXp = effectiveXp(boss, inLair)
+            val minionBudget = budget - bossXp
+            val maxEachForTwo = minionBudget / 2
+            val maxEachRelative = (bossXp * 0.70).toInt()
+            return candidates.filter {
+                val mxp = effectiveXp(it, inLair)
+                it.id != boss.id && mxp <= maxEachForTwo && mxp <= maxEachRelative
+            }
+        }
+
+        val shuffled = candidates.shuffled(random)
+        val rawBossPool = shuffled
             .filter { effectiveXp(it, inLair) in bossMin..bossMax }
             .sortedByDescending { if (it.legendaryUses > 0) 1 else 0 }
-            .ifEmpty { candidates.filter { effectiveXp(it, inLair) <= budget } }
-        if (bossPool.isEmpty()) return pickSolo(candidates, budget, inLair, random)
+            .ifEmpty { shuffled.filter { effectiveXp(it, inLair) <= budget } }
+        if (rawBossPool.isEmpty()) return pickSolo(candidates, budget, inLair, random)
 
+        // Prefer bosses that leave room for at least 2 strictly weaker minions
+        val bossPoolWithTrueMinions = if (maxMinions >= 2) {
+            rawBossPool.filter { trueMinionsFor(it).isNotEmpty() }
+        } else {
+            emptyList()
+        }
+        val bossPool = bossPoolWithTrueMinions.ifEmpty { rawBossPool }
         val boss = bossPool[random.nextInt(bossPool.size.coerceAtMost(12))]
         val bossXp = effectiveXp(boss, inLair)
         val minionBudget = budget - bossXp
-        val maxMinions = (maxAdditional - 1).coerceAtMost(6).coerceAtLeast(1)
 
-        val minionPool = candidates.filter {
+        // Tier 1: >= 2 minions strictly weaker (<= 70% of boss XP)
+        val strictMinionPool = if (maxMinions >= 2) trueMinionsFor(boss) else emptyList()
+        // Tier 2: any creature <= bossXp and <= minionBudget (used only for tiny filtered pools)
+        val fallbackMinionPool = candidates.filter {
             it.id != boss.id &&
                 effectiveXp(it, inLair) <= minionBudget &&
                 effectiveXp(it, inLair) <= bossXp
         }
+        val minionPool = strictMinionPool.ifEmpty { fallbackMinionPool }
         if (minionPool.isEmpty()) {
             return listOf(EncounterEntry(monsterId = boss.id, quantity = 1))
         }
 
         // Choose a minion whose quantity fits neatly inside minionBudget and maxMinions
-        val scored = minionPool.mapNotNull { m ->
+        val scoredAll = minionPool.shuffled(random).mapNotNull { m ->
             val mxp = effectiveXp(m, inLair)
             val qty = (minionBudget / mxp).coerceIn(1, maxMinions)
             val diff = abs(minionBudget - mxp * qty)
             if (qty <= 0) null else Triple(m, qty, diff)
-        }.sortedBy { it.third }
+        }
+        val scoredMulti = scoredAll.filter { it.second >= 2 }
+        val scored = scoredMulti.ifEmpty { scoredAll }.sortedBy { it.third }
 
         if (scored.isEmpty()) return listOf(EncounterEntry(monsterId = boss.id, quantity = 1))
         val top = scored.take(10)
@@ -448,7 +474,7 @@ object Srd52EncounterEngine {
             if (pool.isEmpty()) break
 
             val rolePreferred = pool.filter { inferTacticalRole(it) !in chosenRoles }.ifEmpty { pool }
-            val closest = rolePreferred.sortedBy { abs(effectiveXp(it, inLair) - slotTarget) }.take(10)
+            val closest = rolePreferred.shuffled(random).sortedBy { abs(effectiveXp(it, inLair) - slotTarget) }.take(10)
             val pick = closest[random.nextInt(closest.size)]
             val pickXp = effectiveXp(pick, inLair)
             result += EncounterEntry(monsterId = pick.id, quantity = 1)
@@ -486,7 +512,7 @@ object Srd52EncounterEngine {
         val swarmPool = candidates
             .filter { effectiveXp(it, inLair) <= targetMaxEach }
             .ifEmpty { candidates }
-        val scored = swarmPool.map { m ->
+        val scored = swarmPool.shuffled(random).map { m ->
             val mxp = effectiveXp(m, inLair)
             val qty = (budget / mxp).coerceIn(1, maxAdditional.coerceAtLeast(2))
             Triple(m, qty, abs(budget - mxp * qty))

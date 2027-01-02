@@ -245,7 +245,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "O magen conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Mãos Mágicas, Consertar, Prestidigitação 1/Dia cada: Desintegrar, Mover Terra, Moldar Rochas",
+          "description": "O magen conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Mãos Mágicas, Consertar, Prestidigitação 1/Dia cada: Desintegrar, Mover Terra, Mo1d4r Rochas",
           "recharge": ""
         }
       ],

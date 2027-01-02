@@ -284,7 +284,7 @@
       "legendaryActions": [
         {
           "name": "Fearsome Glance",
-          "description": "Salvaguarda de Sabedoria CD 20, uma criatura o sarrukh que possa ver a até 9 m. Falha: 18 (4d8) de dano psíquico, e o alvo fica com a condição Amedrontado. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 20, uma criatura o sarrukh que possa ver a até 9 m. Falha: 18 (4d8) de dano psíquico, e o alvo fica com a condição Amedrontado. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         },
         {
@@ -380,7 +380,7 @@
       "bonusActions": [
         {
           "name": "Teleporte Peçonhento",
-          "description": "O sarrukh se teleporta até 36 m para an ocupado espaço que possa ver, e cada criatura a até 3 m de espaço o sarrukh deixa ou arrives em(sarrukh à sua escolha) é submetido para o seguintes efeito. Salvaguarda de Constituição CD 20. Falha: 22 (4d10) de dano de veneno. Sucesso: Metade fazer dano.",
+          "description": "O sarrukh se teleporta até 36 m para an ocupado espaço que possa ver, e cada criatura a até 3 m de espaço o sarrukh deixa ou arrives em(sarrukh à sua escolha) é submetido para o seguintes efeito. Salvaguarda de Constituição CD 20. Falha: 22 (4d10) de dano de veneno. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -506,7 +506,7 @@
         },
         {
           "name": "Perturbar a Vida",
-          "description": "Salvaguarda de Constituição CD 21, cada criatura que não está an Morto-vivo em uma Emanação de 6 m originando-se de Szass Tam. Falha: 14 (4d6) de dano necrótico e a criatura'sHit Ponto máximo decreases por uma quantidade igual a o dano taken. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Szass Tam não pode realizar esta ação novamente até que o início de seu nextturn.",
+          "description": "Salvaguarda de Constituição CD 21, cada criatura que não está an Morto-vivo em uma Emanação de 6 m originando-se de Szass Tam. Falha: 14 (4d6) de dano necrótico e a criatura'sHit Ponto máximo decreases por uma quantidade igual a o dano taken. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Szass Tam não pode realizar esta ação novamente até que o início de seu nextturn.",
           "recharge": ""
         },
         {

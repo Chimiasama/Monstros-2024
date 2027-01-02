@@ -459,7 +459,7 @@
         },
         {
           "name": "Whirlpool",
-          "description": "Salvaguarda de Força CD 18, cada criatura em uma 30-footEmanação originando-se de Biha Babir. Falha: 10 (3d6) de dano de energia, e o alvo é puxado 4,5 m em linha reta em direção a Biha Babir. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Biha Babir não pode usar esta açãoagain até que o início de seu próximo turno. Cultists Wicked Zealots de Morto Três",
+          "description": "Salvaguarda de Força CD 18, cada criatura em uma 30-footEmanação originando-se de Biha Babir. Falha: 10 (3d6) de dano de energia, e o alvo é puxado 4,5 m em linha reta em direção a Biha Babir. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Biha Babir não pode usar esta açãoagain até que o início de seu próximo turno. Cultists Wicked Zealots de Morto Três",
           "recharge": ""
         }
       ],
@@ -532,8 +532,8 @@
           "recharge": ""
         },
         {
-          "name": "Explosão de Oppressive",
-          "description": "Jogada de Ataque à Distância: +8, alcance 36 m. Acerto: 16 (2d10+ 5) de dano psíquico, e o alvo não pode realizar Reações até que o startde cultist’s próximo turno.",
+          "name": "Explosão Opressiva",
+          "description": "Jogada de Ataque à Distância: +8, alcance 36 m. Acerto: 16 (2d10 + 5) de dano psíquico, e o alvo não pode realizar Reações até que o startde cultist’s próximo turno.",
           "recharge": ""
         },
         {
@@ -879,7 +879,7 @@
         },
         {
           "name": "Sopro de Pesadelo",
-          "description": "Salvaguarda de Sabedoria CD 11, cada criatura em um Cone de 4,5 m. Falha: 7 (2d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de thedragon’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 11, cada criatura em um Cone de 4,5 m. Falha: 7 (2d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de thedragon’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -952,7 +952,7 @@
         },
         {
           "name": "Sopro de Pesadelo",
-          "description": "Salvaguarda de Sabedoria CD 14, cada criatura em um Cone de 9 m. Falha: 22 (4d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de thedragon’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 14, cada criatura em um Cone de 9 m. Falha: 22 (4d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de thedragon’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -1031,7 +1031,7 @@
         },
         {
           "name": "Sopro de Pesadelo",
-          "description": "Salvaguarda de Sabedoria CD 15, cada criatura em um Cone de 9 m. Falha: 38 (7d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de dragon’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 15, cada criatura em um Cone de 9 m. Falha: 38 (7d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de dragon’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -1127,7 +1127,7 @@
         },
         {
           "name": "Sopro de Pesadelo",
-          "description": "Salvaguarda de Sabedoria CD 20, cada criatura em um Cone de 27 m. Falha: 44 (8d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de dragon’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 20, cada criatura em um Cone de 27 m. Falha: 44 (8d10) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de dragon’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -1500,7 +1500,7 @@
         },
         {
           "name": "Vórtice de Aranhas",
-          "description": "Salvaguarda de Constituição CD 15, cada inimigo em uma Emanação de 6 m originando-se de drow. Falha: 33 (6d10) de dano perfurante, e o alvo fica com a condição Contido conditionaté o início fazer próximo turno de drow’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Constituição CD 15, cada inimigo em uma Emanação de 6 m originando-se de drow. Falha: 33 (6d10) de dano perfurante, e o alvo fica com a condição Contido conditionaté o início fazer próximo turno de drow’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -2523,7 +2523,7 @@
         },
         {
           "name": "Sopro de Vapor",
-          "description": "Salvaguarda de Destreza CD 19, cada criatura e inflamável objeto que não está sendo vestido ou carriedem um Cone de 18 m. Falha: 45 (7d12) de dano ígneo, e o alvoinicia queimando. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Sendo Subaquático não grant Resistência para este de dano ígneo.",
+          "description": "Salvaguarda de Destreza CD 19, cada criatura e inflamável objeto que não está sendo vestido ou carriedem um Cone de 18 m. Falha: 45 (7d12) de dano ígneo, e o alvoinicia queimando. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Sendo Subaquático não grant Resistência para este de dano ígneo.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -2623,7 +2623,7 @@
         },
         {
           "name": "Sopro de Corroding",
-          "description": "Salvaguarda de Constituição CD 20, cada criatura em um Cone de 27 m. Falha: 52 (8d12) ácido ou de dano necrótico (Sammaster à sua escolha). Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 20, cada criatura em um Cone de 27 m. Falha: 52 (8d12) ácido ou de dano necrótico (Sammaster à sua escolha). Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         },
         {
@@ -2834,12 +2834,12 @@
         },
         {
           "name": "Sopro Ruinoso",
-          "description": "Salvaguarda de Constituição CD 12, cada criatura em um Cone de 4,5 m. Falha: 13 (3d8) de dano necrótico. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 12, cada criatura em um Cone de 4,5 m. Falha: 13 (3d8) de dano necrótico. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         },
         {
           "name": "Sopro Distorce-Tempo",
-          "description": "Salvaguarda de Sabedoria CD 12, cada criatura que não está currently aff ected por este sopro em um Cone de 4,5 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e itcan sofrer seja uma ação ou uma Ação Bônus em seu turno, não ambos. Itrepete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito onsi mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
+          "description": "Salvaguarda de Sabedoria CD 12, cada criatura que não está atualmente afetada por este sopro em um Cone de 4,5 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e itcan sofrer seja uma ação ou uma Ação Bônus em seu turno, não ambos. Itrepete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito onsi mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
           "recharge": ""
         }
       ],
@@ -2912,12 +2912,12 @@
         },
         {
           "name": "Sopro Ruinoso",
-          "description": "Salvaguarda de Constituição CD 15, cada criatura em um Cone de 9 m. Falha: 36 (8d8) de dano necrótico. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 15, cada criatura em um Cone de 9 m. Falha: 36 (8d8) de dano necrótico. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         },
         {
           "name": "Sopro Distorce-Tempo",
-          "description": "Salvaguarda de Sabedoria CD 15, cada criatura que não está currently aff ected por este sopro em um Cone de 9 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e itcan sofrer seja uma ação ou uma Ação Bônus em seu turno, não ambos. Itrepete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito onsi mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
+          "description": "Salvaguarda de Sabedoria CD 15, cada criatura que não está atualmente afetada por este sopro em um Cone de 9 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e itcan sofrer seja uma ação ou uma Ação Bônus em seu turno, não ambos. Itrepete a salvaguarda ao final de cada um de seus turnos, encerrando o efeito onsi mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
           "recharge": ""
         }
       ],
@@ -2996,7 +2996,7 @@
         },
         {
           "name": "Sopro Ruinoso",
-          "description": "Salvaguarda de Constituição CD 18, cada criatura em um Cone de 18 m. Falha: 63 (14d8) de dano necrótico. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 18, cada criatura em um Cone de 18 m. Falha: 63 (14d8) de dano necrótico. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         },
         {
@@ -3006,7 +3006,7 @@
         },
         {
           "name": "Sopro Distorce-Tempo",
-          "description": "Salvaguarda de Sabedoria CD 18, cada criaturathat não está currently aff ected por este sopro em um Cone de 18 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Ele repeats thesave ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
+          "description": "Salvaguarda de Sabedoria CD 18, cada criatura que não está atualmente afetada por este sopro em um Cone de 18 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Ele repeats thesave ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
           "recharge": ""
         }
       ],
@@ -3101,7 +3101,7 @@
         },
         {
           "name": "Sopro Ruinoso",
-          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 72 (16d8) de dano necrótico. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 22, cada criatura em um Cone de 27 m. Falha: 72 (16d8) de dano necrótico. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         },
         {
@@ -3111,7 +3111,7 @@
         },
         {
           "name": "Sopro Distorce-Tempo",
-          "description": "Salvaguarda de Sabedoria CD 22, cada criaturathat não está currently aff ected por este sopro em um Cone de 27 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Ele repeats thesave ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
+          "description": "Salvaguarda de Sabedoria CD 22, cada criatura que não está atualmente afetada por este sopro em um Cone de 27 m. Falha: O alvo’s Deslocamento é reduzido pela metade, não pode realizar Reações, e pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos. Ele repeats thesave ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
           "recharge": ""
         }
       ],
@@ -3422,7 +3422,7 @@
       "legendaryActions": [
         {
           "name": "Perturbar a Vida",
-          "description": "Salvaguarda de Constituição CD 20, cada criatura thatisn’t Morto-vivo em uma Emanação de 6 m originando-se de Valindra. Falha: 21 (6d6) de dano necrótico. Sucesso: Metade fazer dano. Falha ou Sucesso: Valindra não pode realizar esta ação novamente até que o início de seu próximo turno.",
+          "description": "Salvaguarda de Constituição CD 20, cada criatura thatisn’t Morto-vivo em uma Emanação de 6 m originando-se de Valindra. Falha: 21 (6d6) de dano necrótico. Sucesso: Metade do danor dano. Falha ou Sucesso: Valindra não pode realizar esta ação novamente até que o início de seu próximo turno.",
           "recharge": ""
         },
         {
@@ -3432,7 +3432,7 @@
         },
         {
           "name": "Olhar de Life-Rending",
-          "description": "Salvaguarda de Sabedoria CD 20, um creatureValindra que possa ver a até 9 m. Falha: 22 (4d10) de dano necrótico, e o alvo fica com a condição Amedrontado até o final de seu nextturn. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 20, um creatureValindra que possa ver a até 9 m. Falha: 22 (4d10) de dano necrótico, e o alvo fica com a condição Amedrontado até o final de seu nextturn. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         }
       ],

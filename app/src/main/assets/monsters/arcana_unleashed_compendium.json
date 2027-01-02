@@ -226,7 +226,7 @@
     {
       "id": "auc-awakened-moss",
       "name": "Musgo Desperto",
-      "size": "Pequeno",
+      "size": "Médio",
       "type": "Planta",
       "subtype": "",
       "alignment": "Sem Tendência",
@@ -260,7 +260,7 @@
       "resistances": "Perfurante",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m (cego além deste raio)",
+      "senses": "Percepção às Cegas 9 m (cego além deste raio); Percepção Passiva 9",
       "languages": "um idioma conhecido por seu criador",
       "cr": "1/8",
       "xp": 25,
@@ -585,7 +585,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O espírito realiza dois ataques de queimar.",
           "recharge": ""
         },
@@ -794,7 +794,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O miracle realiza dois ataques de queimar ataques ou três raio.",
           "recharge": ""
         },
@@ -1853,7 +1853,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O gem hurler realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -1933,7 +1933,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O pitcher realiza um ataque de ataque com seu vine e um ataque com seu mordida.",
           "recharge": ""
         },
@@ -2043,7 +2043,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O gigante realiza dois ataques de forge maul. Forge Maul Jogada de Ataque Corpo a Corpo:+ 1 3 alcance 3 m., um alvo. Acerto: 28 (6d6 + 7) de dano contundente mais 10 (3d6) de dano ígneo. Molten Rock Jogada de Ataque à Distância:+ 1 3 alcance 18/72 m., um alvo. Acerto: 2 9 (4d10 + 7) de dano contundente mais 21 (6d6) de dano ígneo.",
           "recharge": ""
         }
@@ -2143,7 +2143,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O gigante realiza dois ataques de corpo a corpo. Gelo Flail (Talons em Owl Forma, Mordida em Whale ou WolfForm, Gore em Mammoth Forma). Jogada de Ataque Corpo a Corpo:+ 11 alcance 3 m. (1,5 m em owl, whale, ou wolf forma), um alvo. Acerto: 28 (5d8 + 6) de dano contundente (piercing em forma de besta) mais 9 (2d8) de dano gélido.",
           "recharge": ""
         },
@@ -2233,7 +2233,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O gigante realiza dois ataques de quarterstaff.",
           "recharge": ""
         },
@@ -2348,7 +2348,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O gigante realiza dois ataques de quarterstaff.",
           "recharge": ""
         },
@@ -2576,7 +2576,7 @@
     {
       "id": "auc-ice-golem-armor",
       "name": "Ice Golem Armor",
-      "size": "Imenso",
+      "size": "Enorme",
       "type": "Constructo",
       "subtype": "",
       "alignment": "Sem Tendência",
@@ -2610,7 +2610,7 @@
       "resistances": "Ácido; Contundente, Perfurante, e",
       "damageImmunities": "Gélido, Veneno, Psíquico",
       "conditionImmunities": "Exaustão, Amedrontado, Paralisado",
-      "senses": "Igual aos sentidos do controlador",
+      "senses": "Igual aos sentidos do controlador; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "12",
       "xp": 8400,
@@ -2675,7 +2675,7 @@
     {
       "id": "auc-lava-golem-armor",
       "name": "Lava Golem Armor",
-      "size": "Imenso",
+      "size": "Enorme",
       "type": "Constructo",
       "subtype": "",
       "alignment": "Sem Tendência",
@@ -2709,7 +2709,7 @@
       "resistances": "Gélido; Contundente, Perfurante",
       "damageImmunities": "Ígneo, Veneno, Psíquico",
       "conditionImmunities": "Exaustão, Amedrontado",
-      "senses": "Igual aos sentidos do controlador",
+      "senses": "Igual aos sentidos do controlador; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "12",
       "xp": 8400,
@@ -2755,7 +2755,7 @@
         },
         {
           "name": "Arma de Sopro",
-          "description": "O golem armadura exala uma rajada de fogo em um Cone de 9 m. Cada criatura em que área deve fazer umuma CD XX Salvaguarda de Destreza. Em caso de falha na salvaguarda, a criatura sofre 3 5 (10d6) de dano ígneo. Em caso de sucesso, a criatura sofre Metade fazer dano. O fogo ignites objetos na área que não estão sendo vestido ou carregado.",
+          "description": "O golem armadura exala uma rajada de fogo em um Cone de 9 m. Cada criatura em que área deve fazer umuma CD XX Salvaguarda de Destreza. Em caso de falha na salvaguarda, a criatura sofre 3 5 (10d6) de dano ígneo. Em caso de sucesso, a criatura sofre Metade do danor dano. O fogo ignites objetos na área que não estão sendo vestido ou carregado.",
           "recharge": ""
         }
       ],
@@ -2774,7 +2774,7 @@
     {
       "id": "auc-metal-golem-armor",
       "name": "Metal Golem Armor",
-      "size": "Imenso",
+      "size": "Enorme",
       "type": "Constructo",
       "subtype": "",
       "alignment": "Sem Tendência",
@@ -2808,7 +2808,7 @@
       "resistances": "Trovejante; Contundente, Perfurante",
       "damageImmunities": "Elétrico, Veneno, Psíquico",
       "conditionImmunities": "Exaustão, Amedrontado",
-      "senses": "Igual aos sentidos do controlador",
+      "senses": "Igual aos sentidos do controlador; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "12",
       "xp": 8400,
@@ -2868,7 +2868,7 @@
     {
       "id": "auc-stone-golem-armor",
       "name": "Stone Golem Armor",
-      "size": "Imenso",
+      "size": "Enorme",
       "type": "Constructo",
       "subtype": "",
       "alignment": "Sem Tendência",
@@ -2902,7 +2902,7 @@
       "resistances": "Elétrico, Contundente, Perfurante",
       "damageImmunities": "Veneno, Psíquico",
       "conditionImmunities": "Exaustão, Amedrontado, Paralisado",
-      "senses": "Igual aos sentidos do controlador",
+      "senses": "Igual aos sentidos do controlador; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "12",
       "xp": 8400,
@@ -3192,7 +3192,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O hag realiza dois ataques de garra. Se ambos ataques acerto o mesmo alvo, o alvo sofre 9 (2d8) extra dano cortante.",
           "recharge": ""
         },
@@ -3388,7 +3388,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza três ataques de Toque.",
           "recharge": ""
         },
@@ -3399,7 +3399,7 @@
         },
         {
           "name": "Turbilhão de Cinzas",
-          "description": "Cada criatura a até 1,5 m do elemental deve fazer uma Salvaguarda de Destreza CD 14. Em caso de falha, o alvo sofre 18 (4d8) de dano ígneo, ou metade desse dano em caso de sucesso. Além disso, a área de efeito é fortemente obscurecida por cinzas escaldantes até o início do próximo turno dele. Qualquer criatura que termina seu turno na área sofre 4 (1d8) de dano ígneo.",
+          "description": "Cada criatura a até 1,5 m do elemental deve fazer uma Salvaguarda de Destreza CD 14. Em caso de falha, o alvo sofre 18 (4d8) de dano ígneo, ou metade desse dano em caso de sucesso. Além disso, a área de efeito é fortemente obscurecida por cinzas esca1d4ntes até o início do próximo turno dele. Qualquer criatura que termina seu turno na área sofre 4 (1d8) de dano ígneo.",
           "recharge": "Recarga 4-6"
         }
       ],
@@ -3468,7 +3468,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -3552,7 +3552,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -3721,7 +3721,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Toque.",
           "recharge": ""
         },
@@ -3805,7 +3805,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -3890,7 +3890,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -3975,7 +3975,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -4049,13 +4049,13 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
         {
           "name": "Pancada",
-          "description": "Jogada de Ataque Corpo a Corpo: +6 alcance 1,5 m, um alvo. Acerto: 12 (2d8 + 3) de dano contundente mais 5 (ldlO) de dano ígneo.",
+          "description": "Jogada de Ataque Corpo a Corpo: +6 alcance 1,5 m, um alvo. Acerto: 12 (2d8 + 3) de dano contundente mais 5 (1d10) de dano ígneo.",
           "recharge": ""
         }
       ],
@@ -4129,7 +4129,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -4244,7 +4244,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de smash.",
           "recharge": ""
         },
@@ -4338,13 +4338,13 @@
         },
         {
           "name": "Sentido de Lama",
-          "description": "O elemental's tremorsense treats mud e muddy água como se ele eram sólido pedra. Smothering Quicksand O elemental pode grapple um Enorme criatura, até dois Grande criaturas, ou até oito Média ou menor criaturas em um time. Criaturas que são Agarrado por o elemental são também Contido. Se a criatura fica Agarrado por o elemental e dentro do espaço do elemental, ele deve fazer uma Salvaguarda de Constituição CD 17 nenhum início de cada um de seus turnos. Em caso de falha na salvaguarda, ele sofre 18 (4d8) de dano contundente e até o início fazer próximo turno dela estiver Cego, unable para breathe, e, se ele needs para breathe, unable para falar como bem. Em caso de sucesso, ele sofre Metade fazer dano apenas. A criatura a até 1,5 m do elemental pode pull a criatura ou objeto a partir dele por sofrendo uma ação para fazer a CD 17 Strength e succeeding.",
+          "description": "O elemental's tremorsense treats mud e muddy água como se ele eram sólido pedra. Smothering Quicksand O elemental pode grapple um Enorme criatura, até dois Grande criaturas, ou até oito Média ou menor criaturas em um time. Criaturas que são Agarrado por o elemental são também Contido. Se a criatura fica Agarrado por o elemental e dentro do espaço do elemental, ele deve fazer uma Salvaguarda de Constituição CD 17 nenhum início de cada um de seus turnos. Em caso de falha na salvaguarda, ele sofre 18 (4d8) de dano contundente e até o início fazer próximo turno dela estiver Cego, unable para breathe, e, se ele needs para breathe, unable para falar como bem. Em caso de sucesso, ele sofre Metade do danor dano apenas. A criatura a até 1,5 m do elemental pode pull a criatura ou objeto a partir dele por sofrendo uma ação para fazer a CD 17 Strength e succeeding.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de Pancada.",
           "recharge": ""
         },
@@ -4438,7 +4438,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de touch.",
           "recharge": ""
         },
@@ -4533,7 +4533,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -4623,7 +4623,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de corpo a corpo. Shock Jogada de Ataque Corpo a Corpo: +9 alcance 0 m, um alvo. Acerto: 22 (5d8) de dano elétrico. Este ataque tem Vantagem contra o alvo vestindo metal armadura.",
           "recharge": ""
         },
@@ -4738,7 +4738,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza dois ataques de smash.",
           "recharge": ""
         },
@@ -4848,7 +4848,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza quatro ataques de ataques: a fling, a scorch, a slam, e a smash ataque.",
           "recharge": ""
         },
@@ -4962,7 +4962,7 @@
       "proficiencyBonus": 7,
       "traits": [
         {
-          "name": "Característica",
+          "name": "Híbrido Celestial",
           "description": "Celestial Hybrid O elemental é também a celestial. Morte Explosão Quando elemental morra, ele explodes em uma explosão de accumulated morte energia. Cada criatura a até 16 m ofit deve fazer uma Salvaguarda de Constituição CD 22, sofrendo 20d10 dano necrótico em caso de falha, ou metade desse dano em caso de sucessoful um. Por o próximo 100 anos, plants irá não grow na área (dissipado como a 9º círculo magia).",
           "recharge": ""
         },
@@ -4999,7 +4999,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O elemental realiza três ataques de Infuse.",
           "recharge": ""
         },
@@ -5210,7 +5210,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O worm realiza dois ataques de ataques.",
           "recharge": ""
         },
@@ -5293,7 +5293,7 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Característica",
+          "name": "Explosão da Morte",
           "description": "Morte Explosão Quando magmin morra, ele explodes em uma explosão de fogo e magma. Cada criatura a até 11,5 m de ele deve fazer uma Salvaguarda de Destreza CD 14, sofrendo 17 (Sd6) de dano ígneo em caso de falha, ou metade desse dano em caso de sucessoful um. Flammable objetos que não estão sendo vestido ou carregado em que área são incendiado.",
           "recharge": ""
         },
@@ -5365,7 +5365,7 @@
       "resistances": "",
       "damageImmunities": "Ácido, Ígneo, Elétrico, Cortante",
       "conditionImmunities": "Cego, Enfeitiçado, Surdo",
-      "senses": "Percepção às Cegas 18 m (cego além deste raio)",
+      "senses": "Percepção às Cegas 18 m (cego além deste raio); Percepção Passiva 8",
       "languages": "Nenhum",
       "cr": "7",
       "xp": 2900,
@@ -5395,7 +5395,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Pseudópode",
           "description": "Pseudopod Jogada de Ataque Corpo a Corpo: +5 alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano contundente mais 7 (2d6) de dano ácido e 9 (2d8) de dano ígneo, e se o alvo é a criatura, estiver Agarrado (CD 14 para escapar). Enquanto Agarrado em este maneira, o alvo é também Contido. Até este grapple termina, o ooze não pode ataque outro alvo. Se o alvo por uma criatura ou a inflamável objeto, estiver também set ablaze. Até a criatura usa uma ação para douse o fogo, a criatura sofre 5 (l d10) de dano ígneo ao final de cada um de seus turnos.",
           "recharge": ""
         }
@@ -5565,7 +5565,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O panther realiza dois ataques de dois ataque corpo a corpos: seja dois ataques com seu garra, ou um ataque com seu mordida e um ataque com seu garra.",
           "recharge": ""
         },
@@ -5684,7 +5684,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O bat realiza dois ataques de ataques: qualquer combination de ataques usando seu mordida ou seu som rajada.",
           "recharge": ""
         },
@@ -5789,7 +5789,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O urso realiza dois ataques de ataques: um com seu mordida e um com seu garras.",
           "recharge": ""
         },
@@ -5904,7 +5904,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos Coyote realiza dois ataques de ataques com seu mordida.",
           "recharge": ""
         },
@@ -6114,7 +6114,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O dragão realiza dois ataques de ataques: um com seu mordida e um com seu cauda.",
           "recharge": ""
         },
@@ -6219,7 +6219,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O eagle realiza dois ataques de ataques: um com seu beak e um com seu talons. Beak Jogada de Ataque Corpo a Corpo:+10 alcance 1,5 m, um alvo. Acerto: 13 (2d6 + 6) de dano perfurante mais 3 (1d6) de dano radiante.",
           "recharge": ""
         },
@@ -6334,7 +6334,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos Oak realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -6444,7 +6444,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O ram realiza dois ataques de ataques: um com seu chifres e um com seu hooves.",
           "recharge": ""
         },
@@ -6554,7 +6554,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O serpent realiza dois ataques de ataques: um com seu mordida e um com seu constrict.",
           "recharge": ""
         },
@@ -6649,7 +6649,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O stallion realiza dois ataques de ataques com seu hooves.",
           "recharge": ""
         },
@@ -6869,7 +6869,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O Weaver realiza dois ataques de mordida.",
           "recharge": ""
         },
@@ -7094,7 +7094,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O lobo realiza dois ataques de mordida.",
           "recharge": ""
         },
@@ -7184,7 +7184,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O salamander realiza três ataques de ataques: dois com seu barbed whip ou scimitar, e um com seu cauda.",
           "recharge": ""
         },
@@ -7294,7 +7294,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O salamander realiza três ataques de chama spray.",
           "recharge": ""
         },
@@ -7414,7 +7414,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O sand assassin realiza dois ataques de Sand Garra.",
           "recharge": ""
         },
@@ -7579,7 +7579,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O snowman realiza dois ataques de spear.",
           "recharge": ""
         },
@@ -7699,7 +7699,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O tarantula realiza seja dois perna ataques e um bristle ataque, um perna ataque e dois bristle ataques, ou três bristle ataques.",
           "recharge": ""
         },
@@ -7869,7 +7869,7 @@
       "resistances": "Radiante, Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 13",
       "languages": "Nenhum",
       "cr": "2",
       "xp": 450,
@@ -7973,7 +7973,7 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Característica",
+          "name": "Explosão da Morte",
           "description": "Morte Explosão Quando spider morra, ele explodes em uma explosão de ígneo sangue e ooze. Cada criatura a até 1,5 m de ele deve fazer uma CD 1 3 Salvaguarda de Destreza, sofrendo 7 (2d6) de dano ígneo em caso de falha, ou metade desse dano em caso de sucessoful um. Flammable objetos que não estão sendo vestido ou carregado em que área são incendiado.",
           "recharge": ""
         },
@@ -8100,7 +8100,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O thornfoul realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -8194,7 +8194,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O treant realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -8304,7 +8304,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O treant realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -8399,7 +8399,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O treant realiza dois ataques de slam.",
           "recharge": ""
         },
@@ -8480,7 +8480,7 @@
       "resistances": "Gélido, Elétrico; Contundente",
       "damageImmunities": "Veneno",
       "conditionImmunities": "Cego, Enfeitiçado, Exaustão",
-      "senses": "Percepção às Cegas 18 m (cego além deste raio)",
+      "senses": "Percepção às Cegas 18 m (cego além deste raio); Percepção Passiva 9",
       "languages": "entende Terrano mas não fala",
       "cr": "12",
       "xp": 8400,
@@ -8510,7 +8510,7 @@
       ],
       "actions": [
         {
-          "name": "Característica",
+          "name": "Ataques Múltiplos",
           "description": "Ataques Múltiplos O walking mountain realiza dois ataques de smash.",
           "recharge": ""
         },

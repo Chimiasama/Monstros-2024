@@ -67,7 +67,7 @@
       "bonusActions": [
         {
           "name": "Sono do Nome",
-          "description": "O gigante cai para a profundo, restorative slumber. O gigante ganha 20 Pontos de Vida Temporários e tem theUnconscious condição até ele sofre dano ou o fim de seu nextturn. O gigante tem Vantagem em teste de atributos e salvaguardas por 1 minuto.",
+          "description": "O gigante cai para a sono profundo e restaurador. O gigante ganha 20 Pontos de Vida Temporários e tem a condição Inconsciente condição até ele sofre dano ou o fim de seu nextturn. O gigante tem Vantagem em teste de atributos e salvaguardas por 1 minuto.",
           "recharge": "Recarga 5-6"
         }
       ],
@@ -144,7 +144,7 @@
         },
         {
           "name": "Cataclismo de Magia Selvagem",
-          "description": "Salvaguarda de Destreza CD 15, cada criatura em uma Esfera de 6 m de raio centered em apoint a até 36 m. Falha: 28 (8d6) de dano (jogada 1d4 para determine dano type: 1—ácido; 2—ígneo; 3— elétrico; 4—trovejante). Sucesso: Metade fazer dano. Incarnations de Nature Primal Manifestations de Nature",
+          "description": "Salvaguarda de Destreza CD 15, cada criatura em uma Esfera de 6 m de raio centered em apoint a até 36 m. Falha: 28 (8d6) de dano (jogada 1d4 para determine dano type: 1—ácido; 2—ígneo; 3— elétrico; 4—trovejante). Sucesso: Metade do danor dano. Incarnations de Nature Primal Manifestations de Nature",
           "recharge": "Recarga 5-6"
         }
       ],
@@ -233,7 +233,7 @@
         },
         {
           "name": "Spectral Stampede",
-          "description": "O incarnation se mover até 24 m em uma straightline. Cada criatura cujo espaço o incarnation entra é targetedonce por o seguintes efeito. Salvaguarda de Destreza CD 16. Falha: 18 (4d8) de dano de energia. Se o alvo é o incarnation’s tamanho ou smaller, ele fica com a condição Caído. Sucesso: Metade fazer dano apenas.",
+          "description": "O incarnation se mover até 24 m em uma straightline. Cada criatura cujo espaço o incarnation entra é targetedonce por o seguintes efeito. Salvaguarda de Destreza CD 16. Falha: 18 (4d8) de dano de energia. Se o alvo é o incarnation’s tamanho ou smaller, ele fica com a condição Caído. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         }
       ],
@@ -318,7 +318,7 @@
         },
         {
           "name": "Rajada Radiante",
-          "description": "Salvaguarda de Constituição CD 17, cada criatura ofthe incarnation à sua escolha em uma Emanação de 6 m originando-se de incarnation. Falha: A criatura sofre 14 (2d8 + 5) de dano radiante. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 17, cada criatura ofthe incarnation à sua escolha em uma Emanação de 6 m originando-se de incarnation. Falha: A criatura sofre 14 (2d8 + 5) de dano radiante. Sucesso: Metade do danor dano.",
           "recharge": ""
         },
         {
@@ -418,7 +418,7 @@
         },
         {
           "name": "Invective",
-          "description": "Salvaguarda de Sabedoria CD 15, até três criaturas themerrow que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e a criatura tem Desvantagem em seu próximo jogada de ataque antes de theend de merrow’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 15, até três criaturas themerrow que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e a criatura tem Desvantagem em seu próximo jogada de ataque antes de theend de merrow’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         }
       ],

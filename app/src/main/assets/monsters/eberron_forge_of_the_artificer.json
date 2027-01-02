@@ -542,7 +542,7 @@
         },
         {
           "name": "Medo Primal",
-          "description": "Salvaguarda de Sabedoria CD 17, cada criatura em uma de 9 m de raio Esfera centered na ponto o mindkiller que possa ver a até 36 m. Falha: 35 (10d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o início do próximo turno dele. Enquanto Amedrontado em este maneira, o alvo pode fazer apenas uma das seguintes em cada de seu turnos: mover, sofrer uma ação, ou sofrer a Ação Bônus. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 17, cada criatura em uma de 9 m de raio Esfera centered na ponto o mindkiller que possa ver a até 36 m. Falha: 35 (10d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o início do próximo turno dele. Enquanto Amedrontado em este maneira, o alvo pode fazer apenas uma das seguintes em cada de seu turnos: mover, sofrer uma ação, ou sofrer a Ação Bônus. Sucesso: Metade do danor dano apenas.",
           "recharge": "1/Dia"
         }
       ],
@@ -1207,7 +1207,7 @@
         },
         {
           "name": "Olho Inquisitivo",
-          "description": "Salvaguarda de Sabedoria CD 13, uma criatura o inquisitive que possa ver a até 18 m. Falha: 10 (3d6) de dano psíquico, e o alvo é marked. O inquisitive tem Vantagem em jogada de ataques contra o alvo ele tem marked. Enquanto marked, o alvo não pode tornar-se escondido do inquisitive, e se ele fica com a condição Invisível, ele ganha nenhum benefício de que condição contra o inquisitive. O mark disaparece após 1 minuto ou quando o inquisitive usa esta ação novamente. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 13, uma criatura o inquisitive que possa ver a até 18 m. Falha: 10 (3d6) de dano psíquico, e o alvo é marked. O inquisitive tem Vantagem em jogada de ataques contra o alvo ele tem marked. Enquanto marked, o alvo não pode tornar-se escondido do inquisitive, e se ele fica com a condição Invisível, ele ganha nenhum benefício de que condição contra o inquisitive. O mark disaparece após 1 minuto ou quando o inquisitive usa esta ação novamente. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         },
         {
@@ -1286,7 +1286,7 @@
         },
         {
           "name": "Jaula Elétrica",
-          "description": "Salvaguarda de Constituição CD 13, cada criatura em uma Esfera de 6 m de raio centered na ponto o enforcer que possa ver a até 18 m. Falha: 13 (3d8) de dano elétrico, e a criatura não pode realizar Reações até o final de enforcer’s próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Constituição CD 13, cada criatura em uma Esfera de 6 m de raio centered na ponto o enforcer que possa ver a até 18 m. Falha: 13 (3d8) de dano elétrico, e a criatura não pode realizar Reações até o final de enforcer’s próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 5–6"
         }
       ],

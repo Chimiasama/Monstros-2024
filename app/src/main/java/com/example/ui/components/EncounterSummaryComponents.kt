@@ -103,6 +103,16 @@ fun DifficultyThermometerCard(
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
+                    if (evaluation.difficulty == EncounterDifficulty.EXTREME && evaluation.budget.high > 0) {
+                        val overXp = evaluation.totalXp - evaluation.budget.high
+                        val overPct = ((overXp.toFloat() / evaluation.budget.high.toFloat()) * 100f).toInt().coerceAtLeast(1)
+                        Text(
+                            text = "+${Dnd55Rules.formatXp(overXp)} XP (+$overPct%) acima do limite Alta",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.error,
+                            fontWeight = FontWeight.Medium
+                        )
+                    }
                 }
                 Surface(
                     shape = RoundedCornerShape(10.dp),

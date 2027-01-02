@@ -419,7 +419,7 @@
         },
         {
           "name": "Rajada Banidora",
-          "description": "Salvaguarda de Carisma CD 18, cada criatura em um Cone de 18 m. Falha: 45 (10d8) de dano de energia, e o alvo fica com a condição Incapacitado andis transported para a harmless demiplane até o início fazer próximo turno dearchmage’s próximo turno, em que ponto ele reaparece em thespace ele left ou no nearest desocupado espaço se que spaceis occupi Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Carisma CD 18, cada criatura em um Cone de 18 m. Falha: 45 (10d8) de dano de energia, e o alvo fica com a condição Incapacitado andis transported para a harmless demiplane até o início fazer próximo turno dearchmage’s próximo turno, em que ponto ele reaparece em thespace ele left ou no nearest desocupado espaço se que spaceis occupi Sucesso: Metade do danor dano apenas.",
           "recharge": "Recarga 6"
         },
         {
@@ -1199,7 +1199,7 @@
         },
         {
           "name": "Overwhelming Radiance",
-          "description": "Salvaguarda de Constituição CD 19, cada criatura em uma Emanação de 6 m originando-se debaelnorn; Morto-vivo têm Desvantagem em este salvaguarda. Falha:11 (2d10) de dano radiante. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 19, cada criatura em uma Emanação de 6 m originando-se debaelnorn; Morto-vivo têm Desvantagem em este salvaguarda. Falha:11 (2d10) de dano radiante. Sucesso: Metade do danor dano.",
           "recharge": ""
         },
         {
@@ -1594,7 +1594,7 @@
         },
         {
           "name": "Mimetismo de Magia",
-          "description": "Salvaguarda de Constituição CD 16, cada criatura em um Cone de 18 m. Falha: 36 (8d8) de dano gélido. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 16, cada criatura em um Cone de 18 m. Falha: 36 (8d8) de dano gélido. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -1673,7 +1673,7 @@
         },
         {
           "name": "Mimetismo de Magia",
-          "description": "Salvaguarda de Constituição CD 13, cada criatura em um Cubo de 4,5 m originando-se do vivo magia. Falha: 9 (2d8) de dano trovejante, ando alvo é empurrado 3 m para longe do vivo magia. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: A thunderous boom é audible a até 90 m.",
+          "description": "Salvaguarda de Constituição CD 13, cada criatura em um Cubo de 4,5 m originando-se do vivo magia. Falha: 9 (2d8) de dano trovejante, ando alvo é empurrado 3 m para longe do vivo magia. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: A thunderous boom é audible a até 90 m.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -2080,7 +2080,7 @@
       "legendaryActions": [
         {
           "name": "Booming Censure",
-          "description": "Salvaguarda de Sabedoria CD 19, uma criatura Venger que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade fazer dano apenas.",
+          "description": "Salvaguarda de Sabedoria CD 19, uma criatura Venger que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade do danor dano apenas.",
           "recharge": ""
         },
         {

@@ -411,7 +411,7 @@
       "actions": [
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 7 (1d10 + 2) de dano cortante. Sopro Ácido (Recarga 5-6). Salvaguarda de Destreza CD 11, cada criatura em uma Linha de 6 m de comprimento e 1,5 m de largura. Falha: 18 (4d8) de dano ácido. Sucesso: Metade fazer dano.",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 7 (1d10 + 2) de dano cortante. Sopro Ácido (Recarga 5-6). Salvaguarda de Destreza CD 11, cada criatura em uma Linha de 6 m de comprimento e 1,5 m de largura. Falha: 18 (4d8) de dano ácido. Sucesso: Metade do danor dano.",
           "recharge": ""
         },
         {
@@ -1481,7 +1481,7 @@
     {
       "id": "hotb-jacko",
       "name": "Jacko",
-      "size": "Pequeno",
+      "size": "Médio",
       "type": "Humanoide",
       "subtype": "Halfling",
       "alignment": "Caótico e Neutro",
@@ -2229,7 +2229,7 @@
         },
         {
           "name": "Olhar de Rotting",
-          "description": "Salvaguarda de Constituição CD 13, uma criatura thenothic que possa ver a até 36 m. Falha: 17 (5d6) de dano necrótico. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Constituição CD 13, uma criatura thenothic que possa ver a até 36 m. Falha: 17 (5d6) de dano necrótico. Sucesso: Metade do danor dano.",
           "recharge": ""
         }
       ],
@@ -2590,7 +2590,7 @@
         },
         {
           "name": "Sopro de Fogo",
-          "description": "Salvaguarda de Destreza CD 13, cada criatura em um Cone de 4,5 m. Falha: 24 (7d6) de dano ígneo. Sucesso: Metade fazer dano.",
+          "description": "Salvaguarda de Destreza CD 13, cada criatura em um Cone de 4,5 m. Falha: 24 (7d6) de dano ígneo. Sucesso: Metade do danor dano.",
           "recharge": "Recarga 5-6"
         }
       ],
@@ -2806,7 +2806,7 @@
         },
         {
           "name": "Explosão Mortal",
-          "description": "O mephit explodes quando ele morra. Dexterity SavingThrow: CD 10, cada criatura em uma Emanação de 1,5 m originando-se do mephit. Falha: 5 (2d4) de dano ígneo. Sucesso: Metade fazer dano.",
+          "description": "O mephit explodes quando ele morra. Dexterity SavingThrow: CD 10, cada criatura em uma Emanação de 1,5 m originando-se do mephit. Falha: 5 (2d4) de dano ígneo. Sucesso: Metade do danor dano.",
           "recharge": ""
         }
       ],
@@ -2818,7 +2818,7 @@
         },
         {
           "name": "Sopro de Vapor",
-          "description": "Salvaguarda de Constituição CD 10, cada criatura em um Cone de 4,5 m. Falha: 5 (2d4) de dano ígneo, ando alvo’s Deslocamento decreases por 3 m até o final de mephit’s próximo turno. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Estar subaquático não concede Resistência para este de dano ígneo.",
+          "description": "Salvaguarda de Constituição CD 10, cada criatura em um Cone de 4,5 m. Falha: 5 (2d4) de dano ígneo, ando alvo’s Deslocamento decreases por 3 m até o final de mephit’s próximo turno. Sucesso: Metade do danor dano apenas. Falha ou Sucesso: Estar subaquático não concede Resistência para este de dano ígneo.",
           "recharge": "Recarga 6"
         }
       ],

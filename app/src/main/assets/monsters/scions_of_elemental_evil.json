@@ -16,23 +16,23 @@
       "ac": 12,
       "acNote": "",
       "initiativeBonus": 1,
-      "hp": 10,
-      "hitDice": "",
+      "hp": 9,
+      "hitDice": "2d8",
       "speed": "9 m",
       "abilities": {
         "str": 11,
         "dex": 12,
-        "wis": 11,
         "con": 10,
-        "cha": 10,
-        "int": 10
+        "int": 10,
+        "wis": 11,
+        "cha": 10
       },
       "saves": {
         "str": null,
         "dex": null,
         "con": null,
         "int": null,
-        "wis": null,
+        "wis": 2,
         "cha": null
       },
       "skills": "Enganação +2, Religião +2",
@@ -50,7 +50,7 @@
       "actions": [
         {
           "name": "Ritual Sickle",
-          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 3 (lda + l) de dano cortante mais 1 de dano necrótico. CULTISTS",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 3 (1d4 + l) de dano cortante mais 1 de dano necrótico. CULTISTS",
           "recharge": ""
         },
         {
@@ -84,17 +84,17 @@
       "source": "Scions of Elemental Evil",
       "ac": 13,
       "acNote": "",
-      "initiativeBonus": 0,
+      "initiativeBonus": 2,
       "hp": 44,
       "hitDice": "8d8 + 8",
       "speed": "9 m",
       "abilities": {
-        "str": 10,
-        "dex": 10,
-        "con": 10,
+        "str": 11,
+        "dex": 14,
+        "con": 12,
         "int": 10,
-        "wis": 10,
-        "cha": 10
+        "wis": 14,
+        "cha": 13
       },
       "saves": {
         "str": null,
@@ -147,7 +147,7 @@
     {
       "id": "see-fire-elemental",
       "name": "Elemental do Fogo",
-      "size": "Médio",
+      "size": "Grande",
       "type": "Elemental",
       "subtype": "",
       "alignment": "Neutro",
@@ -163,10 +163,10 @@
       "abilities": {
         "str": 10,
         "dex": 17,
-        "con": 15,
+        "con": 16,
+        "int": 6,
         "wis": 10,
-        "cha": 7,
-        "int": 10
+        "cha": 7
       },
       "saves": {
         "str": null,
@@ -314,12 +314,12 @@
       "hitDice": "12d8 + 12",
       "speed": "9 m, Voo 18 m",
       "abilities": {
+        "str": 10,
         "dex": 17,
         "con": 13,
         "int": 15,
         "wis": 12,
-        "cha": 20,
-        "str": 10
+        "cha": 20
       },
       "saves": {
         "str": null,
@@ -541,12 +541,12 @@
       "hitDice": "6d8 + 6",
       "speed": "9 m",
       "abilities": {
-        "dex": 15,
+        "str": 10,
+        "dex": 16,
         "con": 12,
         "int": 8,
         "wis": 12,
-        "cha": 14,
-        "str": 10
+        "cha": 14
       },
       "saves": {
         "str": null,
@@ -606,16 +606,16 @@
       "ac": 17,
       "acNote": "",
       "initiativeBonus": 7,
-      "hp": 10,
-      "hitDice": "",
+      "hp": 84,
+      "hitDice": "13d8 + 26",
       "speed": "9 m",
       "abilities": {
         "str": 10,
-        "dex": 10,
-        "con": 10,
+        "dex": 18,
+        "con": 14,
         "int": 10,
-        "wis": 10,
-        "cha": 10
+        "wis": 14,
+        "cha": 17
       },
       "saves": {
         "str": null,
@@ -677,7 +677,7 @@
     {
       "id": "see-stone-golem",
       "name": "Golem de Pedra",
-      "size": "Médio",
+      "size": "Grande",
       "type": "Constructo",
       "subtype": "",
       "alignment": "Neutro",
@@ -693,10 +693,10 @@
       "abilities": {
         "str": 22,
         "dex": 9,
+        "con": 20,
         "int": 3,
-        "con": 10,
-        "wis": 10,
-        "cha": 10
+        "wis": 11,
+        "cha": 1
       },
       "saves": {
         "str": null,
@@ -711,7 +711,7 @@
       "resistances": "",
       "damageImmunities": "Veneno, Psíquico",
       "conditionImmunities": "Enfeitiçado, Exaustão",
-      "senses": "Visão no Escuro",
+      "senses": "Visão no Escuro; Percepção Passiva 10",
       "languages": "entende Comum mais dois outros idiomas",
       "cr": "10",
       "xp": 5900,
@@ -772,16 +772,16 @@
       "ac": 15,
       "acNote": "",
       "initiativeBonus": 3,
-      "hp": 71,
-      "hitDice": "13d8 + 13",
+      "hp": 66,
+      "hitDice": "12d8 + 12",
       "speed": "9 m, Voo 18 m",
       "abilities": {
-        "str": 8,
+        "str": 10,
         "dex": 17,
-        "con": 10,
-        "int": 10,
-        "wis": 10,
-        "cha": 10
+        "con": 13,
+        "int": 15,
+        "wis": 12,
+        "cha": 20
       },
       "saves": {
         "str": null,
@@ -827,7 +827,7 @@
         },
         {
           "name": "Droining Kiss",
-          "description": "Salvaguarda de Constituição: CD I 5, uma criatura Enfeitiçado por a súcubo a até 1,5 m. Falha: 13 (3d8) de dano psíquico. Sucesso: Metade fazer dano. Falha ou Sucesso: Os Pontos de Vida máximos fazer alvo diminuem em uma quantidade igual ao dano sofrido.",
+          "description": "Salvaguarda de Constituição: CD I 5, uma criatura Enfeitiçado por a súcubo a até 1,5 m. Falha: 13 (3d8) de dano psíquico. Sucesso: Metade do danor dano. Falha ou Sucesso: Os Pontos de Vida máximos fazer alvo diminuem em uma quantidade igual ao dano sofrido.",
           "recharge": ""
         }
       ],
@@ -870,9 +870,9 @@
         "str": 17,
         "dex": 14,
         "con": 16,
+        "int": 11,
         "wis": 10,
-        "int": 10,
-        "cha": 10
+        "cha": 11
       },
       "saves": {
         "str": 5,
