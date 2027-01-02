@@ -5,20 +5,20 @@
   "monsters": [
     {
       "id": "au-vestige-companion",
-      "name": "Vestige Companion",
+      "name": "Companheiro Vestígio",
       "size": "Pequeno",
       "type": "Celestial",
       "subtype": "",
-      "alignment": "Fiend, Or Undead; Neutral",
+      "alignment": "Corruptor ou Morto-vivo; Neutro",
       "habitat": "",
       "treasure": "",
       "source": "Arcana Unleashed",
       "ac": 13,
-      "acNote": "+ your Charisma modifier",
+      "acNote": "+ seu modificador de Carisma",
       "initiativeBonus": 2,
       "hp": 4,
       "hitDice": "+ four times your Warlock level (the vestige has anumber of Hit Dice [d6s] equal to your Warlock level)",
-      "speed": "5 ft., Fly 30 ft. hover",
+      "speed": "1,5 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 1,
         "dex": 14,
@@ -37,11 +37,11 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Fire (Fiend only), Necrotic (Undead only), Radiant (Celestial only)",
+      "resistances": "Ígneo (apenas Corruptor), Necrótico (apenas Morto-vivo), Radiante (apenas Celestial)",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed, Frightened, Prone",
-      "senses": "Passive Perception 12",
-      "languages": "Speaks the languages you know",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Caído",
+      "senses": "Percepção Passiva 12",
+      "languages": "Fala os idiomas que você conhece",
       "cr": "0",
       "xp": 0,
       "lairXp": null,
@@ -49,36 +49,36 @@
       "traits": [
         {
           "name": "Pact Bond",
-          "description": "Add your Proficiency Bonus to any ability checkor saving throw the vestige makes.",
+          "description": "Add seu Bônus de Proficiência para qualquer teste de atributo ou Salvaguarda o vestige realiza.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Vestige’s Strike",
-          "description": "Melee or Ranged Attack Roll: Bonus equalsyour spell attack modifier, reach 5 ft. or range 60 ft. Hit: 1d6+ 3 plus your Charisma modifier Fire (Fiend), Necrotic (Undead), o Radiant (Celestial) damage.",
+          "name": "Golpe do Vestígio",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: Bônus igual ao seu ataque mágico modificador, alcance 1,5 m ou alcance 18 m. Acerto: 1d6+ 3 mais seu Charisma modificador ígneo (Corruptor), necrótico (Morto-vivo), o radiante (Celestial) de dano.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Divine Power",
-          "description": "Your vestige manifests a remnant ofits divine power in one of the following ways, based on itsform:",
-          "recharge": "1/Day"
+          "name": "Poder Divino",
+          "description": "Seu vestige manifests a remnant ofits divino poder em uma das seguintes ways, based em itsform:",
+          "recharge": "1/Dia"
         },
         {
-          "name": "Cursed Invocation (Undead Only)",
-          "description": "The vestige places acurse on a creature you can see within 30 feet of the vestigefor 1 minute. While cursed, the target has Disadvantage onattack ro against you and the vestige.",
+          "name": "Invocação Amaldiçoada (apenas Morto-vivo)",
+          "description": "O vestige places acurse na criatura você que possa ver a até 9 m de vestige por 1 minuto. Enquanto amaldiçoado, o alvo tem Desvantagem emattack ro contra você e o vestige.",
           "recharge": ""
         },
         {
-          "name": "Fiendish Swap (Fiend Only)",
-          "description": "If you and the vestige arewithin 60 feet of each other, you both teleport, swappingplaces.",
+          "name": "Troca Infernal (apenas Corruptor)",
+          "description": "Se você e o vestige área até 18 m de cada outro, você ambos teleport, swappingplaces.",
           "recharge": ""
         },
         {
-          "name": "Healing Touch (Celestial Only)",
-          "description": "The vestige touches another creature. The target regains Hit Points equal to 2d8 plusyour Charisma modifier and ends one condition on it: Blinded, Deafened, or Poisoned. The multiverse is full of gods, though not all their namesgrace the halls of temples. Communing with a forgottengod’s benevolence is a noble pursuit. — Alustriel Whenever you finish a Long Rest, you can summon the vestige in a new form, which appears in an unoccupied spacewithin 5 feet of you. You choose its appearance and whetherit is a Celestial, Fiend, or Undead. If the vestige is alreadymanifested from this feature, its form changes to the newone. Level 3: Vestige Spells The magic of your Vestige Companion ensures you alwayshave certain spells ready. Select one of the following Clericdomains: Life, Light, Trickery, or War. The Domain Spells ofyour chosen domain are Warlock spells for you. When youreach a Warlock level equal to a Cleric level listed on theDomain Spells table for the domain you have chosen, youthereafter alwa have the listed spells prepared. For example, if you chose the War Domain for this feature, when you reach Warlock level 3, you would have the Guiding Bolt, Magic Weapon, Shield of Faith, and SpiritualWeapon spells prepared.",
+          "name": "Toque Curativo (apenas Celestial)",
+          "description": "O vestige toca outra criatura. O alvo recupera Pontos de Vida igual a 2d8 mais seu Charisma modificador e encerra um condição em ele: Cego, Surdo, ou Envenenado. O multiverse é cheio de gods, embora não todos seu namesgrace o halls de temples. Communing com um forgottengod’s benevolence é a noble pursuit. — Alustriel Sempre que você concluir um Descanso Longo, você pode summon o vestige em uma novo forma, que aparece em um desocupado spacea até 1,5 m de você. Você escolher seu appearance e whetherestiver a Celestial, Corruptor, ou Morto-vivo. Se o vestige é alreadymanifested de este feature, seu forma changes para o newone. Níve13: Vestige Magias O mágico de seu Vestige Companion ensures você alwayshave certo magias ready. Select uma das seguintes Clericdomains: Vida, Luz, Trickery, ou War. O Domain Magias ofyour escolhido domaem são Warlock magias por você. Quando yourcada a Warlock nível igual a a Cleric nível listed em theDomain Magias table por o domain você têm escolhido, youthereapós alwa têm o listed magias preparadas. Por example, se você chose o War Domain por este feature, quando você alcance Warlock níve13, você iria têm o Raio Guiador, Arma Mágica, Escudo da Fé, e SpiritualWeapon magias preparadas.",
           "recharge": ""
         }
       ],
@@ -90,25 +90,26 @@
       "tags": [
         "Celestial",
         "ND 0",
-        "Invocação"
+        "Invocação",
+        "Vestige Companion"
       ]
     },
     {
       "id": "au-battle-familiar",
-      "name": "Battle Familiar",
+      "name": "Familiar de Batalha",
       "size": "Médio",
       "type": "Celestial",
       "subtype": "",
-      "alignment": "Fey, Or Fiend (Your Choice); Neutral",
+      "alignment": "Fada ou Corruptor (à sua escolha); Neutro",
       "habitat": "",
       "treasure": "",
       "source": "Arcana Unleashed",
       "ac": 11,
-      "acNote": "+ the spell’s level + 2 (Brute only",
+      "acNote": "+ nível da magia + 2 (apenas Bruto)",
       "initiativeBonus": 3,
       "hp": 30,
       "hitDice": "Brute only or 20 (Flyer or Stalker only) + 5 foreach spell level above 2",
-      "speed": "40 ft., Fly 30 ft. hover; Flyer only, Swim 30 ft.",
+      "speed": "12 m, Voo 9 m (pairar); Flyer only, Natação 9 m",
       "abilities": {
         "str": 16,
         "dex": 16,
@@ -129,39 +130,39 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed, Frightened",
-      "senses": "Passive Perception 11",
-      "languages": "Understands the languages you know",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
+      "senses": "Percepção Passiva 11",
+      "languages": "entende os idiomas que você conhece",
       "cr": "0",
       "xp": 0,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Flyby (Flyer Only)",
-          "description": "The familiar doesn’t provoke anOpportunity Attack when it flies out of an enemy’s reach.",
+          "name": "Voo Rasante (apenas Voador)",
+          "description": "O familiar não provoke anAtaque de Oportunidade quando voa para fora fazer alcance de um inimigo.",
           "recharge": ""
         },
         {
           "name": "Talented",
-          "description": "Add half the spell’s level (round down) to anyability check or saving throw the familiar makes.",
+          "description": "Add metade o magia’s nível (arredondado para baixo) para anyteste de atributo ou Salvaguarda o familiar realiza.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The familiar makes a number of Rend attacksequal to half this spell’s level (round down). The familiarcan replace one of these attacks with Prowl if available.",
+          "name": "Ataques Múltiplos",
+          "description": "O familiar realiza a number de Rend attacksigual a metade esta magia’s nível (arredondado para baixo). O familiarcan replace um de estes ataques com Prowl se disponível.",
           "recharge": ""
         },
         {
-          "name": "Rend",
-          "description": "Melee Attack Roll: Bonus equals your spell attackmodifier, reach 5 ft. Hit: 1d8 + 3 plus the spell’s levelForce damage.",
+          "name": "Laceração",
+          "description": "Jogada de Ataque Corpo a Corpo: Bônus igual a seu ataque mágicomodifier, alcance 1,5 m. Acerto: 1d8 + 3 mais o magia’s levelForce dano.",
           "recharge": ""
         },
         {
-          "name": "Prowl (Stalker Only)",
-          "description": "The familiar moves up to half itsSpeed without provoking Opportunity Attacks. At theend of this movement, the familiar can take the Hideaction.",
+          "name": "Espreitar (apenas Espreitador)",
+          "description": "O familiar se mover até metade itsSpeed sem provocar Ataque de Oportunidade. At theend de este movement, o familiar pode realizar o Hideaction.",
           "recharge": ""
         }
       ],
@@ -174,25 +175,26 @@
       "tags": [
         "Celestial",
         "ND 0",
-        "Invocação"
+        "Invocação",
+        "Battle Familiar"
       ]
     },
     {
       "id": "au-dinosaur-spirit",
-      "name": "Dinosaur Spirit",
+      "name": "Espírito de Dinossauro",
       "size": "Enorme",
       "type": "Besta",
-      "subtype": "Dinosaur",
+      "subtype": "Dinossauro",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
       "source": "Arcana Unleashed",
       "ac": 11,
-      "acNote": "+ the spell’s level + 2 (Ankylosaur only",
+      "acNote": "+ nível da magia + 2 (apenas Anquilossauro)",
       "initiativeBonus": 0,
       "hp": 60,
       "hitDice": "+ 10 for each spell level above 6",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 21,
         "dex": 11,
@@ -214,43 +216,43 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 11",
-      "languages": "Understands the languages you know",
+      "senses": "Percepção Passiva 11",
+      "languages": "entende os idiomas que você conhece",
       "cr": "0",
       "xp": 0,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Siege Monster (Ankylosaur Only)",
-          "description": "The spirit deals doubledamage to objects and structures.",
+          "name": "Monstro de Cerco (Ankylosaur Only)",
+          "description": "O espírito causa doubledamage para objetos e estruturas.",
           "recharge": ""
         },
         {
           "name": "Tough",
-          "description": "Add half the spell’s level (round down) to anyStrength or Constitution saving throw the spirit makes.",
+          "description": "Add metade o magia’s nível (arredondado para baixo) para anyStrength ou Salvaguarda de Constituição o espírito realiza.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The spirit makes a number of attacks equalto half this spell’s level (round down).",
+          "name": "Ataques Múltiplos",
+          "description": "O espírito realiza a number de ataques equalto metade esta magia’s nível (arredondado para baixo).",
           "recharge": ""
         },
         {
-          "name": "Bite (Tyrannosaur Only)",
-          "description": "Melee Attack Roll: Bonus equalsyour spell attack modifier, reach 10 ft. Hit: 2d10 + 5 plusthe spell’s level Piercing damage. If the target is a Largeor smaller creature, it has the Grappled condition (escapeDC equal to your spell save DC), and it has the Restrainedcondition until the grapple ends.",
+          "name": "Mordida (Tyrannosaur Only)",
+          "description": "Jogada de Ataque Corpo a Corpo: Bônus igual ao seu ataque mágico modificador, alcance 3 m. Acerto: 2d10 + 5 plusthe magia’s nível de dano perfurante. Se o alvo é a Grande ou smaller criatura, ele fica com a condição Agarrado (CD para escapar igual a seu CD de resistência de magia), e ele tem o Restrainedcondition até que o agarrão termine.",
           "recharge": ""
         },
         {
-          "name": "Gore (Triceratops Only)",
-          "description": "Melee Attack Roll: Bonus equalsyour spell attack modifier, reach 5 ft. Hit: 1d10 + 5 plusthe spell’s level Piercing damage. If the target is a Hugeor smaller creature and the spirit moved 20+ feetstraight toward it immediately before the hit, the targettakes an extra 1d10 Piercing damage and has the Pronecondition.",
+          "name": "Chifrada (apenas Tricerátope)",
+          "description": "Jogada de Ataque Corpo a Corpo: Bônus igual ao seu ataque mágico modificador, alcance 1,5 m. Acerto: 1d10 + 5 plusthe magia’s nível de dano perfurante. Se o alvo é a Enorme ou smaller criatura e o espírito moved 20+ m em linha reta em direção a ele imediatamente antes fazer acerto, o alvosofre an extra 1d10 dano perfurante e tem o Pronecondition.",
           "recharge": ""
         },
         {
-          "name": "Slam",
-          "description": "Melee Attack Roll: Bonus equals your spell attackmodifier, reach 10 ft. Hit: 1d10 + 5 plus the spell’s levelBludgeoning damage.",
+          "name": "Pancada",
+          "description": "Jogada de Ataque Corpo a Corpo: Bônus igual a seu ataque mágicomodifier, alcance 3 m. Acerto: 1d10 + 5 mais o magia’s levelBludgeoning dano.",
           "recharge": ""
         }
       ],
@@ -264,12 +266,13 @@
         "Besta",
         "ND 0",
         "Invocação",
-        "Dinosaur"
+        "Dinosaur",
+        "Dinosaur Spirit"
       ]
     },
     {
       "id": "au-plant-spirit",
-      "name": "Plant Spirit",
+      "name": "Espírito de Planta",
       "size": "Grande",
       "type": "Planta",
       "subtype": "",
@@ -278,11 +281,11 @@
       "treasure": "",
       "source": "Arcana Unleashed",
       "ac": 11,
-      "acNote": "+ the spell’s level + 2 (Tree only",
+      "acNote": "+ nível da magia + 2 (apenas Árvore)",
       "initiativeBonus": 1,
       "hp": 50,
       "hitDice": "+ 10 for each spell level above 5",
-      "speed": "40 ft., Climb 40 ft. Vine only",
+      "speed": "12 m, Escalada 12 m Vine only",
       "abilities": {
         "str": 17,
         "dex": 13,
@@ -300,44 +303,44 @@
         "cha": null
       },
       "skills": "",
-      "vulnerabilities": "Fire (Tree only), Slashing (Fungus or Vineonly)",
+      "vulnerabilities": "Ígneo (Tree apenas), Cortante (Fungus ou Vineonly)",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 11",
-      "languages": "Understands the languages you know",
+      "senses": "Percepção Passiva 11",
+      "languages": "entende os idiomas que você conhece",
       "cr": "0",
       "xp": 0,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Siege Monster (Tree Only)",
-          "description": "The spirit deals double damage to objects and structures.",
+          "name": "Monstro de Cerco (Tree Only)",
+          "description": "O espírito causa dano dobrado a objetos e estruturas.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The spirit makes a number of attacks equalto half this spell’s level (round down).",
+          "name": "Ataques Múltiplos",
+          "description": "O espírito realiza a number de ataques equalto metade esta magia’s nível (arredondado para baixo).",
           "recharge": ""
         },
         {
-          "name": "Slam (Tree or Vine Only)",
-          "description": "Melee Attack Roll: Bonus equalsyour spell attack modifier, reach 5 ft. Hit: 1d10 + 3 plusthe spell’s level Bludgeoning damage.",
+          "name": "Pancada (Tree or Vine Only)",
+          "description": "Jogada de Ataque Corpo a Corpo: Bônus igual ao seu ataque mágico modificador, alcance 1,5 m. Acerto: 1d10 + 3 plusthe magia’s nível de dano contundente.",
           "recharge": ""
         },
         {
-          "name": "Spore Spray (Fungus Only)",
-          "description": "Melee or Ranged Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. orrange 30 ft. Hit: 1d4 plus the spell’s level Poison damage, and the target ha the Poisoned condition until theend of its next turn. If the target already has thePoisoned condition, it instead takes an extra 3d4 Poisondamage.",
+          "name": "Jato de Esporos (apenas Fungo)",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: Bônus igual a seu ataque mágico modificador, alcance 1,5 m orrange 9 m Acerto: 1d4 mais o magia’s nível dano de veneno, e o alvo ha o Envenenado condição até theend de seu próximo turno. Se o alvo já tem thePoisoned condição, ele em vez disso sofre an extra 3d4 de dano de veneno.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Twist Away (Vine Only)",
-          "description": "The spirit takes the Dash orDisengage action. Spells (T-Z) Transfix",
+          "name": "Esquiva Retorcida (apenas Vinha)",
+          "description": "O espírito executa a ação Disparada ou Desengajar.",
           "recharge": ""
         }
       ],
@@ -349,15 +352,16 @@
       "tags": [
         "Planta",
         "ND 0",
-        "Invocação"
+        "Invocação",
+        "Plant Spirit"
       ]
     },
     {
       "id": "au-abjurer-archmage",
-      "name": "Abjurer Archmage",
+      "name": "Arquimago Abjurador",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -367,7 +371,7 @@
       "initiativeBonus": 8,
       "hp": 198,
       "hitDice": "36d8 + 36",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -384,81 +388,82 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Perception +7",
+      "skills": "Arcanismo +15, História +10, Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Psychic",
-      "conditionImmunities": "Charmed (with Mind Blank)",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "damageImmunities": "Psíquico",
+      "conditionImmunities": "Enfeitiçado (com Limpar a Mente)",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes three Arcane Burstattacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza três ataques de Arcano Burstataques.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 27 (4d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Banishing Blast",
-          "description": "Charisma Saving Throw: DC18, each creature in a 60-foot Cone. Failure: 45 (10d8) Forcedamage, and the target has the Incapacitated condition andis transported to a harmless demiplane until the start of thearchmage’s next turn, at which point it reappears in thespace it left or in the nearest unoccupied space if that spaceis occupi Success: Half damage only.",
-          "recharge": "Recharge 6"
+          "name": "Rajada Banidora",
+          "description": "Salvaguarda de Carisma CD 18, cada criatura em um Cone de 18 m. Falha: 45 (10d8) de dano de energia, e o alvo fica com a condição Incapacitado andis transported para a harmless demiplane até o início fazer próximo turno dearchmage’s próximo turno, em que ponto ele reaparece em thespace ele left ou no nearest desocupado espaço se que spaceis occupi Sucesso: Metade fazer dano apenas.",
+          "recharge": "Recarga 6"
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Arcane Lock, Detect Magic, Mage Armor (included inAC), Mage Hand, Prestidigitation 2/Day Each: Fireball (level 7 version), Nondetection, Otiluke’s Resilient Sphere 1/Day Each: Mind Blank (cast before combat), Teleport",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Tranca Arcana, Detectar Magia, Mage Armadura (included inAC), Mãos Mágicas, Prestidigitação 2/Dia cada: Bola de Fogo (versão de 7º círculo), Indetectável, Otiluke’s Resilient Esfera 1/Dia cada: Limpar a Mente (conjurar antes de combat), Teletransporte",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
           "name": "Fortify",
-          "description": "The archmage magically bolsters itself. The archmage gains 40 Temporary Hit Points.",
-          "recharge": "Recharge 4–6"
+          "description": "O archmage magicamente bolsters si mesmo. O archmage ganha 40 Pontos de Vida Temporários.",
+          "recharge": "Recarga 4–6"
         },
         {
-          "name": "Magic Disruption",
-          "description": "The archmage casts Dispel Magic or Globe of Invulnerability, using the same spellcastingability as Spellcasting.",
-          "recharge": "2/Day"
+          "name": "Perturbação Mágica",
+          "description": "O archmage conjura Dissipar Magia ou Globo de Invulnerabilidade, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "2/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Counterspell",
-          "description": "The archmage casts Counterspell in response to the spell’s trigger, using the same spellcastingability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Contramágica",
+          "description": "O archmage conjura Contramágica em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Staff",
+      "lore": "Equipamento: Cajado",
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Abjurer Archmage"
       ]
     },
     {
       "id": "au-conjurer-archmage",
-      "name": "Conjurer Archmage",
+      "name": "Arquimago Conjurador",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -468,7 +473,7 @@
       "initiativeBonus": 8,
       "hp": 225,
       "hitDice": "41d8 + 41",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -485,53 +490,53 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Perception +7",
+      "skills": "Arcanismo +15, História +10, Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 27 (4d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Detect Magic, Find Familiar, Mage Armor (includedin AC), Mage Hand, Prestidigitation, Unseen Servant 2/Day: Dimension Door 1/Day Each: Incendiary Cloud, Lightning Bolt (level 8 version), Plane Shift, Teleport",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Detectar Magia, Encontrar Familiar, Mage Armadura (includedin CA), Mãos Mágicas, Prestidigitação, Unseen Servant 2/Dia: Dimension Porta 1/Dia cada: Nuvem Incendiária, Relâmpago (versão de 8º círculo), Viagem Planar, Teletransporte",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
           "name": "Benign Transposition",
-          "description": "The archmage teleports up to30 feet to an unoccupied space that it can see. If it insteadchooses a space within range that is occupied by a willingcreat they both teleport, swapping places.",
-          "recharge": "3/Day"
+          "description": "O archmage se teleporta até30 pés para um espaço desocupado que possa ver. Se ele insteadescolhe a espaço withem alcance que é ocupado por a willingcreat eles ambos teleport, swapping places.",
+          "recharge": "3/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting. Immense and specialized magical prowess isn’t an end in itsown right. It’s how one uses their power that matters. — Alustriel",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração. Immense e specialized mágico prowess não está an fim em itsown right. Ele’s como um usa seu poder que matters. — Alustriel",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
@@ -541,15 +546,16 @@
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Conjurer Archmage"
       ]
     },
     {
       "id": "au-diviner-archmage",
-      "name": "Diviner Archmage",
+      "name": "Arquimago Adivinho",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -559,7 +565,7 @@
       "initiativeBonus": 8,
       "hp": 176,
       "hitDice": "32d8 + 32",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -576,65 +582,66 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Insight +7, Investigation+10, Perception +7",
+      "skills": "Arcanismo +15, História +10, Intuição +7, Investigação+10, Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "All",
+      "senses": "Percepção Passiva 17",
+      "languages": "Todos",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and similar effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e semelhante efeitos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.It can replace one attack with a use of Spellcasting to cast Mind Spike (level 4 version).",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.Pode substituir um ataque por um uso de Conjuração para conjurar Mente Spike (versão de 4º círculo).",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 24 (3d12 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 24 (3d12 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Detect Magic, Detect Thoughts, Mage Armor (included in AC), Mage Hand, Mind Spike (level 4 version), Prestidigitation 2/Day Each: Scrying, Sending 1/Day Each: Foresight (cast before combat), Telepathy",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Detectar Magia, Detectar Pensamentos, Mage Armadura (included em CA), Mãos Mágicas, Mente Spike (versão de 4º círculo), Prestidigitação 2/Dia cada: Vidência, Enviar Mensagem 1/Dia cada: Sexto Sentido (conjurar antes de combat), Telepathy",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Staff",
+      "lore": "Equipamento: Cajado",
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Diviner Archmage"
       ]
     },
     {
       "id": "au-enchanter-archmage",
-      "name": "Enchanter Archmage",
+      "name": "Arquimago Encantador",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -644,7 +651,7 @@
       "initiativeBonus": 8,
       "hp": 214,
       "hitDice": "39d8 + 39",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -661,76 +668,77 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Perception +7, Persuasion+13",
+      "skills": "Arcanismo +15, História +10, Percepção +7, Persuasão+13",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst Attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 21 (3d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 21 (3d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Detect Magic, Mage Armor (included in AC), MageHand, Prestidigitation 2/Day Each: Fireball (level 7 version), Geas, Modify Memory",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Detectar Magia, Mage Armadura (included em CA), MageHand, Prestidigitação 2/Dia cada: Bola de Fogo (versão de 7º círculo), Missão, Modificar Memória",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Dominate Person",
-          "description": "The archmage casts DominatePerson, using the same spellcasting ability as Spellcasting.",
-          "recharge": "1/Day"
+          "name": "Dominar Pessoa",
+          "description": "O archmage conjura DominatePerson, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "1/Dia"
         },
         {
-          "name": "Duplicitous Magic",
-          "description": "The archmage casts CharmPerson, Hold Person, or Sleep, using the same spellcastingability as Spellcasting.",
-          "recharge": "2/Day"
+          "name": "Magia Duplice",
+          "description": "O archmage conjura CharmPerson, Imobilizar Pessoa, ou Sono, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "2/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Staff",
+      "lore": "Equipamento: Cajado",
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Enchanter Archmage"
       ]
     },
     {
       "id": "au-evoker-archmage",
-      "name": "Evoker Archmage",
+      "name": "Arquimago Evocador",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -740,7 +748,7 @@
       "initiativeBonus": 8,
       "hp": 214,
       "hitDice": "39d8 + 39",
-      "speed": "30 ft., Fly 30 ft.",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -757,13 +765,13 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Intimidation +8, Perception+7",
+      "skills": "Arcanismo +15, História +10, Intimidação +8, Percepção+7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
@@ -771,43 +779,43 @@
       "traits": [
         {
           "name": "Evocation Sculptor",
-          "description": "When the archmage casts a spell thatcreates an area of effect, it can choose itself and up to fi veother creatures it can see, sculpting the spell’s energyaround them chosen creature automatically succeeds on itssaving throw against the spell, and it takes no damage if itwould normally take half damage on a successful save.",
+          "description": "Quando archmage conjura a magia thatcria an área de efeito, pode escolher si mesmo e até fi veoutras criaturas que possa ver, sculpting o magia’s energyao redor de eles escolhido criatura automaticamente passa em itssalvaguarda contra o, e ele sofre nenhum dano se itwould normalmente sofrer metade do dano em caso de sucesso.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.It can replace one attack with a use of Spellcasting to cast Shatter.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.Pode substituir um ataque por um uso de Conjuração para conjurar Despedaçar.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 27 (4d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Evocation Barrage",
-          "description": "The archmage casts Fireball, Ice Storm, or Lightning Bolt twice in any combination, using the same spellcasting ability as Spellcasting.",
-          "recharge": "Recharge 5–6"
+          "name": "Barragem de Evocação",
+          "description": "O archmage conjura Bola de Fogo, Tempestade de Gelo, ou Relâmpago duas vezes em qualquer combination, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "Recarga 5–6"
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Detect Magic, Mage Armor (included in AC), MageHand, Prestidigitation, Shatter (level 3 version)",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Detectar Magia, Mage Armadura (included em CA), MageHand, Prestidigitação, Despedaçar (versão de 3º círculo)",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
@@ -817,15 +825,16 @@
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Evoker Archmage"
       ]
     },
     {
       "id": "au-illusionist-archmage",
-      "name": "Illusionist Archmage",
+      "name": "Arquimago Ilusionista",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -835,7 +844,7 @@
       "initiativeBonus": 8,
       "hp": 220,
       "hitDice": "40d8 + 40",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -852,71 +861,72 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, Deception +8, Perception +7, Stealth +8",
+      "skills": "Arcanismo +15, Enganação +8, Percepção +7, Furtividade +8",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 21 (3d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 21 (3d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Detect Magic, Disguise Self, Invisibility, MageArmor (included in AC), Mage Hand, Minor Illusion, Prestidigitation 2/Day Each: Creation, Major Image, Nystul’s Magic Aura, Seeming 1/Day Each: Mirage Arcane, Weird",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Detectar Magia, Disfarçar-se, Invisibilidade, Armadura Arcana (included em CA), Mãos Mágicas, Menor Illusion, Prestidigitação 2/Dia cada: Criação, Maior Image, Nystul’s Mágico Aura, Semelhança 1/Dia cada: Miragem Arcana, Assombração",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
           "name": "Beguiling Spells",
-          "description": "The archmage casts HypnoticPattern or Mirror Image, using the same spellcasting abilityas Spellcasting.",
-          "recharge": "2/Day"
+          "description": "O archmage conjura HypnoticPattern ou Espelho Image, usando o mesmo atributo de conjuraçãoas Conjuração.",
+          "recharge": "2/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Rod",
+      "lore": "Equipamento: Bastão",
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Illusionist Archmage"
       ]
     },
     {
       "id": "au-necromancer-archmage",
-      "name": "Necromancer Archmage",
+      "name": "Arquimago Necromante",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -926,7 +936,7 @@
       "initiativeBonus": 8,
       "hp": 225,
       "hitDice": "41d8 + 41",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -943,52 +953,52 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Intimidation +8, Perception+7",
+      "skills": "Arcanismo +15, História +10, Intimidação +8, Percepção+7",
       "vulnerabilities": "",
-      "resistances": "Necrotic",
+      "resistances": "Necrótico",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         },
         {
-          "name": "Marshal Undead",
-          "description": "Undead creatures of the archmage’schoice in a 60-foot Emanation originating from the archmage have Advantage on attack rolls and saving throws unless the archma has the Incapacitated condition.",
+          "name": "Comandar Mortos-vivos",
+          "description": "Morto-vivo criaturas de archmage’sescolha em uma Emanação de 18 m originando-se de archmage têm Vantagem em jogada de ataques e Salvaguarda a menos que o archma fica com a condição Incapacitado.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.It can replace one attack with a use of Spellcasting to cast Blight.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.Pode substituir um ataque por um uso de Conjuração para conjurar Praga.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 21 (3d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 21 (3d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Blight, Detect Magic, Mage Armor (included in AC), Mage Hand, Prestidigitation, Speak with Dead 1/Day Each: Circle of Death (level 7 version), Create Undead",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Praga, Detectar Magia, Mage Armadura (included em CA), Mãos Mágicas, Prestidigitação, Falar com os Mortos 1/Dia cada: Círculo da Morte (versão de 7º círculo), Create Morto-vivo",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
@@ -998,15 +1008,16 @@
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Necromancer Archmage"
       ]
     },
     {
       "id": "au-transmuter-archmage",
-      "name": "Transmuter Archmage",
+      "name": "Arquimago Transmutador",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard, ou Pequeno",
+      "subtype": "Mago",
       "alignment": "Neutro",
       "habitat": "",
       "treasure": "",
@@ -1016,7 +1027,7 @@
       "initiativeBonus": 8,
       "hp": 220,
       "hitDice": "40d8 + 40",
-      "speed": "40 ft., Fly 30 ft.",
+      "speed": "12 m, Voo 9 m",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -1033,63 +1044,64 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Arcana +15, History +10, Perception +7",
+      "skills": "Arcanismo +15, História +10, Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 17",
-      "languages": "Common plus five other languages",
+      "senses": "Percepção Passiva 17",
+      "languages": "Comum mais cinco outros idiomas",
       "cr": "15",
       "xp": 13000,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The archmage has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O archmage tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The archmage makes four Arcane Burst attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O archmage realiza quatro ataques de Explosão Arcana.",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +10, reach 5 ft.or range 150 ft. Hit: 27 (4d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m.ou alcance 45 m. Acerto: 27 (4d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The archmage casts one of the followingspells, using Intelligence as the spellcasting ability (spellsave DC 18): At Will: Alter Self, Detect Magic, Knock, Mage Armor (included in AC), Mage Hand, Polymorph, Prestidigitation 2/Day: Gaseous Form 1/Day: Reverse Gravity",
+          "name": "Conjuração",
+          "description": "O archmage conjura uma das seguintesspells, usando Inteligência como atributo de conjuração (CD de magia CD 18): À Vontade: Alter Self, Detectar Magia, Arrombar, Mage Armadura (included em CA), Mãos Mágicas, Metamorfose, Prestidigitação 2/Dia: Forma Gasosa 1/Dia: Inverter a Gravidade",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Slow",
-          "description": "The archmage casts Slow, using the samespellcasting ability as Spellcasting.",
-          "recharge": "2/Day"
+          "name": "Lentidão",
+          "description": "O archmage conjura Lentidão, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "2/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The archmage casts Counterspell or Shield in response to the spell’s trigger, using the samespellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O archmage conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o sameatributo de conjuração como Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Staff",
+      "lore": "Equipamento: Cajado",
       "tags": [
         "Humanoide",
         "ND 15",
-        "Wizard"
+        "Wizard",
+        "Transmuter Archmage"
       ]
     },
     {
@@ -1097,7 +1109,7 @@
       "name": "Baelnorn",
       "size": "Médio",
       "type": "Morto-vivo",
-      "subtype": "Wizard",
+      "subtype": "Mago",
       "alignment": "Neutro e Bom",
       "habitat": "",
       "treasure": "",
@@ -1107,7 +1119,7 @@
       "initiativeBonus": 15,
       "hp": 255,
       "hitDice": "34d8 + 102",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 11,
         "dex": 16,
@@ -1124,75 +1136,75 @@
         "wis": 8,
         "cha": null
       },
-      "skills": "Arcana +17, History +11, Insight +8, Perception +8",
+      "skills": "Arcanismo +17, História +11, Intuição +8, Percepção +8",
       "vulnerabilities": "",
-      "resistances": "Lightning, Radiant",
-      "damageImmunities": "Necrotic, Poison",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Paralyzed, Poisoned",
-      "senses": "Passive Perception 18",
-      "languages": "All",
+      "resistances": "Elétrico, Radiante",
+      "damageImmunities": "Necrótico, Veneno",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Paralisado, Envenenado",
+      "senses": "Percepção Passiva 18",
+      "languages": "Todos",
       "cr": "18",
       "xp": 20000,
       "lairXp": 22000,
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Legendary Resistance",
-          "description": "If the baelnorn fails a saving throw, it can choose to succeed instead.",
-          "recharge": "3/Day, or 4/Day in Lair"
+          "name": "Resistência Lendária",
+          "description": "Se o baelnorn falhar em uma salvaguarda, pode escolher ter sucesso em vez disso.",
+          "recharge": "3/Dia, ou 4/Dia no Covil"
         },
         {
-          "name": "Magic Resistance",
-          "description": "The baelnorn has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O baelnorn tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The baelnorn makes three attacks, usingArcane Burst or Paralyzing Touch in any combination. It canreplace two attacks with a use of Spellcasting to castLightning Bolt (level 4 version).",
+          "name": "Ataques Múltiplos",
+          "description": "O baelnorn realiza três ataques de ataques, usingArcane Explosão ou Paralyzing Touch em qualquer combinação. Ele canreplace dois ataques com um uso de Conjuração para castLightning Virote (versão de 4º círculo).",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +11, reach 5 ft.or range 120 ft. Hit: 31 (4d12 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +11, alcance 1,5 m.ou alcance 36 m. Acerto: 31 (4d12 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Paralyzing Touch",
-          "description": "Melee Attack Roll: +11, reach 5 ft. Hit: 10 (2d4 + 5) Cold damage, and the target has the Paralyzedcondition until the start of the baelnorn’s next turn.",
+          "name": "Toque Paralisante",
+          "description": "Jogada de Ataque Corpo a Corpo: +11, alcance 1,5 m. Acerto: 10 (2d4 + 5) de dano gélido, e o alvo fica com a condição Paralyzedcondition até o início do próximo turno dele.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The baelnorn casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC19): At Will: Detect Magic, Detect Thoughts, Dispel Magic, Invisibility, Lightning Bolt (level 4 version), Mage Hand, Prestidigitation 2/Day Each: Dimension Door, Scrying 1/Day Each: Clone, Guards and Wards",
+          "name": "Conjuração",
+          "description": "O baelnorn conjura uma das seguintes magias, usando Inteligência como atributo de conjuração (CD 19 para evitar): À Vontade: Detectar Magia, Detectar Pensamentos, Dissipar Magia, Invisibilidade, Relâmpago (versão de 4º círculo), Mãos Mágicas, Prestidigitação 2/Dia cada: Porta Dimensional, Vidência 1/Dia cada: Clone, Guards e Wards",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Counterspell",
-          "description": "The baelnorn casts Counterspell in responseto the spell’s trigger, using the same spellcasting ability asSpellcasting.",
+          "name": "Contramágica",
+          "description": "O baelnorn conjura Contramágica em responseto o magia’s gatilho, usando o mesmo atributo de conjuração de Conjuração.",
           "recharge": ""
         }
       ],
       "legendaryUses": 3,
-      "legendaryNote": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the baelnorn can expend a use to takeone of the following actions. The baelnorn regains all expended us at the start of each of its turns.",
+      "legendaryNote": "Usos de Ação Lendária: 3 (4 no Covil). Imediatamente após o turno de outra criatura, pode gastar um uso para realizar uma das ações abaixo. Recupera todos os usos gastos no início de cada um de seus turnos.",
       "legendaryActions": [
         {
           "name": "Frightening Glance",
-          "description": "The baelnorn casts Fear, using the samespellcasting ability as Spellcasting. The baelnorn can’t takethis action again until the start of its next turn.",
+          "description": "O baelnorn conjura Medo, usando o sameatributo de conjuração como Conjuração. O baelnorn não pode realizaresta ação novamente emté o início fazer próximo turno dela.",
           "recharge": ""
         },
         {
           "name": "Overwhelming Radiance",
-          "description": "Constitution Saving Throw: DC 19, each creature in a 20-foot Emanation originating from thebaelnorn; Undead have Disadvantage on this save. Failure:11 (2d10) Radiant damage. Success: Half damage.",
+          "description": "Salvaguarda de Constituição CD 19, cada criatura em uma Emanação de 6 m originando-se debaelnorn; Morto-vivo têm Desvantagem em este salvaguarda. Falha:11 (2d10) de dano radiante. Sucesso: Metade fazer dano.",
           "recharge": ""
         },
         {
-          "name": "Recuperative Teleport",
-          "description": "The baelnorn teleports up to 60 feetto an unoccupied space it can see and regains 11 (2d10) HitPoints. The baelnorn can’t take this action again until thestart o its next turn.",
+          "name": "Teleporte Recuperativo",
+          "description": "O baelnorn se teleporta até 60 feetpara um espaço desocupado que possa ver e recupera 11 (2d10) HitPoints. O baelnorn não pode realizar esta ação novamente até thestart o seu próximo turno.",
           "recharge": ""
         }
       ],
@@ -1218,7 +1230,7 @@
       "initiativeBonus": 4,
       "hp": 60,
       "hitDice": "8d8 + 24",
-      "speed": "20 ft., Fly 40 ft.",
+      "speed": "6 m, Voo 12 m",
       "abilities": {
         "str": 17,
         "dex": 14,
@@ -1235,45 +1247,45 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +2, Stealth +4",
+      "skills": "Percepção +2, Furtividade +4",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Frightened",
-      "senses": "Passive Perception 12",
-      "languages": "None",
+      "conditionImmunities": "Amedrontado",
+      "senses": "Percepção Passiva 12",
+      "languages": "Nenhum",
       "cr": "4",
       "xp": 1100,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Spell Imprint",
-          "description": "As part of the darkenbeast’s creation, itscreator can cast one spell of level 5 or lower with a casting time of an action. The spell has no effect but is storedwithin the darkenbeast. While within 30 feet of thedarkenbeast, the darkenbeast’s creator can cast thestored spell, requiring no spell components and usingthe caster’s spellcasting ability. Whe the spell is cast thisway, its effects originate from the darkenbeast (as if thedarkenbeast were the spellcaster), and immediately after the spell is cast, the darkenbeast dies in a flash o purple flame.",
+          "name": "Impressão Mágica",
+          "description": "As part de darkenbeast’s creation, seu criador pode conjurar um magia de níve15 ou inferior com um conjurando time de uma ação. O magia tem nenhum efeito mas é storeda até o darkenbeast. Enquanto a até 9 m de thedarkenbeast, o darkenbeast’s criador pode conjurar thestored, sem precisar de componentes de magia e usingthe caster’s atributo de conjuração. Whe o magia é conjurar thisway, seu efeitos originate do darkenbeast (como se thedarkenbeast eram o conjurador), e imediatamente após o magia é conjurar, o darkenbeast morra em uma flash o purple chama.",
           "recharge": ""
         },
         {
-          "name": "Sunlight Sensitivity",
-          "description": "While in sunlight, the darkenbeasthas Disadvantage on ability checks and attack rolls.",
+          "name": "Sensibilidade à Luz Solar",
+          "description": "Enquanto estiver sob luz solar, o darkenbeast tem Desvantagem em teste de atributos e jogada de ataques.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The darkenbeast makes three Rend attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O darkenbeast realiza três ataques de Laceração.",
           "recharge": ""
         },
         {
-          "name": "Rend",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3)Slashing damage.",
+          "name": "Laceração",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano cortante.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Shadow Stalker",
-          "description": "While in Dim Light or Darkness, thedarkenbeast takes the Disengage or Hide action. Groundlings Skulking Hybrid Servitors",
+          "name": "Espreitador das Sombras",
+          "description": "Enquanto em Penumbra ou Escuridão, thedarkenbeast executa a ação Desengajar ou Esconder-se. Groundlings Skulking Hybrid Servitors",
           "recharge": ""
         }
       ],
@@ -1289,7 +1301,7 @@
     },
     {
       "id": "au-groundling-grunt",
-      "name": "Groundling Grunt",
+      "name": "Soldado Subterrâneo",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -1302,7 +1314,7 @@
       "initiativeBonus": 2,
       "hp": 45,
       "hitDice": "7d8 + 14",
-      "speed": "30 ft., Burrow 10 ft.",
+      "speed": "9 m, Escavação 3 m",
       "abilities": {
         "str": 16,
         "dex": 15,
@@ -1319,13 +1331,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +2, Stealth +4, Survival +2",
+      "skills": "Percepção +2, Furtividade +4, Sobrevivência +2",
       "vulnerabilities": "",
-      "resistances": "Poison",
+      "resistances": "Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 12",
-      "languages": "Common",
+      "senses": "Percepção Passiva 12",
+      "languages": "Comum",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
@@ -1333,36 +1345,37 @@
       "traits": [],
       "actions": [
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3)Slashing damage. If the target is a Medium or smallercreature, it has the Grappled condition (escape DC 13)from one of two paws.",
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano cortante. Se o alvo é a Médio ou smallercreature, ele fica com a condição Agarrado (CD 13 para escapar)de um de dois paws.",
           "recharge": ""
         },
         {
-          "name": "Sling",
-          "description": "Ranged Attack Roll: +4, range 30/120 ft. Hit: 7 (2d4 + 2) Bludgeoning damage.",
+          "name": "Funda",
+          "description": "Jogada de Ataque à Distância: +4, alcance 9/36 m. Acerto: 7 (2d4 + 2) de dano contundente.",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Go to Ground",
-          "description": "Trigger: The groundling is hit by an attackroll while it is on the ground. Response: The groundlinghalves the damage (round down) it takes from thatattack.",
+          "name": "Recuar para Cobertura",
+          "description": "Gatilho: O groundling é acerto por an jogada de ataque enquanto estiver no chão. Resposta: O groundling reduz pela metade o dano (arredondado para baixo) ele sofre de thatataque.",
           "recharge": ""
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Sling",
+      "lore": "Equipamento: Funda",
       "tags": [
         "Monstruosidade",
-        "ND 1"
+        "ND 1",
+        "Groundling Grunt"
       ]
     },
     {
       "id": "au-groundling-stalker",
-      "name": "Groundling Stalker",
+      "name": "Espreitador Subterrâneo",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -1375,7 +1388,7 @@
       "initiativeBonus": 5,
       "hp": 52,
       "hitDice": "8d8 + 16",
-      "speed": "30 ft., Burrow 10 ft.",
+      "speed": "9 m, Escavação 3 m",
       "abilities": {
         "str": 16,
         "dex": 16,
@@ -1392,13 +1405,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +3, Stealth +5, Survival +3",
+      "skills": "Percepção +3, Furtividade +5, Sobrevivência +3",
       "vulnerabilities": "",
-      "resistances": "Poison",
+      "resistances": "Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 13",
-      "languages": "Common",
+      "senses": "Percepção Passiva 13",
+      "languages": "Comum",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -1406,36 +1419,37 @@
       "traits": [],
       "actions": [
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3)Slashing damage. If the target is a Medium or smallercreature, it has the Grappled condition (escape DC 13)from one of two paws",
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano cortante. Se o alvo é a Médio ou smallercreature, ele fica com a condição Agarrado (CD 13 para escapar)de um de dois paws",
           "recharge": ""
         },
         {
-          "name": "Heavy Crossbow",
-          "description": "Ranged Attack Roll: +5, range 100/400ft. Hit: 14 (2d10 + 3) Piercing damage.",
+          "name": "Besta Pesada",
+          "description": "Jogada de Ataque à Distância: +5, alcance 30/120 m. Acerto: 14 (2d10 + 3) de dano perfurante.",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Go to Ground",
-          "description": "Trigger: The groundling is hit by an attackroll while it is on the ground. Response: The groundlinghalves the damage (round down) it takes from thatattack.",
+          "name": "Recuar para Cobertura",
+          "description": "Gatilho: O groundling é acerto por an jogada de ataque enquanto estiver no chão. Resposta: O groundling reduz pela metade o dano (arredondado para baixo) ele sofre de thatataque.",
           "recharge": ""
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Heavy Crossbow",
+      "lore": "Equipamento: Besta Pesada",
       "tags": [
         "Monstruosidade",
-        "ND 2"
+        "ND 2",
+        "Groundling Stalker"
       ]
     },
     {
       "id": "au-groundling-slayer",
-      "name": "Groundling Slayer",
+      "name": "Algoz Subterrâneo",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -1448,7 +1462,7 @@
       "initiativeBonus": 5,
       "hp": 58,
       "hitDice": "9d8 + 18",
-      "speed": "30 ft., Burrow 20 ft.",
+      "speed": "9 m, Escavação 6 m",
       "abilities": {
         "str": 17,
         "dex": 16,
@@ -1465,13 +1479,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +3, Stealth +7, Survival +3",
+      "skills": "Percepção +3, Furtividade +7, Sobrevivência +3",
       "vulnerabilities": "",
-      "resistances": "Poison",
+      "resistances": "Veneno",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 13",
-      "languages": "Common",
+      "senses": "Percepção Passiva 13",
+      "languages": "Comum",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
@@ -1479,26 +1493,26 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The groundling makes two attacks, usingClaw or Dagger in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O groundling realiza dois ataques de ataques, usingClaw ou Dagger em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3)Slashing damage. If the target is a Medium or smallercreature, it has the Grappled condition (escape DC 13)from one of two paws",
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano cortante. Se o alvo é a Médio ou smallercreature, ele fica com a condição Agarrado (CD 13 para escapar)de um de dois paws",
           "recharge": ""
         },
         {
-          "name": "Dagger",
-          "description": "Melee or Ranged Attack Roll: +5, reach 5 ft. orrange 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage plus 7 (2d6) Poison damage.",
+          "name": "Adaga",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +5, alcance 1,5 m orrange 6/18 m. Acerto: 5 (1d4 + 3) de dano perfurante mais 7 (2d6) de dano de veneno.",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Go to Ground",
-          "description": "Trigger: The groundling is hit by an attackroll while it is on the ground. Response: The groundlinghalves the damage (round down) it takes from thatattack. Living Spells Animate Magical Effects",
+          "name": "Recuar para Cobertura",
+          "description": "Gatilho: O groundling é acerto por an jogada de ataque enquanto estiver no chão. Resposta: O groundling reduz pela metade o dano (arredondado para baixo) ele sofre de thatataque. Vivo Magias Animate Mágico Efeitos",
           "recharge": ""
         }
       ],
@@ -1508,12 +1522,13 @@
       "lore": "Equipamento: Daggers (6)",
       "tags": [
         "Monstruosidade",
-        "ND 3"
+        "ND 3",
+        "Groundling Slayer"
       ]
     },
     {
       "id": "au-living-cone-of-cold",
-      "name": "Living Cone of Cold",
+      "name": "Cone de Frio Vivo",
       "size": "Grande",
       "type": "Constructo",
       "subtype": "",
@@ -1526,7 +1541,7 @@
       "initiativeBonus": 2,
       "hp": 105,
       "hitDice": "10d10 + 50",
-      "speed": "25 ft., Fly 25 ft. hover",
+      "speed": "7,5 m, Voo 7,5 m (pairar)",
       "abilities": {
         "str": 10,
         "dex": 15,
@@ -1546,41 +1561,41 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Cold",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Poisoned, Prone, Restrained",
-      "senses": "Passive Perception 10",
-      "languages": "None",
+      "damageImmunities": "Gélido",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Agarrado, Envenenado, Caído, Contido",
+      "senses": "Percepção Passiva 10",
+      "languages": "Nenhum",
       "cr": "7",
       "xp": 2900,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Amorphous",
-          "description": "The living spell can move through a space asnarrow as 1 inch without expending extra movement todo so.",
+          "name": "Amorfo",
+          "description": "A magia viva pode se mover através de um espaço tão estreito quanto 2,5 cm sem gastar movimento extra para fazê-lo.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The living spell has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O vivo magia tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The living spell makes two Magical Strikeattacks.",
+          "name": "Ataques Múltiplos",
+          "description": "A magia viva realiza dois ataques de Golpe Mágico.",
           "recharge": ""
         },
         {
-          "name": "Magical Strike",
-          "description": "Melee Attack Roll: +8, reach 10 ft. Hit: 27 (5d8 + 5) Cold damage.",
+          "name": "Golpe Mágico",
+          "description": "Jogada de Ataque Corpo a Corpo: +8, alcance 3 m. Acerto: 27 (5d8 + 5) de dano gélido.",
           "recharge": ""
         },
         {
-          "name": "Spell Mimicry",
-          "description": "Constitution Saving Throw: DC 16, each creature in a 60-foot Cone. Failure: 36 (8d8)Cold damage. Success: Half damage.",
-          "recharge": "Recharge 5–6"
+          "name": "Mimetismo de Magia",
+          "description": "Salvaguarda de Constituição CD 16, cada criatura em um Cone de 18 m. Falha: 36 (8d8) de dano gélido. Sucesso: Metade fazer dano.",
+          "recharge": "Recarga 5–6"
         }
       ],
       "bonusActions": [],
@@ -1591,12 +1606,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 7"
+        "ND 7",
+        "Living Cone of Cold"
       ]
     },
     {
       "id": "au-living-thunderwave",
-      "name": "Living Thunderwave",
+      "name": "Onda Trovejante Viva",
       "size": "Médio",
       "type": "Constructo",
       "subtype": "",
@@ -1609,7 +1625,7 @@
       "initiativeBonus": 1,
       "hp": 30,
       "hitDice": "4d8 + 12",
-      "speed": "25 ft., Fly 25 ft. hover",
+      "speed": "7,5 m, Voo 7,5 m (pairar)",
       "abilities": {
         "str": 10,
         "dex": 13,
@@ -1629,36 +1645,36 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Thunder",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Poisoned, Prone, Restrained",
-      "senses": "Passive Perception 8",
-      "languages": "None",
+      "damageImmunities": "Trovejante",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Agarrado, Envenenado, Caído, Contido",
+      "senses": "Percepção Passiva 8",
+      "languages": "Nenhum",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Amorphous",
-          "description": "The living spell can move through a space asnarrow as 1 inch without expending extra movement todo so.",
+          "name": "Amorfo",
+          "description": "O vivo magia pode se mover através de um espaço tão estreito como 1 inch sem gastar movimento extra todo então.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The living spell has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O vivo magia tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Magical Strike",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Thunder damage.",
+          "name": "Golpe Mágico",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 6 (1d6 + 3) de dano trovejante.",
           "recharge": ""
         },
         {
-          "name": "Spell Mimicry",
-          "description": "Constitution Saving Throw: DC 13, each creature in a 15-foot Cube originating fromthe living spell. Failure: 9 (2d8) Thunder damage, andthe target is pushed 10 feet away from the living spell. Success: Half damage only. Failure or Success: A thunderous boom is audible within 300 feet.",
-          "recharge": "Recharge 5–6"
+          "name": "Mimetismo de Magia",
+          "description": "Salvaguarda de Constituição CD 13, cada criatura em um Cubo de 4,5 m originando-se do vivo magia. Falha: 9 (2d8) de dano trovejante, ando alvo é empurrado 3 m para longe do vivo magia. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: A thunderous boom é audible a até 90 m.",
+          "recharge": "Recarga 5–6"
         }
       ],
       "bonusActions": [],
@@ -1669,12 +1685,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 1"
+        "ND 1",
+        "Living Thunderwave"
       ]
     },
     {
       "id": "au-living-vitriolic-sphere",
-      "name": "Living Vitriolic Sphere",
+      "name": "Esfera Vitriólica Viva",
       "size": "Grande",
       "type": "Constructo",
       "subtype": "",
@@ -1687,7 +1704,7 @@
       "initiativeBonus": 2,
       "hp": 76,
       "hitDice": "8d10 + 32",
-      "speed": "25 ft., Fly 25 ft. hover",
+      "speed": "7,5 m, Voo 7,5 m (pairar)",
       "abilities": {
         "str": 10,
         "dex": 15,
@@ -1707,41 +1724,41 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Acid",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Poisoned, Prone, Restrained",
-      "senses": "Passive Perception 10",
-      "languages": "None",
+      "damageImmunities": "Ácido",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Agarrado, Envenenado, Caído, Contido",
+      "senses": "Percepção Passiva 10",
+      "languages": "Nenhum",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Amorphous",
-          "description": "The living spell can move through a space asnarrow as 1 inch without expending extra movement todo so.",
+          "name": "Amorfo",
+          "description": "O vivo magia pode se mover através de um espaço tão estreito como 1 inch sem gastar movimento extra todo então.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The living spell has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O vivo magia tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The living spell makes two Magical Strikeattacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O vivo magia realiza dois ataques de Mágico ataques de Golpe.",
           "recharge": ""
         },
         {
-          "name": "Magical Strike",
-          "description": "Melee Attack Roll: +7, reach 10 ft. Hit: 21 (5d6 + 4) Acid damage.",
+          "name": "Golpe Mágico",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 3 m. Acerto: 21 (5d6 + 4) de dano ácido.",
           "recharge": ""
         },
         {
-          "name": "Spell Mimicry",
-          "description": "Dexterity Saving Throw: DC15, each creature in a 20-foot-radius Sphere centered ona point within 150 feet. Failure: 25 (10d4) Acid damage, and 12 (5d4) Acid damage at the end of the target’s nextturn. Success: Half initial damage only.",
-          "recharge": "Recharge 5–6"
+          "name": "Mimetismo de Magia",
+          "description": "Salvaguarda de Destreza CD 15, cada criatura em uma Esfera de 6 m de raio centrada em um pontoto a até 45 m. Falha: 25 (10d4) de dano ácido, e 12 (5d4) de dano ácido no final de alvo’s nextturn. Sucesso: Metade initial dano apenas.",
+          "recharge": "Recarga 5–6"
         }
       ],
       "bonusActions": [],
@@ -1752,15 +1769,16 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 5"
+        "ND 5",
+        "Living Vitriolic Sphere"
       ]
     },
     {
       "id": "au-spellguard",
-      "name": "Spellguard",
+      "name": "Guarda-Feitiço",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "ou Pequeno",
+      "subtype": "",
       "alignment": "Leal e Neutro",
       "habitat": "",
       "treasure": "",
@@ -1770,7 +1788,7 @@
       "initiativeBonus": 3,
       "hp": 105,
       "hitDice": "14d8 + 42",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 18,
         "dex": 11,
@@ -1787,57 +1805,58 @@
         "wis": 4,
         "cha": null
       },
-      "skills": "Arcana +4, Athletics +7, Perception +4",
+      "skills": "Arcanismo +4, Atletismo +7, Percepção +4",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 14",
-      "languages": "Common",
+      "senses": "Percepção Passiva 14",
+      "languages": "Comum",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Superior Magic Resistance",
-          "description": "The spellguard hasAdvantage on saving throws against spells and othermagical effects. Spell attack rolls have Disadvantageagainst the spellguard.",
+          "name": "Resistência à Magia Superior",
+          "description": "O spellguard tem Vantagem em Salvaguarda contra magias e outros efeitos mágicos efeitos. Magia jogada de ataques têm Disadvantagecontra o spellguard.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The spellguard makes two attacks, usingForce Flail or Javelin in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O spellguard realiza dois ataques de ataques, usingForce Flail ou Javelin em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Force Flail",
-          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 8 (1d8 +4) Bludgeoning damage plus 7 (2d6) Force damage.",
+          "name": "Mangual de Energia",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 8 (1d8 +4) de dano contundente mais 7 (2d6) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Javelin",
-          "description": "Melee or Ranged Attack Roll: +7, reach 5 ft. orrange 30/120 ft. Hit: 14 (3d6 + 4) Piercing damage.",
+          "name": "Azagaia",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +7, alcance 1,5 m orrange 9/36 m. Acerto: 14 (3d6 + 4) de dano perfurante.",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Defensive Divination",
-          "description": "Trigger: A creature the spellguardcan see hits an ally within 5 feet of the spellguard withan attack roll, or an ally within 5 feet of the spellguardfails a saving throw against a spell or other magical effect. Response: The spellguard rolls 1d20 and chooseswhether to use that roll in place of the d20 rolled for theattack roll or saving throw.",
+          "name": "Adivinhação Defensiva",
+          "description": "Gatilho: A criatura o spellguardcan ver atinge an aliado a até 1,5 m de spellguard withan jogada de ataque, ou an aliado a até 1,5 m de spellguardfalhar em uma salvaguarda contra a magia ou outro mágico efeito. Resposta: O spellguard jogadas 1d20 e chooseswhether para use que jogada em place de d20 rolled por thejogada de ataque ou Salvaguarda.",
           "recharge": ""
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Flail, Javelins (6), Plate Mail, Shield",
+      "lore": "Equipamento: Mangual, Azagaias (6), Armadura de Placas, Escudo",
       "tags": [
         "Humanoide",
         "ND 5",
-        "ou Pequeno"
+        "ou Pequeno",
+        "Spellguard"
       ]
     },
     {
@@ -1855,7 +1874,7 @@
       "initiativeBonus": 10,
       "hp": 310,
       "hitDice": "27d12 + 135",
-      "speed": "40 ft., Fly 60 ft. hover",
+      "speed": "12 m, Voo 18 m (pairar)",
       "abilities": {
         "str": 17,
         "dex": 18,
@@ -1872,80 +1891,80 @@
         "wis": 12,
         "cha": null
       },
-      "skills": "Arcana +19, Insight +12, Perception +12",
+      "skills": "Arcanismo +19, Intuição +12, Percepção +12",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Restrained",
-      "senses": "Passive Perception 22",
-      "languages": "All; telepathy 120 ft.",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Agarrado, Paralisado, Petrificado, Envenenado, Contido",
+      "senses": "Percepção Passiva 22",
+      "languages": "Todos; Telepatia 36 m",
       "cr": "19",
       "xp": 22000,
       "lairXp": null,
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Arcane Immortality",
-          "description": "If the taisus dies, its body crumblesinto glittering dust. It gains a new body after 1d10 days, reviving with all its Hit Points, unless a Wish spell is cast on itsremains to prevent the effects of this trait. The new bodyappears in an unoccupied space within 5 feet of a locationdesignated by the taisus on its creation.",
+          "name": "Imortalidade Arcana",
+          "description": "Se o taisus morra, seu corpo crumblesinto glittering dust. Ele ganha a novo corpo após 1d10 dias, revivendo com todos seus Pontos de Vida, a menos que a Desejo magia é conjurar em itspermanece para prevent o efeitos de este traço. O novo bodyaparece em um desocupado espaço a até 1,5 m da locationdesignated por o taisus em seu creation.",
           "recharge": ""
         },
         {
-          "name": "Legendary Resistance",
-          "description": "If the taisus fails a savingthrow, it can choose to succeed instead.",
-          "recharge": "4/Day"
+          "name": "Resistência Lendária",
+          "description": "Se o taisus falha a savingthrow, pode escolher ter sucesso em vez disso.",
+          "recharge": "4/Dia"
         },
         {
-          "name": "Magic Resistance",
-          "description": "The taisus has Advantage on savingthrows against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O taisus tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The taisus makes two Brain Drain attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O taisus realiza dois ataques de Brain Drain.",
           "recharge": ""
         },
         {
-          "name": "Brain Drain",
-          "description": "Melee Attack Roll: +13, reach 20 ft. Hit: 20 (3d8+ 7) Force damage plus 16 (3d10) Psychic damage, and ifthe target is a creature with spell slots, it’s subjected to thefollowi effect. Constitution Saving Throw: DC 21. Failure: The target’s highest-level unexpended spell slot isexpended.",
+          "name": "Drenar Cérebro",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 6 m. Acerto: 20 (3d8+ 7) de dano de energia mais 16 (3d10) de dano psíquico, e ifo alvo é a criatura com magia espaços, ele’s submetido para thefollowi efeito. Salvaguarda de Constituição CD 21. Falha: O alvo’s highest-nível unexpended magia espaço isexpended.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The taisus casts one of the following spells, requiring no Material components and using Intelligence asthe spellcasting ability (spell save DC 21): At Will: Detect Magic, Fireball (level 5 version), Invisibility, Mage Hand 2/Day Each: Jallarzi’s Storm of Radiance, Plane Shift, Scrying 1/Day Each: Befuddlement, Disintegrate",
+          "name": "Conjuração",
+          "description": "O taisus conjura uma das seguintes magias, sem precisar de componentes Materiais e usando Intelligence asthe atributo de conjuração (CD 21 para evitar): À Vontade: Detectar Magia, Bola de Fogo (versão de 5º círculo), Invisibilidade, Mãos Mágicas 2/Dia cada: Jallarzi’s Tempestade de Radiance, Viagem Planar, Vidência 1/Dia cada: Befuddlement, Desintegrar",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The taisus casts Counterspell or Shield inresponse to the spell’s trigger, using the same spellcastingability as Spellcasting.",
+          "name": "Magia Protetora",
+          "description": "O taisus conjura Contramágica ou Escudo Arcano inresponse para o magia’s gatilho, usando o mesmo atributo de conjuração de Conjuração.",
           "recharge": ""
         }
       ],
       "legendaryUses": 3,
-      "legendaryNote": "Legendary Action Uses: 3. Immediately after another creature’s turn, the taisus can expend a use to take one of the following actions. The taisus regains all expended uses at thestart of each of its turns.",
+      "legendaryNote": "Usos de Ação Lendária: 3. Imediatamente após o turno de outra criatura, pode gastar um uso para realizar uma das ações abaixo. Recupera todos os usos gastos no início de cada um de seus turnos.",
       "legendaryActions": [
         {
-          "name": "Deadly Drain",
-          "description": "The taisus makes a Brain Drain attack. Thetaisus can’t take this action again until the start of its nextturn.",
+          "name": "Dreno Mortal",
+          "description": "O taisus realiza a Brain Draem ataque. Thetaisus não pode realizar esta ação novamente até que o início de seu nextturn.",
           "recharge": ""
         },
         {
-          "name": "Teleport",
-          "description": "The taisus teleports itself or a willing creature itcan see within 10 feet of itself up to 120 feet to an unoccupied space the taisus can see. Venger Corrupted Force of Evil An immortal mage and Fiend with an implacable hatred for Tiamat, Venger seeks to rule nations by amassing sycophants and long-lost magical artifacts. Though his bat-likewings allow him to fly, Venger prefers to ride on his trustedflying steed, a Nightmare that lurks on the Ethereal Planeuntil it’s needed. Venger sends his adviser, Shadow Demon (Shadow Demon), to survey distant lands, then weaves interlocking plans based on Shadow Demon’s reports. Venger was once a good-hearted human studying wizardryunder the cryptic tutelage of his father. In time, Venger grewimpatient and sought to increase his magical prowess bydabbl in minor pacts with demons. He eventually metdemons who worshipped Tharizdun the Chained God, anentity the demons believed powerful enough to createwhole planes of existence Venger yearned to forge a pactwith this entity, believing that doing so would give him immense power. With the help of these Tharizdun-worshipping demons, Venger opened a brief window into the demiplane ofTharizdun’s imprisonment. The demons had neglected tomention that the souls of all who look on the Chained Godface certain doom. As Venger gazed on this entity—an unknowable, indescribable blend of demonic and aberrant infl uence—Venger’s form warped, and the last traces of goodness sloughed off him. The demons collected this good essence and locked it in a vault that they spirited away to adistant corner of the Material Pla Venger emerged from thisencounter as a cruel, twisted version of himself, exalted nowwith immortality and magical might, and he vowed to freethe Chained God. At first, Venger earnestly pursued this promise. In time, though, he grew to despise his vow and neglected it in favorof his own pursuit of power. Now he no longer wantsTharizdun free knowing his disloyalty could make him atarget of Tharizdun’s wrath. After abandoning his quest to free Tharizdun, Vengersought to use several Orbs of Dragonkind to control Tiamat.This futile endeavor earned Venger Tiamat’s lifelong enmity. Venger now plots endlessly to destroy or subjugateTiamat, among other nefarious designs. Roll on or choose aresult from the Venger’s Schemes table to inspire Venger’snext power play. Venger’s Schemes 1d6 Venger Plots To… 1 Imprison those who would oppose him in a vast labyrinth of his own creation called the Maze of Darkness. 2 Summon a two-headed, Abyssal dragon called the Demodragon (use the Adult Black Dragon stat block) and unleashit on a nation. 3 Recruit heroes to help him thwart the League of Malevolence, a villainous group led by his former lackey, the mageKelek. 4 Disguise himself as a wise wizard or noble paladin to trick innocents into giving him a powerful artifact. 5 Assemble six powerful magic items and use their magic at a site called the Hall of Bones to gain enough power todestroy Tiamat for good. 6 Find an artifact called the Box of Balefire and keep it away from other villains; Venger fears it could unleashTharizdun. Venger’s Lairs Venger keeps several lairs in each of the worlds he visits.Each is a castle perched above or extending from the side ofa treacherous cliff, but none are identical. Venger’s presence fouls the regions his lairs inhabit, creating the following effects:",
+          "name": "Teleporte",
+          "description": "O taisus teleporta a si mesmo ou uma criatura voluntária que possa ver a até 3 m de si até 36 m para um espaço desocupado que possa ver.",
           "recharge": ""
         },
         {
           "name": "Desolate Terrain",
-          "description": "Plant life within 1 mile of a lair withersand dies, creating a barren wasteland of cracked dirt.",
+          "description": "Planta vida a até 1 km da lair withersand morra, criando a barren wasteland de cracked dirt.",
           "recharge": ""
         },
         {
           "name": "Tormented Rest",
-          "description": "Abyssal whispers plague visitors’ dreams.Whenever a creature other than Venger or his allies fi nishesa Long Rest within 1 mile of a lair, it must succeed on a DC15 Constitution saving throw or gain 1 Exhaustion level. IfVenger dies or moves a lair elsewhere, these effects endimmediately.",
+          "description": "Abyssal whispers plague visitors’ dreams.Sempre que a criatura outro que Venger ou seu aliados fi nishesa Descanso Longo a até 1 km da lair, ele deve ter sucesso em uma Salvaguarda de Constituição CD 15 ou gain 1 Exaustão nível. IfVenger morra ou se mover a lair elsewhere, estes efeitos endimediatamente.",
           "recharge": ""
         }
       ],
@@ -1970,7 +1989,7 @@
       "initiativeBonus": 17,
       "hp": 202,
       "hitDice": "27d8 + 81",
-      "speed": "30 ft., Fly 30 ft.",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 18,
         "dex": 20,
@@ -1987,13 +2006,13 @@
         "wis": 8,
         "cha": null
       },
-      "skills": "Arcana +9, Deception +11, Intimidation +11, Perception +8",
+      "skills": "Arcanismo +9, Enganação +11, Intimidação +11, Percepção +8",
       "vulnerabilities": "",
-      "resistances": "Cold, Fire, Lightning, Poison",
+      "resistances": "Gélido, Ígneo, Elétrico, Veneno",
       "damageImmunities": "",
-      "conditionImmunities": "Poisoned",
-      "senses": "Passive Perception 18",
-      "languages": "Abyssal, Common, Infernal",
+      "conditionImmunities": "Envenenado",
+      "senses": "Percepção Passiva 18",
+      "languages": "Abissal, Comum, Infernal",
       "cr": "17",
       "xp": 18000,
       "lairXp": 20000,
@@ -2001,77 +2020,77 @@
       "traits": [
         {
           "name": "Fiendish Restoration",
-          "description": "If Venger dies, his body dissipatesinto crimson dust, and he gains a new body in 1d10 days, reviving with all his Hit Points somewhere in one of hislairs.",
+          "description": "Se Venger morra, seu corpo dissipatesinto crimson dust, e ele ganha a novo corpo em 1d10 dias, revivendo com todos seu Pontos de Vida algum lugar em um de hislairs.",
           "recharge": ""
         },
         {
-          "name": "Legendary Resistance",
-          "description": "If Vengerfails a saving throw, he can choose to succeed instead.",
-          "recharge": "3/Day, or 4/Day in Lair"
+          "name": "Resistência Lendária",
+          "description": "Se Vengerfalhar em uma salvaguarda, pode escolher ter sucesso em vez disso.",
+          "recharge": "3/Dia, ou 4/Dia no Covil"
         },
         {
-          "name": "Magic Resistance",
-          "description": "Venger has Advantage on saving throwsagainst spells and magical effects.",
+          "name": "Resistência à Magia",
+          "description": "Venger tem Vantagem em salvaguardas contra magias e mágico efeitos.",
           "recharge": ""
         },
         {
           "name": "Mounted Adept",
-          "description": "While Venger is mounted, he and hismount have Advantage on Dexterity saving throws, andVenger can force an attack targeting his mount to targethim instead. Venge can’t use this trait if he has theIncapacitated condition.",
+          "description": "Enquanto Venger é mounted, ele e hismount têm Vantagem em Dexterity Salvaguarda, andVenger pode energia an ataque tendo como alvo seu mount para targethim em vez disso. Venge não pode usar este traço se ele tem theIncapacitated condição.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "Venger makes three attacks, using CrimsonClaw or Crimson Blast in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "Venger realiza três ataques, usando CrimsonClaw ou Crimson Rajada em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Crimson Claw",
-          "description": "Melee Attack Roll: +11, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage plus 10 (3d6) Fire damage.",
+          "name": "Garra Carmesim",
+          "description": "Jogada de Ataque Corpo a Corpo: +11, alcance 1,5 m. Acerto: 14 (2d8 + 5) de dano cortante mais 10 (3d6) de dano ígneo.",
           "recharge": ""
         },
         {
-          "name": "Crimson Blast",
-          "description": "Ranged Attack Roll: +11, range 120 ft. Hit: 24 (3d12 + 5) Force damage.",
+          "name": "Rajada Carmesim",
+          "description": "Jogada de Ataque à Distância: +11, alcance 36 m. Acerto: 24 (3d12 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "Venger casts one of the following spells, usingCharisma as the spellcasting ability (spell save DC 19): At Will: Detect Magic, Invisibility, Mage Hand, Silent Image 2/Day Each: Alter Self, Contact Other Plane, Create Undead, Dimension Door 1/Day Each: Control Weather, Imprisonment",
+          "name": "Conjuração",
+          "description": "Venger conjura uma das seguintes magias, usingCharisma como o atributo de conjuração (CD 19 para evitar): À Vontade: Detectar Magia, Invisibilidade, Mãos Mágicas, Imagem Silenciosa 2/Dia cada: Alter Self, Contatar Outro Plano, Create Morto-vivo, Dimension Porta 1/Dia cada: Controlar o Clima, Imprisonment",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Telekinesis",
-          "description": "Venger casts Telekinesis, using thesame spellcasting ability as Spellcasting.",
-          "recharge": "2/Day"
+          "name": "Telecinese",
+          "description": "Venger conjura Telecinese, usando thesame atributo de conjuração como Conjuração.",
+          "recharge": "2/Dia"
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "Venger casts Counterspell or Shield in response to the spell’s trigger, using the same spellcastingability as Spellcasting.",
+          "name": "Magia Protetora",
+          "description": "Venger conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
           "recharge": ""
         }
       ],
       "legendaryUses": 3,
-      "legendaryNote": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Venger can expend a use to take oneof the following actions. Venger regains all expended usesat the st of each of his turns.",
+      "legendaryNote": "Usos de Ação Lendária: 3 (4 no Covil). Imediatamente após o turno de outra criatura, pode gastar um uso para realizar uma das ações abaixo. Recupera todos os usos gastos no início de cada um de seus turnos.",
       "legendaryActions": [
         {
           "name": "Booming Censure",
-          "description": "Wisdom Saving Throw: DC 19, one creature Venger can see within 60 feet. Failure: 14 (4d6) Psychicdamage, and the target has the Frightened condition untilthe end of its next turn. Success: Half damage only.",
+          "description": "Salvaguarda de Sabedoria CD 19, uma criatura Venger que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade fazer dano apenas.",
           "recharge": ""
         },
         {
-          "name": "Crimson Strike",
-          "description": "Venger makes one Crimson Claw or CrimsonBlast attack.",
+          "name": "Golpe Carmesim",
+          "description": "Venger realiza um ataque de Crimson Garra ou Rajada Carmesim ataque.",
           "recharge": ""
         },
         {
-          "name": "Magic-Binding Chains",
-          "description": "Dexterity Saving Throw: DC 19, onecreature Venger can see within 30 feet. Failure: The targethas the Restrained condition until the end of its next turn.While Restrained, the target can’t take the Magic action. Failure or Success: Venger can’t take this action again untilthe start of his next turn. T",
+          "name": "Correntes Vinculadoras de Magia",
+          "description": "Salvaguarda de Destreza CD 19, onecreature Venger que possa ver a até 9 m. Falha: O alvohas o Contido condição até o final de seu próximo turno.Enquanto Contido, o alvo não pode realizar o Mágico ação. Falha ou Sucesso: Venger não pode realizar esta ação novamente até que o início de seu próximo turno. T",
           "recharge": ""
         }
       ],

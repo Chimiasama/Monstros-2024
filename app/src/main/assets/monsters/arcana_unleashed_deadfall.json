@@ -8,7 +8,7 @@
       "name": "Abveku",
       "size": "Médio",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -18,7 +18,7 @@
       "initiativeBonus": 11,
       "hp": 209,
       "hitDice": "22d8 + 110",
-      "speed": "40 ft. Mod Save",
+      "speed": "12 m",
       "abilities": {
         "str": 16,
         "dex": 22,
@@ -35,57 +35,57 @@
         "wis": 9,
         "cha": null
       },
-      "skills": "Acrobatics +11, Perception +9, Stealth +16",
+      "skills": "Acrobacia +11, Percepção +9, Furtividade +16",
       "vulnerabilities": "",
-      "resistances": "Cold, Fire, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Exhaustion, Poisoned",
-      "senses": "Passive Perception 19",
-      "languages": "Abyssal; telepathy 120 ft.",
+      "resistances": "Gélido, Ígneo, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Exaustão, Envenenado",
+      "senses": "Percepção Passiva 19",
+      "languages": "Abissal; Telepatia 36 m",
       "cr": "14",
       "xp": 11500,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Demonic Restoration",
-          "description": "If the abveku dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.",
+          "name": "Restauração Demoníaca",
+          "description": "Se o abveku morra fora o Abyss, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Abyss.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The abveku has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O abveku tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The abveku makes four Scything Claw attacks and uses Mesmerizing Dance if available.",
+          "name": "Ataques Múltiplos",
+          "description": "O abveku realiza quatro ataques de Scything Garra ataques e usa Mesmerizing Dance se disponível.",
           "recharge": ""
         },
         {
-          "name": "Scything Claw",
-          "description": "Melee Attack Roll: +11, reach 10 ft. Hit: 19 (3d8 + 6) Slashing damage.",
+          "name": "Garra de Scything",
+          "description": "Jogada de Ataque Corpo a Corpo: +11, alcance 3 m. Acerto: 19 (3d8 + 6) de dano cortante.",
           "recharge": ""
         },
         {
           "name": "Mesmerizing Dance",
-          "description": "Wisdom Saving Throw: DC 18, each creature within a 20-foot Emanation originating from the abveku. Failure: The target has the Paralyzed conditionand repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.",
-          "recharge": "Recharge 5–6"
+          "description": "Salvaguarda de Sabedoria CD 18, cada criatura withem uma Emanação de 6 m originando-se de abveku. Falha: O alvo fica com a condição Paralisado conditione repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente.",
+          "recharge": "Recarga 5–6"
         }
       ],
       "bonusActions": [
         {
-          "name": "Shadow Stealth",
-          "description": "While in Dim Light or Darkness, the abveku takes the Hide action.",
+          "name": "Furtividade nas Sombras",
+          "description": "Enquanto em Penumbra ou Escuridão, o abveku executa a ação Esconder-se.",
           "recharge": ""
         }
       ],
       "reactions": [
         {
-          "name": "Parry",
-          "description": "Trigger: The abveku is hit by a melee attack roll. Response: Abveku adds 5 to its AC against that attack, possibly causing it to miss. ↑",
+          "name": "Aparar",
+          "description": "Gatilho: O abveku é atingido(a) por uma jogada de ataque corpo a corpo. Resposta: Abveku adiciona 5 para seu CA contra aquele ataque, podendo fazer com que erre. ↑",
           "recharge": ""
         }
       ],
@@ -104,7 +104,7 @@
       "name": "Rendelith",
       "size": "Grande",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -114,7 +114,7 @@
       "initiativeBonus": 7,
       "hp": 294,
       "hitDice": "31d10 + 124",
-      "speed": "50 ft. Mod Save",
+      "speed": "15 m",
       "abilities": {
         "str": 25,
         "dex": 12,
@@ -133,54 +133,54 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Cold, Fire, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Passive Perception 19",
-      "languages": "Abyssal; telepathy 120 ft.",
+      "resistances": "Gélido, Ígneo, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Percepção Passiva 19",
+      "languages": "Abissal; Telepatia 36 m",
       "cr": "18",
       "xp": 20000,
       "lairXp": null,
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Demonic Restoration",
-          "description": "If the rendelith dies outside the Abyss, its body dissolves into gravel, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.",
+          "name": "Restauração Demoníaca",
+          "description": "Se o rendelith morra fora o Abyss, seu corpo dissolves para gravel, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Abyss.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The rendelith has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O rendelith tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         },
         {
-          "name": "Siege Monster",
-          "description": "The rendelith deals double damage to objects and structures.",
+          "name": "Monstro de Cerco",
+          "description": "O rendelith causa dano dobrado a objetos e estruturas.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The rendelith makes two Stone Hammer attacks and uses Spellcasting to cast Shatter (level 6 version).",
+          "name": "Ataques Múltiplos",
+          "description": "O rendelith realiza dois ataques de Pedra Hammer e usa Conjuração para conjurar Despedaçar (versão de 6º círculo).",
           "recharge": ""
         },
         {
-          "name": "Stone Hammer",
-          "description": "Melee or Ranged Attack Roll: +13, reach 10 ft. or range 120 ft. Hit: 21 (4d6 + 7) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.If the target already has the Prone condition, it instead takes an extra 7 (2d6) Bludgeoning damage. Hit or Miss: The hammer magically returns to the rendelith’s hand immediately after aranged attack.",
+          "name": "Martelo de Pedra",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +13, alcance 3 m ou alcance 36 m. Acerto: 21 (4d6 + 7) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Caído.Se o alvo já fica com a condição Caído, ele em vez disso sofre an 7 (2d6) extra de dano contundente. Acerto ou Erro: O hammer magicamente retorna para o rendelith’s mão imediatamente após aranged ataque.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The rendelith casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 19): At Will: Move Earth, Passwall, Shatter (level 6 version), Wall of Stone",
+          "name": "Conjuração",
+          "description": "O rendelith conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Inteligência como atributo de conjuração (CD 19 para evitar): À Vontade: Mover Terra, Criar Passagem, Despedaçar (versão de 6º círculo), Muralha de Pedra",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Quick Fortifications",
-          "description": "The rendelith uses Spellcasting to cast Move Earth or Wall of Stone. ↑ Sarrukhs Wicked Serpentine Oppressors",
-          "recharge": "Recharge 5–6"
+          "name": "Fortificações Rápidas",
+          "description": "O rendelith usa Conjuração para conjurar Mover Terra ou Muralha de Pedra. ↑ Sarrukhs Wicked Serpentine Oppressors",
+          "recharge": "Recarga 5–6"
         }
       ],
       "reactions": [],
@@ -196,7 +196,7 @@
     },
     {
       "id": "aud-sarrukh-tyrant",
-      "name": "Sarrukh Tyrant",
+      "name": "Tirano Sarrukh",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -209,7 +209,7 @@
       "initiativeBonus": 8,
       "hp": 256,
       "hitDice": "27d8 + 135",
-      "speed": "40 ft. Mod Save",
+      "speed": "12 m",
       "abilities": {
         "str": 22,
         "dex": 15,
@@ -226,13 +226,13 @@
         "wis": 10,
         "cha": 10
       },
-      "skills": "Arcana +12, Perception +10",
+      "skills": "Arcanismo +12, Percepção +10",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Fire",
-      "conditionImmunities": "Charmed, Frightened",
-      "senses": "Passive Perception 20",
-      "languages": "Common, Draconic; telepathy 120 ft.",
+      "damageImmunities": "Ígneo",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
+      "senses": "Percepção Passiva 20",
+      "languages": "Comum, Dracônico; Telepatia 36 m",
       "cr": "17",
       "xp": 18000,
       "lairXp": null,
@@ -240,73 +240,74 @@
       "traits": [
         {
           "name": "Característica",
-          "description": "Legendary Resistance (3/Day). If the sarrukh fails a saving throw, it can choose to succeed instead.",
+          "description": "Resistência Lendária (3/Dia): Se o sarrukh falhar em uma salvaguarda, pode escolher ter sucesso em vez disso.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The sarrukh has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O sarrukh tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The sarrukh makes two attacks, using Bite or Fearsome Fauchard in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O sarrukh realiza dois ataques, usando Mordida ou Fearsome Fauchard em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +12, reach 5 ft. Hit: 13 (2d6 + 6) Piercing damage plus 13 (3d8) Poison damage.",
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +12, alcance 1,5 m. Acerto: 13 (2d6 + 6) de dano perfurante mais 13 (3d8) de dano de veneno.",
           "recharge": ""
         },
         {
           "name": "Fearsome Fauchard",
-          "description": "Melee or Ranged Attack Roll: +12, reach 5 ft. or range 20/60 ft. Hit: 17 (2d10 + 6) Piercing damage. If the target is a creature, it has the Frightened condition. If thetarget already has the Frightened condition, it takes an additional 10 (3d6) Psychic damage. Hit or Miss: The fauchard magically returns to the sarrukh’s hand immediately after a rangedattack.",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +12, alcance 1,5 m ou alcance 6/18 m. Acerto: 17 (2d10 + 6) de dano perfurante. Se o alvo por uma criatura, ele fica com a condição Amedrontado. Se thetarget já fica com a condição Amedrontado, ele sofre an adiciona110 (3d6) de dano psíquico. Acerto ou Erro: O fauchard magicamente retorna para o sarrukh’s mão imediatamente após a rangedataque.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The sarrukh casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 20): At Will: Detect Magic, Invisibility, Polymorph 2/Day Each: Fireball (level 5 version), Scrying, Teleport, Wall of Force",
+          "name": "Conjuração",
+          "description": "O sarrukh conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Inteligência como atributo de conjuração (CD 20 para evitar): À Vontade: Detectar Magia, Invisibilidade, Metamorfose 2/Dia cada: Bola de Fogo (versão de 5º círculo), Vidência, Teletransporte, Muralha de Energia",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Shape Control",
-          "description": "Trigger: A creature the sarrukh can see shape-shifts. Response: The sarrukh chooses the resulting form from among the options available to the shape-shifting creature orprevents the creature from shape-shifting.",
+          "name": "Controle de Forma",
+          "description": "Gatilho: A criatura o sarrukh pode ver muda de forma. Resposta: O sarrukh escolhe o resultante forma dentre o opções disponíveis para o mudança de forma criatura ou impede a criatura de mudança de forma.",
           "recharge": ""
         }
       ],
       "legendaryUses": 3,
-      "legendaryNote": "Legendary Action Uses: 3. Immediately after another creature’s turn, the sarrukh can expend a use to take one of the following actions. The sarrukh regains allexpended uses at the start of each of its turns.",
+      "legendaryNote": "Usos de Ação Lendária: 3. Imediatamente após o turno de outra criatura, pode gastar um uso para realizar uma das ações abaixo. Recupera todos os usos gastos no início de cada um de seus turnos.",
       "legendaryActions": [
         {
           "name": "Fearsome Glance",
-          "description": "Wisdom Saving Throw: DC 20, one creature the sarrukh can see within 30 feet. Failure: 18 (4d8) Psychic damage, and the target has the Frightened condition. Success: Half damage only.",
+          "description": "Salvaguarda de Sabedoria CD 20, uma criatura o sarrukh que possa ver a até 9 m. Falha: 18 (4d8) de dano psíquico, e o alvo fica com a condição Amedrontado. Sucesso: Metade fazer dano apenas.",
           "recharge": ""
         },
         {
-          "name": "Slither",
-          "description": "The sarrukh moves up to half its Speed without provoking Opportunity Attacks, and it makes one Bite attack.",
+          "name": "Rastejar",
+          "description": "O sarrukh se mover até metade seu Deslocamento sem provocar Ataque de Oportunidade, e ele realiza um ataque de Mordida.",
           "recharge": ""
         },
         {
           "name": "Twisted Transformation",
-          "description": "The sarrukh uses Spellcasting to cast Polymorph, and if the target fails its saving throw, the target also has the Stunned condition until the end of its next turn.The sarrukh can’t take this action again until the start of its next turn.",
+          "description": "O sarrukh usa Conjuração para conjurar Metamorfose, e se o alvo falha seu Salvaguarda, o alvo também fica com a condição Atordoado até o final de seu próximo turno.O sarrukh não pode realizar esta ação novamente emté o início fazer próximo turno dela.",
           "recharge": ""
         }
       ],
       "lore": "",
       "tags": [
         "Monstruosidade",
-        "ND 17"
+        "ND 17",
+        "Sarrukh Tyrant"
       ]
     },
     {
       "id": "aud-arisen-sarrukh",
-      "name": "Arisen Sarrukh",
+      "name": "Sarrukh Ressurgido",
       "size": "Médio",
       "type": "Morto-vivo",
       "subtype": "",
@@ -319,7 +320,7 @@
       "initiativeBonus": 9,
       "hp": 273,
       "hitDice": "26d8 + 156",
-      "speed": "40 ft. Mod Save",
+      "speed": "12 m",
       "abilities": {
         "str": 23,
         "dex": 17,
@@ -336,77 +337,78 @@
         "wis": 9,
         "cha": null
       },
-      "skills": "Perception +9, Stealth +12",
+      "skills": "Percepção +9, Furtividade +12",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Fire, Necrotic, Poison",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Poisoned AN ARISEN SARRUKH COMMANDS TWO SARRUKH TYRANTS.",
-      "senses": "Passive Perception 19",
-      "languages": "Common, Draconic; telepathy 120 ft.",
+      "damageImmunities": "Ígneo, Necrótico, Veneno",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Envenenado AN ARISEN SARRUKH COMMANDS TWO SARRUKH TYRANTS.",
+      "senses": "Percepção Passiva 19",
+      "languages": "Comum, Dracônico; Telepatia 36 m",
       "cr": "18",
       "xp": 20000,
       "lairXp": null,
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Legendary Resistance",
-          "description": "If the sarrukh fails a saving throw, it can choose to succeed instead.",
-          "recharge": "3/Day"
+          "name": "Resistência Lendária",
+          "description": "Se o sarrukh falhar em uma salvaguarda, pode escolher ter sucesso em vez disso.",
+          "recharge": "3/Dia"
         },
         {
-          "name": "Magic Resistance",
-          "description": "The sarrukh has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "O sarrukh tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The sarrukh makes three attacks, using Trident or Necrotic Spit in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O sarrukh realiza três ataques, usando Trident ou necrótico Spit em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Trident",
-          "description": "Melee Attack Roll: +12, reach 10 ft. Hit: 33 (6d8 + 6) Piercing damage.",
+          "name": "Tridente",
+          "description": "Jogada de Ataque Corpo a Corpo: +12, alcance 3 m. Acerto: 33 (6d8 + 6) de dano perfurante.",
           "recharge": ""
         },
         {
-          "name": "Necrotic Spit",
-          "description": "Ranged Attack Roll: +12, range 90 ft. Hit: 11 (2d10) Poison damage plus 22 (4d10) Necrotic damage.",
+          "name": "Cuspe Necrótico",
+          "description": "Jogada de Ataque à Distância: +12, alcance 27 m. Acerto: 11 (2d10) de dano de veneno mais 22 (4d10) de dano necrótico.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Venomous Teleport",
-          "description": "The sarrukh teleports up to 120 feet to an occupied space it can see, and each creature within 10 feet of the space the sarrukh leaves or arrives in(sarrukh’s choice) is subjected to the following effect. Constitution Saving Throw: DC 20. Failure: 22 (4d10) Poison damage. Success: Half damage.",
-          "recharge": "Recharge 5–6"
+          "name": "Teleporte Peçonhento",
+          "description": "O sarrukh se teleporta até 36 m para an ocupado espaço que possa ver, e cada criatura a até 3 m de espaço o sarrukh deixa ou arrives em(sarrukh à sua escolha) é submetido para o seguintes efeito. Salvaguarda de Constituição CD 20. Falha: 22 (4d10) de dano de veneno. Sucesso: Metade fazer dano.",
+          "recharge": "Recarga 5–6"
         }
       ],
       "reactions": [
         {
-          "name": "Shape Control",
-          "description": "Trigger: A creature the sarrukh can see shape-shifts. Response: The sarrukh chooses the resulting form from among the options available to the shape-shifting creature orprevents the creature from shape-shifting. ↑ Szass Tam Once the undisputed regent of Thay, Szass Tam is an old and powerful lich who plots to regain control over the nation. Although he still wields great power as the zulkir of necromancy andthe tharchion of Thaymount (see chapter 1), Szass Tam believes it’s his destiny to rule Thay and use its living people as fodder for his undead armies. History An eloquent and inventive wizard, Szass Tam rose through the ranks of the Red Wizards to become the zulkir of necromancy more than three centuries ago and became a lich not longafterward. Regency Over a century ago, Szass Tam turned against the other zulkirs and claimed rulership over Thay. On winning the ensuing civil war, he declared himself regent and turned his rivals intoundead servants. Under his rule, necromancers dominated Thay, and all paid fealty to him. Pursuit of Godhood Eventually Szass Tam craved more than ruling Thay. Obsessed with gaining more power, he began a ritual to ascend to godhood. When this ritual failed spectacularly a few decades ago, civil unrest in Thay prompted him to reestablish the zulkir council with members loyal to him. He relinquished his title of regent, though in reality, the new zulkirs reported to him. Thesezulkirs dealt with the details of government, leaving him free to pursue new approaches to attaining godhood. While Szass Tam remained distracted with finding a different way to attain godhood, new rivals systematically overthrew his sycophant zulkirs. Suddenly he was again part of a zulkircouncil with Red Wizards who saw themselves as his equals and refused to bow to him as the nation’s ruler. Returning Tyrant While Szass Tam still aspires to godhood, he can’t bear the loss of political power to rivals he views as inferiors. After years of plotting, he again moves to subdue Thay with undead beforecrushing the zulkirs who oppose him. If successful, he’ll return Thay to the undead-dominated land it was under his rule. Personality Szass Tam takes the long view in his many plots, some of which span lifetimes. He is quick to pivot to contingencies when necessary. BUBBLE CAT STUDIO While he enjoys commanding fear in his Thayan subjects, he also wields diplomacy to maintain foreign allies and is skilled at keeping foes off balance. Those who cross Szass Tam mightevoke one of his legendary rages or might earn a nod of appreciation, as of someone witnessing a clever move in a game of strategy. Szass Tam’s Lair Szass Tam’s lair is the Citadel, a fortress in the mountainous region of Thaymount. Here he plans his evil schemes and issues commands to his underlings. Szass Tam extends his presence into the region he inhabits, creating the following effects:",
+          "name": "Controle de Forma",
+          "description": "Gatilho: A criatura o sarrukh pode ver muda de forma. Resposta: O sarrukh escolhe o resultante forma dentre o opções disponíveis para o mudança de forma criatura ou impede a criatura de mudança de forma. ↑ Szass Tam Uma vez o undisputed regent de Thay, Szass Tam é an old e powerful lich quem plots para regain controle sobre o nation. Although ele ainda empunha great poder como o zulkir de necromancy andthe tharchion de Thaymount (ver chapter 1), Szass Tam believes ele’s seu destiny para rule Thay e use seu vivo people como fodder por seu undead armies. History An eloquent e inventive wizard, Szass Tam rose através do ranks de Red Wizards para tornar-se o zulkir de necromancy mais que três centuries ago e became a lich não longafterward. Regency Sobre a century ago, Szass Tam transformado contra o outro zulkirs e claimed rulership sobre Thay. On winning o ensuing civil war, ele declared si mesmo regent e transformado seu rivals intoundead servants. Sob seu rule, necromancers dominated Thay, e todos paid fealty para him. Pursuit de Godhood Eventually Szass Tam craved mais que ruling Thay. Obsessed com ganhando mais poder, ele began a ritual para ascend para godhood. Quando este ritual falhou spectacularly a poucos decades ago, civil unrest em Thay prompted him para reestablish o zulkir council com members loyal para him. Ele relinquished seu title de regent, embora em reality, o novo zulkirs reported para him. Thesezulkirs dealt com o details de government, deixando him free para pursue novo approaches para attaining godhood. Enquanto Szass Tam remained distracted com finding a diferente maneira para attain godhood, novo rivals systematically overthrew seu sycophant zulkirs. Suddenly ele era novamente part da zulkircouncil com Red Wizards quem saw si mesmos como seu igual a e refused para bow para him como o nation’s ruler. Returning Tyrant Enquanto Szass Tam ainda aspires para godhood, ele não pode bear o loss de political poder para rivals ele views como inferiors. Após anos de plotting, ele novamente se mover para subdue Thay com undead beforecrushing o zulkirs quem oppose him. Se successful, ele’ll retornar Thay para o undead-dominated land ele era sob seu rule. Personality Szass Tam executa a ação longo view em seu muitos plots, alguns de que span lifetimes. Ele é quick para pivot para contingencies quando necessário. BUBBLE CAT STUDIO Enquanto ele enjoys commanding fear em seu Thayan subjects, ele também empunha diplomacy para maintain foreign aliados e é skilled em keeping foes fora balance. Aqueles quem cross Szass Tam mightevoke um de seu lendário rages ou pode earn a nod de appreciation, como de alguém witnessing a clever mover em uma game de strategy. Szass Tam’s Lair Szass Tam’s lair é o Citadel, a fortress no mountainous region de Thaymount. Aqui ele plans seu mau schemes e issues commands para seu underlings.",
           "recharge": ""
         },
         {
-          "name": "Soul Siphon",
-          "description": "Whenever a Humanoid dies within the lair, its soul is immediately consumed by Szass Tam. A Humanoid whose soul is consumed in this way can be brought back to life onlyby a True Resurrection or Wish spell.",
+          "name": "Sifão de Almas",
+          "description": "Sempre que a Humanoide morra a até o lair, seu alma é imediatamente consumed por Szass Tam. A Humanoide cujo alma é consumed em este maneira pode ser trazido de volta para vida onlyby a Ressurreição Verdadeira ou Desejo magia.",
           "recharge": ""
         },
         {
-          "name": "Whispers of Necromancy",
-          "description": "Whenever a creature within 1 mile of the lair casts a Necromancy spell, Szass Tam knows the spell and the identity of the creature that cast it. If Szass Tam is destroyed or moves his lair elsewhere, these effects end immediately. These effects resume if Szass Tam gains a new body (see his Spirit Jar trait).",
+          "name": "Sussurros da Necromancia",
+          "description": "Sempre que a criatura a até 1 km de lair conjura a Necromancy, Szass Tam conhece o magia e o identity de criatura que conjurar ele. Se Szass Tam é destruído ou se mover seu lair elsewhere, estes efeitos fim imediatamente. Estes efeitos resume se Szass Tam ganha a novo corpo (ver seu Espírito Jar traço).",
           "recharge": ""
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
-      "lore": "Equipamento: Trident",
+      "lore": "Equipamento: Tridente",
       "tags": [
         "Morto-vivo",
-        "ND 18"
+        "ND 18",
+        "Arisen Sarrukh"
       ]
     },
     {
@@ -414,7 +416,7 @@
       "name": "Szass Tam",
       "size": "Médio",
       "type": "Morto-vivo",
-      "subtype": "Wizard",
+      "subtype": "Mago",
       "alignment": "Leal e Mau",
       "habitat": "",
       "treasure": "",
@@ -424,7 +426,7 @@
       "initiativeBonus": 16,
       "hp": 397,
       "hitDice": "53d8 + 159",
-      "speed": "30 ft., Fly 30 ft. Mod Save",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 12,
         "dex": 14,
@@ -441,79 +443,79 @@
         "wis": 11,
         "cha": null
       },
-      "skills": "Arcana +20, Insight +11, Investigation +13, Perception +11",
+      "skills": "Arcanismo +20, Intuição +11, Investigação +13, Percepção +11",
       "vulnerabilities": "",
-      "resistances": "Cold, Lightning",
-      "damageImmunities": "Necrotic, Poison",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Paralyzed, Poisoned",
-      "senses": "Passive Perception 21",
-      "languages": "All",
+      "resistances": "Gélido, Elétrico",
+      "damageImmunities": "Necrótico, Veneno",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Paralisado, Envenenado",
+      "senses": "Percepção Passiva 21",
+      "languages": "Todos",
       "cr": "23",
       "xp": 50000,
       "lairXp": 62000,
       "proficiencyBonus": 7,
       "traits": [
         {
-          "name": "Legendary Resistance",
-          "description": "If Szass Tam fails a saving throw, he can choose to succeed instead.",
-          "recharge": "4/Day, or 5/Day in Lair"
+          "name": "Resistência Lendária",
+          "description": "Se Szass Tam falhar em uma salvaguarda, pode escolher ter sucesso em vez disso.",
+          "recharge": "4/Dia, ou 5/Dia no Covil"
         },
         {
-          "name": "Spirit Jar",
-          "description": "If destroyed, Szass Tam re-forms in 1d10 days if he has a spirit jar, reviving with all his Hit Points. The new body appears in an unoccupied space within Szass Tam’s lair.",
+          "name": "Jarro Espiritual",
+          "description": "Se destruído, Szass Tam re-forms em 1d10 dias se ele tem a espírito jar, revivendo com todos seu Pontos de Vida. O novo corpo aparece em um desocupado espaço a até Szass Tam’s lair.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "Szass Tam makes three attacks, using Paralyzing Touch or Soul-Draining Ray in any combination. He can replace two attacks with a use of Spellcasting to cast Finger ofDeath.",
+          "name": "Ataques Múltiplos",
+          "description": "Szass Tam realiza três ataques, usando Paralyzing Touch ou Alma-Draining Raio em qualquer combinação. Ele pode replace dois ataques com um uso de Conjuração para conjurar Finger ofDeath.",
           "recharge": ""
         },
         {
-          "name": "Paralyzing Touch",
-          "description": "Melee Attack Roll: +13, reach 5 ft. Hit: 16 (3d6 + 6) Cold damage, and the target has the Paralyzed condition until the start of Szass Tam’s next turn.",
+          "name": "Toque Paralisante",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 1,5 m. Acerto: 16 (3d6 + 6) de dano gélido, e o alvo fica com a condição Paralisado até que o início de Szass Tam’s próximo turno.",
           "recharge": ""
         },
         {
-          "name": "Soul-Draining Ray",
-          "description": "Ranged Attack Roll: +13, range 120 ft. Hit: 25 (3d12 + 6) Necrotic damage, and the target has Disadvantage on attack rolls and saving throws until the end of its nextturn.",
+          "name": "Raio de Soul-Draining",
+          "description": "Jogada de Ataque à Distância: +13, alcance 36 m. Acerto: 25 (3d12 + 6) de dano necrótico, e o alvo tem Desvantagem em jogada de ataques e Salvaguarda até o final de seu nextturn.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "Szass Tam casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks): At Will: Detect Magic, Detect Thoughts, Finger of Death, Fireball (level 8 version), Lightning Bolt (level 8 version), Mage Hand, Prestidigitation 2/Day Each: Animate Dead, Dimension Door, Plane Shift 1/Day Each: Power Word Kill, Project Image, Scrying, Sending",
+          "name": "Conjuração",
+          "description": "Szass Tam conjura uma das seguintes magias, usando Inteligência como atributo de conjuração (CD 21 para evitar, +13 para acertar com ataques mágicos): À Vontade: Detectar Magia, Detectar Pensamentos, Dedo da Morte, Bola de Fogo (versão de 8º círculo), Relâmpago (versão de 8º círculo), Mãos Mágicas, Prestidigitação 2/Dia cada: Animar Mortos, Porta Dimensional, Viagem Planar 1/Dia cada: Palavra de Poder: Matar, Projetar Imagem, Vidência, Enviar Mensagem",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "Szass Tam casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.",
+          "name": "Magia Protetora",
+          "description": "Szass Tam conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
           "recharge": ""
         }
       ],
       "legendaryUses": 3,
-      "legendaryNote": "Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Szass Tam can expend a use to take one of the following actions. He regains allexpended uses at the start of each of his turns.",
+      "legendaryNote": "Usos de Ação Lendária: 3 (4 no Covil). Imediatamente após o turno de outra criatura, pode gastar um uso para realizar uma das ações abaixo. Recupera todos os usos gastos no início de cada um de seus turnos.",
       "legendaryActions": [
         {
-          "name": "Deathly Teleport",
-          "description": "Szass Tam teleports up to 60 feet to an unoccupied space he can see, and each creature within 10 feet of the space he left takes 13 (3d8) Necrotic damage.",
+          "name": "Teleporte Mortal",
+          "description": "Szass Tam se teleporta até 18 m para um espaço desocupado ele pode ver, e cada criatura a até 3 m de espaço ele left sofre 13 (3d8) de dano necrótico.",
           "recharge": ""
         },
         {
-          "name": "Disrupt Life",
-          "description": "Constitution Saving Throw: DC 21, each creature that isn’t an Undead in a 20-foot Emanation originating from Szass Tam. Failure: 14 (4d6) Necrotic damage and the creature'sHit Point maximum decreases by an amount equal to the damage taken. Success: Half damage only. Failure or Success: Szass Tam can’t take this action again until the start of his nextturn.",
+          "name": "Perturbar a Vida",
+          "description": "Salvaguarda de Constituição CD 21, cada criatura que não está an Morto-vivo em uma Emanação de 6 m originando-se de Szass Tam. Falha: 14 (4d6) de dano necrótico e a criatura'sHit Ponto máximo decreases por uma quantidade igual a o dano taken. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Szass Tam não pode realizar esta ação novamente até que o início de seu nextturn.",
           "recharge": ""
         },
         {
-          "name": "Withering Magic",
-          "description": "Szass Tam cast Blight or Dispel Magic, using the same spellcasting ability as Spellcasting. ↑",
+          "name": "Magia Definhadora",
+          "description": "Szass Tam conjurar Praga ou Dissipar Magia, usando o mesmo atributo de conjuração de Conjuração. ↑",
           "recharge": ""
         }
       ],
-      "lore": "Equipamento: Component Pouch",
+      "lore": "Equipamento: Bolsa de Componentes",
       "tags": [
         "Morto-vivo",
         "ND 23",
@@ -525,7 +527,7 @@
       "name": "Xelnene Thrul",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Wizard",
+      "subtype": "Mago",
       "alignment": "Neutro e Bom",
       "habitat": "",
       "treasure": "",
@@ -535,7 +537,7 @@
       "initiativeBonus": 10,
       "hp": 208,
       "hitDice": "32d8 + 64",
-      "speed": "30 ft. Mod Save",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 18,
@@ -552,13 +554,13 @@
         "wis": 9,
         "cha": null
       },
-      "skills": "Arcana +17, History +11, Perception +9, Persuasion +10",
+      "skills": "Arcanismo +17, História +11, Percepção +9, Persuasão +10",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 19",
-      "languages": "Celestial, Common, Draconic, Infernal",
+      "senses": "Percepção Passiva 19",
+      "languages": "Celestial, Comum, Dracônico, Infernal",
       "cr": "17",
       "xp": 18000,
       "lairXp": null,
@@ -566,38 +568,38 @@
       "traits": [
         {
           "name": "Evocation Sculptor",
-          "description": "When Thrul casts a spell that creates an area of effect, she can choose herself and up to five other creatures she can see, sculpting the spell’s energy around them. Achosen creature automatically succeeds on its saving throw against the spell, and it takes no damage if it would normally take half damage on a successful save.",
+          "description": "Quando Thrul conjura a magia que cria an área de efeito, ela pode escolher si mesma e até cinco outras criaturas ela pode ver, sculpting o magia’s energia ao redor de eles. Achosen criatura automaticamente passa em seu Salvaguarda contra o, e ele sofre nenhum dano se ele iria normalmente sofrer metade do dano em caso de sucesso.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "Thrul has Advantage on saving throws against spells and other magical effects.",
+          "name": "Resistência à Magia",
+          "description": "Thrul tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "Thrul makes four Arcane Burst attacks. She can replace two attacks with a use of Spellcasting to cast Fireball (level 5 version) or Lightning Bolt (level 5 version).",
+          "name": "Ataques Múltiplos",
+          "description": "Thrul realiza quatro ataques de Explosão Arcana. Ela pode replace dois ataques com um uso de Conjuração para conjurar Bola de Fogo (versão de 5º círculo) ou Relâmpago (versão de 5º círculo).",
           "recharge": ""
         },
         {
-          "name": "Arcane Burst",
-          "description": "Melee or Ranged Attack Roll: +11, reach 5 ft. or range 120 ft. Hit: 32 (5d10 + 5) Force damage.",
+          "name": "Explosão Arcana",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +11, alcance 1,5 m ou alcance 36 m. Acerto: 32 (5d10 + 5) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "Thrul casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 19): At Will: Alter Self, Detect Magic, Fireball (level 5 version), Illusory Script, Lightning Bolt (level 5 version), Mage Armor (included in AC), Mage Hand, Prestidigitation 2/Day Each: Demiplane, Modify Memory, Scrying, Sending, Teleport 1/Day Each: Chain Lightning, Sunburst",
+          "name": "Conjuração",
+          "description": "Thrul conjura uma das seguintes magias, usando Inteligência como atributo de conjuração (CD 19 para evitar): À Vontade: Alter Self, Detectar Magia, Bola de Fogo (versão de 5º círculo), Escrita Ilusória, Relâmpago (versão de 5º círculo), Mage Armadura (included em CA), Mãos Mágicas, Prestidigitação 2/Dia cada: Semiplano, Modificar Memória, Vidência, Enviar Mensagem, Teletransporte 1/Dia cada: Chain elétrico, Explosão Solar",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "Thrul casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "Thrul conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,

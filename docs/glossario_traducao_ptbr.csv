@@ -1,244 +1,244 @@
 id,livro_origem,nome_en,nome_pt_sugerido,status_regra,tipo_atual,subtipo_en,tamanho,nd,habitat_en,habitat_pt,tesouro_en,tesouro_pt,revisado
-au-abjurer-archmage,Arcana Unleashed,Abjurer Archmage,Abjurer Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-abjurer-archmage,Arcana Unleashed,Abjurer Archmage,Arquimago Abjurador,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
 au-baelnorn,Arcana Unleashed,Baelnorn,Baelnorn,Manter ou revisar,Morto-vivo,Wizard,Médio,18,,,,,REVISAR
-au-battle-familiar,Arcana Unleashed,Battle Familiar,Battle Familiar,Revisar tradução manual,Celestial,,Médio,0,,,,,REVISAR
-au-conjurer-archmage,Arcana Unleashed,Conjurer Archmage,Conjurer Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-battle-familiar,Arcana Unleashed,Battle Familiar,Familiar de Batalha,Oficial D&D/WoW PT-BR,Celestial,,Médio,0,,,,,REVISAR
+au-conjurer-archmage,Arcana Unleashed,Conjurer Archmage,Arquimago Conjurador,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
 au-darkenbeast,Arcana Unleashed,Darkenbeast,Darkenbeast,Manter ou revisar,Monstruosidade,,Médio,4,,,,,REVISAR
-au-dinosaur-spirit,Arcana Unleashed,Dinosaur Spirit,Dinosaur Espírito,Sugestão D&D PT-BR,Besta,Dinosaur,Enorme,0,,,,,REVISAR
-au-diviner-archmage,Arcana Unleashed,Diviner Archmage,Diviner Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
-au-enchanter-archmage,Arcana Unleashed,Enchanter Archmage,Enchanter Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
-au-evoker-archmage,Arcana Unleashed,Evoker Archmage,Evoker Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
-au-groundling-grunt,Arcana Unleashed,Groundling Grunt,Groundling Grunt,Revisar tradução manual,Monstruosidade,,Médio,1,,,,,REVISAR
-au-groundling-slayer,Arcana Unleashed,Groundling Slayer,Groundling Slayer,Revisar tradução manual,Monstruosidade,,Médio,3,,,,,REVISAR
-au-groundling-stalker,Arcana Unleashed,Groundling Stalker,Groundling Stalker,Revisar tradução manual,Monstruosidade,,Médio,2,,,,,REVISAR
-au-illusionist-archmage,Arcana Unleashed,Illusionist Archmage,Illusionist Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
-au-living-cone-of-cold,Arcana Unleashed,Living Cone of Cold,Living Cone of Cold,Revisar tradução manual,Constructo,,Grande,7,,,,,REVISAR
-au-living-thunderwave,Arcana Unleashed,Living Thunderwave,Living Thunderwave,Revisar tradução manual,Constructo,,Médio,1,,,,,REVISAR
-au-living-vitriolic-sphere,Arcana Unleashed,Living Vitriolic Sphere,Living Vitriolic Sphere,Revisar tradução manual,Constructo,,Grande,5,,,,,REVISAR
-au-necromancer-archmage,Arcana Unleashed,Necromancer Archmage,Necromancer Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
-au-plant-spirit,Arcana Unleashed,Plant Spirit,Plant Espírito,Sugestão D&D PT-BR,Planta,,Grande,0,,,,,REVISAR
-au-spellguard,Arcana Unleashed,Spellguard,Spellguard,Manter ou revisar,Humanoide,ou Pequeno,Médio,5,,,,,REVISAR
+au-dinosaur-spirit,Arcana Unleashed,Dinosaur Spirit,Espírito de Dinossauro,Oficial D&D/WoW PT-BR,Besta,Dinosaur,Enorme,0,,,,,REVISAR
+au-diviner-archmage,Arcana Unleashed,Diviner Archmage,Arquimago Adivinho,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-enchanter-archmage,Arcana Unleashed,Enchanter Archmage,Arquimago Encantador,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-evoker-archmage,Arcana Unleashed,Evoker Archmage,Arquimago Evocador,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-groundling-grunt,Arcana Unleashed,Groundling Grunt,Soldado Subterrâneo,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,1,,,,,REVISAR
+au-groundling-slayer,Arcana Unleashed,Groundling Slayer,Algoz Subterrâneo,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,3,,,,,REVISAR
+au-groundling-stalker,Arcana Unleashed,Groundling Stalker,Espreitador Subterrâneo,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,2,,,,,REVISAR
+au-illusionist-archmage,Arcana Unleashed,Illusionist Archmage,Arquimago Ilusionista,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-living-cone-of-cold,Arcana Unleashed,Living Cone of Cold,Cone de Frio Vivo,Revisar tradução manual,Constructo,,Grande,7,,,,,REVISAR
+au-living-thunderwave,Arcana Unleashed,Living Thunderwave,Onda Trovejante Viva,Revisar tradução manual,Constructo,,Médio,1,,,,,REVISAR
+au-living-vitriolic-sphere,Arcana Unleashed,Living Vitriolic Sphere,Esfera Vitriólica Viva,Revisar tradução manual,Constructo,,Grande,5,,,,,REVISAR
+au-necromancer-archmage,Arcana Unleashed,Necromancer Archmage,Arquimago Necromante,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-plant-spirit,Arcana Unleashed,Plant Spirit,Espírito de Planta,Oficial D&D/WoW PT-BR,Planta,,Grande,0,,,,,REVISAR
+au-spellguard,Arcana Unleashed,Spellguard,Guarda-Feitiço,Oficial D&D/WoW PT-BR,Humanoide,ou Pequeno,Médio,5,,,,,REVISAR
 au-taisus,Arcana Unleashed,Taisus,Taisus,Manter ou revisar,Aberração,,Enorme,19,,,,,REVISAR
-au-transmuter-archmage,Arcana Unleashed,Transmuter Archmage,Transmuter Arquimago,Sugestão D&D PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
+au-transmuter-archmage,Arcana Unleashed,Transmuter Archmage,Arquimago Transmutador,Oficial D&D/WoW PT-BR,Humanoide,"Wizard, ou Pequeno",Médio,15,,,,,REVISAR
 au-venger,Arcana Unleashed,Venger,Venger,Manter ou revisar,Corruptor,,Médio,17,,,,,REVISAR
-au-vestige-companion,Arcana Unleashed,Vestige Companion,Vestige Companion,Revisar tradução manual,Celestial,,Pequeno,0,,,,,REVISAR
-auc-ash-elemental,Arcana Unleashed Compendium,Ash Elemental,Cinzas Elemental,Sugestão D&D PT-BR,Elemental,fire/earth,Grande,6,,,,,REVISAR
+au-vestige-companion,Arcana Unleashed,Vestige Companion,Companheiro Vestígio,Oficial D&D/WoW PT-BR,Celestial,,Pequeno,0,,,,,REVISAR
+auc-ash-elemental,Arcana Unleashed Compendium,Ash Elemental,Elemental de Cinzas,Oficial D&D/WoW PT-BR,Elemental,fire/earth,Grande,6,,,,,REVISAR
 auc-astral-panther,Arcana Unleashed Compendium,Astral Panther,Astral Panther,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-awakened-cactus,Arcana Unleashed Compendium,Awakened Cactus,Desperto(a) Cactus,Sugestão D&D PT-BR,Planta,,Grande,1,,,,,REVISAR
-auc-awakened-flower,Arcana Unleashed Compendium,Awakened Flower,Desperto(a) Flower,Sugestão D&D PT-BR,Planta,,Miúdo,0,,,,,REVISAR
-auc-awakened-grass,Arcana Unleashed Compendium,Awakened Grass,Desperto(a) Grass,Sugestão D&D PT-BR,Planta,,Médio,1/4,,,,,REVISAR
-auc-awakened-moss,Arcana Unleashed Compendium,Awakened Moss,Desperto(a) Moss,Sugestão D&D PT-BR,Planta,,Pequeno,1/8,,,,,REVISAR
-auc-awakened-snaptrap,Arcana Unleashed Compendium,Awakened Snaptrap,Desperto(a) Snaptrap,Sugestão D&D PT-BR,Planta,,Médio,1/2,,,,,REVISAR
-auc-awakened-thornbush,Arcana Unleashed Compendium,Awakened Thornbush,Desperto(a) Thornbush,Sugestão D&D PT-BR,Planta,,Pequeno,1/4,,,,,REVISAR
-auc-awakened-vine,Arcana Unleashed Compendium,Awakened Vine,Desperto(a) Vine,Sugestão D&D PT-BR,Planta,,Médio,1/8,,,,,REVISAR
-auc-bat-of-the-below,Arcana Unleashed Compendium,Bat of the Below,Bat of the Below,Revisar tradução manual,Fada,,Grande,12,,,,,REVISAR
-auc-bathing-spirit,Arcana Unleashed Compendium,Bathing Spirit,Bathing Espírito,Sugestão D&D PT-BR,Elemental,water,Miúdo,1,,,,,REVISAR
-auc-bear-of-the-arctic,Arcana Unleashed Compendium,Bear of the Arctic,Bear of the Arctic,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-blowing-spirit,Arcana Unleashed Compendium,Blowing Spirit,Blowing Espírito,Sugestão D&D PT-BR,Elemental,air,Miúdo,1,,,,,REVISAR
-auc-burning-spirit,Arcana Unleashed Compendium,Burning Spirit,Burning Espírito,Sugestão D&D PT-BR,Elemental,fire,Miúdo,1,,,,,REVISAR
-auc-burying-spirit,Arcana Unleashed Compendium,Burying Spirit,Burying Espírito,Sugestão D&D PT-BR,Elemental,earth,Miúdo,1,,,,,REVISAR
-auc-chaos-elemental,Arcana Unleashed Compendium,Chaos Elemental,Chaos Elemental,Sugestão D&D PT-BR,Elemental,all elements,Imenso,22,,,,,REVISAR
-auc-cloudweb-tarantula,Arcana Unleashed Compendium,Cloudweb Tarantula,Cloudweb Tarântula,Sugestão D&D PT-BR,Monstruosidade,,Imenso,12,,,,,REVISAR
-auc-coyote-of-the-desert,Arcana Unleashed Compendium,Coyote of the Desert,Coyote of the Desert,Revisar tradução manual,Fada,shapechanger,Pequeno,12,,,,,REVISAR
-auc-crab-of-the-coast,Arcana Unleashed Compendium,Crab of the Coast,Crab of the Coast,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
-auc-crimson-hag,Arcana Unleashed Compendium,Crimson Hag,Crimson Hag,Revisar tradução manual,Fada,,Médio,4,,,,,REVISAR
-auc-desert-hag,Arcana Unleashed Compendium,Desert Hag,Desert Hag,Revisar tradução manual,Fada,,Grande,2,,,,,REVISAR
-auc-dragon-of-the-swamp,Arcana Unleashed Compendium,Dragon of the Swamp,Dragon of the Swamp,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-drought-elemental,Arcana Unleashed Compendium,Drought Elemental,Drought Elemental,Sugestão D&D PT-BR,Elemental,fire/air/earth,Enorme,12,,,,,REVISAR
+auc-awakened-cactus,Arcana Unleashed Compendium,Awakened Cactus,Cacto Desperto,Oficial D&D/WoW PT-BR,Planta,,Grande,1,,,,,REVISAR
+auc-awakened-flower,Arcana Unleashed Compendium,Awakened Flower,Flor Desperta,Oficial D&D/WoW PT-BR,Planta,,Miúdo,0,,,,,REVISAR
+auc-awakened-grass,Arcana Unleashed Compendium,Awakened Grass,Grama Desperta,Oficial D&D/WoW PT-BR,Planta,,Médio,1/4,,,,,REVISAR
+auc-awakened-moss,Arcana Unleashed Compendium,Awakened Moss,Musgo Desperto,Oficial D&D/WoW PT-BR,Planta,,Pequeno,1/8,,,,,REVISAR
+auc-awakened-snaptrap,Arcana Unleashed Compendium,Awakened Snaptrap,Planta-Armadilha Desperta,Oficial D&D/WoW PT-BR,Planta,,Médio,1/2,,,,,REVISAR
+auc-awakened-thornbush,Arcana Unleashed Compendium,Awakened Thornbush,Espinheiro Desperto,Oficial D&D/WoW PT-BR,Planta,,Pequeno,1/4,,,,,REVISAR
+auc-awakened-vine,Arcana Unleashed Compendium,Awakened Vine,Vinha Desperta,Oficial D&D/WoW PT-BR,Planta,,Médio,1/8,,,,,REVISAR
+auc-bat-of-the-below,Arcana Unleashed Compendium,Bat of the Below,Morcego das Profundezas,Revisar tradução manual,Fada,,Grande,12,,,,,REVISAR
+auc-bathing-spirit,Arcana Unleashed Compendium,Bathing Spirit,Espírito Banhista,Sugestão D&D PT-BR,Elemental,water,Miúdo,1,,,,,REVISAR
+auc-bear-of-the-arctic,Arcana Unleashed Compendium,Bear of the Arctic,Urso do Ártico,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-blowing-spirit,Arcana Unleashed Compendium,Blowing Spirit,Espírito Soprador,Sugestão D&D PT-BR,Elemental,air,Miúdo,1,,,,,REVISAR
+auc-burning-spirit,Arcana Unleashed Compendium,Burning Spirit,Espírito Flamejante,Oficial D&D/WoW PT-BR,Elemental,fire,Miúdo,1,,,,,REVISAR
+auc-burying-spirit,Arcana Unleashed Compendium,Burying Spirit,Espírito Sepultador,Oficial D&D/WoW PT-BR,Elemental,earth,Miúdo,1,,,,,REVISAR
+auc-chaos-elemental,Arcana Unleashed Compendium,Chaos Elemental,Elemental do Caos,Oficial D&D/WoW PT-BR,Elemental,all elements,Imenso,22,,,,,REVISAR
+auc-cloudweb-tarantula,Arcana Unleashed Compendium,Cloudweb Tarantula,Tarântula Teia-de-Nuvem,Sugestão D&D PT-BR,Monstruosidade,,Imenso,12,,,,,REVISAR
+auc-coyote-of-the-desert,Arcana Unleashed Compendium,Coyote of the Desert,Coiote do Deserto,Revisar tradução manual,Fada,shapechanger,Pequeno,12,,,,,REVISAR
+auc-crab-of-the-coast,Arcana Unleashed Compendium,Crab of the Coast,Caranguejo da Costa,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
+auc-crimson-hag,Arcana Unleashed Compendium,Crimson Hag,Bruxa Carmesim,Revisar tradução manual,Fada,,Médio,4,,,,,REVISAR
+auc-desert-hag,Arcana Unleashed Compendium,Desert Hag,Bruxa do Deserto,Revisar tradução manual,Fada,,Grande,2,,,,,REVISAR
+auc-dragon-of-the-swamp,Arcana Unleashed Compendium,Dragon of the Swamp,Dragão do Pântano,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-drought-elemental,Arcana Unleashed Compendium,Drought Elemental,Elemental da Seca,Oficial D&D/WoW PT-BR,Elemental,fire/air/earth,Enorme,12,,,,,REVISAR
 auc-drowning-elemental,Arcana Unleashed Compendium,Drowning Elemental,Drowning Elemental,Sugestão D&D PT-BR,Elemental,water,Médio,9,,,,,REVISAR
-auc-eagle-of-the-sun,Arcana Unleashed Compendium,Eagle of the Sun,Eagle of the Sun,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-elder-treant,Arcana Unleashed Compendium,Elder Treant,Elder Treant,Revisar tradução manual,Planta,,Imenso,17,,,,,REVISAR
-auc-evergreen-treant,Arcana Unleashed Compendium,Evergreen Treant,Evergreen Treant,Revisar tradução manual,Planta,,Enorme,13,,,,,REVISAR
-auc-fire-giant-incinerator,Arcana Unleashed Compendium,Fire Giant Incinerator,Fogo Gigante Incinerator,Sugestão D&D PT-BR,Gigante,fire giant,Enorme,17,,,,,REVISAR
+auc-eagle-of-the-sun,Arcana Unleashed Compendium,Eagle of the Sun,Águia do Sol,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-elder-treant,Arcana Unleashed Compendium,Elder Treant,Ente Ancião,Oficial D&D/WoW PT-BR,Planta,,Imenso,17,,,,,REVISAR
+auc-evergreen-treant,Arcana Unleashed Compendium,Evergreen Treant,Ente Perene,Revisar tradução manual,Planta,,Enorme,13,,,,,REVISAR
+auc-fire-giant-incinerator,Arcana Unleashed Compendium,Fire Giant Incinerator,Gigante do Fogo Incinerador,Sugestão D&D PT-BR,Gigante,fire giant,Enorme,17,,,,,REVISAR
 auc-fog-elemental,Arcana Unleashed Compendium,Fog Elemental,Fog Elemental,Sugestão D&D PT-BR,Elemental,air/water,Grande,6,,,,,REVISAR
-auc-frost-giant-winter-herald,Arcana Unleashed Compendium,Frost Giant Winter Herald,Gélido Gigante Winter Herald,Sugestão D&D PT-BR,Gigante,frost giant,Enorme,16,,,,,REVISAR
-auc-frostbite-spider,Arcana Unleashed Compendium,Frostbite Spider,Frostbite Aranha,Sugestão D&D PT-BR,Fada,,Grande,5,,,,,REVISAR
-auc-gem-hurler,Arcana Unleashed Compendium,Gem Hurler,Gem Hurler,Revisar tradução manual,Elemental,earth,Grande,8,,,,,REVISAR
-auc-geyser-elemental,Arcana Unleashed Compendium,Geyser Elemental,Geyser Elemental,Sugestão D&D PT-BR,Elemental,water/fire/earth,Enorme,12,,,,,REVISAR
-auc-giant-pitcher-plant,Arcana Unleashed Compendium,Giant Pitcher Plant,Gigante Pitcher Plant,Sugestão D&D PT-BR,Planta,,Grande,3,,,,,REVISAR
+auc-frost-giant-winter-herald,Arcana Unleashed Compendium,Frost Giant Winter Herald,Gigante do Gelo Arauto do Inverno,Sugestão D&D PT-BR,Gigante,frost giant,Enorme,16,,,,,REVISAR
+auc-frostbite-spider,Arcana Unleashed Compendium,Frostbite Spider,Aranha Gélida,Sugestão D&D PT-BR,Fada,,Grande,5,,,,,REVISAR
+auc-gem-hurler,Arcana Unleashed Compendium,Gem Hurler,Arremessador de Gemas,Revisar tradução manual,Elemental,earth,Grande,8,,,,,REVISAR
+auc-geyser-elemental,Arcana Unleashed Compendium,Geyser Elemental,Elemental de Gêiser,Oficial D&D/WoW PT-BR,Elemental,water/fire/earth,Enorme,12,,,,,REVISAR
+auc-giant-pitcher-plant,Arcana Unleashed Compendium,Giant Pitcher Plant,Planta-Jarro Gigante,Sugestão D&D PT-BR,Planta,,Grande,3,,,,,REVISAR
 auc-glowshard,Arcana Unleashed Compendium,Glowshard,Glowshard,Manter ou revisar,Celestial,,Miúdo,1/2,,,,,REVISAR
-auc-gnoll-beastmage,Arcana Unleashed Compendium,Gnoll Beastmage,Gnoll Beastmage,Revisar tradução manual,Humanoide,gnoll,Médio,3,,,,,REVISAR
-auc-goblin-wind-rouser,Arcana Unleashed Compendium,Goblin Wind Rouser,Goblin Wind Rouser,Revisar tradução manual,Humanoide,goblin,Pequeno,1,,,,,REVISAR
-auc-greatmother-oak,Arcana Unleashed Compendium,Greatmother Oak,Greatmother Oak,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-green-giant,Arcana Unleashed Compendium,Green Giant,Green Gigante,Sugestão D&D PT-BR,Gigante,,Enorme,6,,,,,REVISAR
-auc-green-giant-warden,Arcana Unleashed Compendium,Green Giant Warden,Green Gigante Guardião,Sugestão D&D PT-BR,Gigante,green giant,Enorme,11,,,,,REVISAR
-auc-howling-hag,Arcana Unleashed Compendium,Howling Hag,Howling Hag,Revisar tradução manual,Fada,,Médio,6,,,,,REVISAR
-auc-ice-elemental,Arcana Unleashed Compendium,Ice Elemental,Gelo Elemental,Sugestão D&D PT-BR,Elemental,water/air,Grande,6,,,,,REVISAR
+auc-gnoll-beastmage,Arcana Unleashed Compendium,Gnoll Beastmage,Fera-Mago Gnoll,Revisar tradução manual,Humanoide,gnoll,Médio,3,,,,,REVISAR
+auc-goblin-wind-rouser,Arcana Unleashed Compendium,Goblin Wind Rouser,Despertador dos Ventos Goblin,Revisar tradução manual,Humanoide,goblin,Pequeno,1,,,,,REVISAR
+auc-greatmother-oak,Arcana Unleashed Compendium,Greatmother Oak,Grande Carvalho-Mãe,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-green-giant,Arcana Unleashed Compendium,Green Giant,Gigante Verde,Sugestão D&D PT-BR,Gigante,,Enorme,6,,,,,REVISAR
+auc-green-giant-warden,Arcana Unleashed Compendium,Green Giant Warden,Guardião Gigante Verde,Sugestão D&D PT-BR,Gigante,green giant,Enorme,11,,,,,REVISAR
+auc-howling-hag,Arcana Unleashed Compendium,Howling Hag,Bruxa Uivante,Revisar tradução manual,Fada,,Médio,6,,,,,REVISAR
+auc-ice-elemental,Arcana Unleashed Compendium,Ice Elemental,Elemental do Gelo,Oficial D&D/WoW PT-BR,Elemental,water/air,Grande,6,,,,,REVISAR
 auc-ice-golem-armor,Arcana Unleashed Compendium,Ice Golem Armor,Gelo Golem Armor,Sugestão D&D PT-BR,Constructo,,Imenso,12,,,,,REVISAR
-auc-kobold-dirtclaw,Arcana Unleashed Compendium,Kobold Dirtclaw,Kobold Dirtclaw,Revisar tradução manual,Humanoide,kobold,Pequeno,2,,,,,REVISAR
+auc-kobold-dirtclaw,Arcana Unleashed Compendium,Kobold Dirtclaw,Garra-da-Terra Kobold,Revisar tradução manual,Humanoide,kobold,Pequeno,2,,,,,REVISAR
 auc-lava-elemental,Arcana Unleashed Compendium,Lava Elemental,Lava Elemental,Sugestão D&D PT-BR,Elemental,earth/fire,Grande,6,,,,,REVISAR
 auc-lava-golem-armor,Arcana Unleashed Compendium,Lava Golem Armor,Lava Golem Armor,Sugestão D&D PT-BR,Constructo,,Imenso,12,,,,,REVISAR
-auc-lavaworm,Arcana Unleashed Compendium,Lavaworm,Lavaworm,Manter ou revisar,Monstruosidade,,Imenso,20,,,,,REVISAR
+auc-lavaworm,Arcana Unleashed Compendium,Lavaworm,Verme de Lava,Manter ou revisar,Monstruosidade,,Imenso,20,,,,,REVISAR
 auc-lightning-elemental,Arcana Unleashed Compendium,Lightning Elemental,Lightning Elemental,Sugestão D&D PT-BR,Elemental,air/fire,Grande,6,,,,,REVISAR
-auc-living-miracle,Arcana Unleashed Compendium,Living Miracle,Living Miracle,Revisar tradução manual,Celestial,,Enorme,13,,,,,REVISAR
-auc-magma-elemental,Arcana Unleashed Compendium,Magma Elemental,Magma Elemental,Sugestão D&D PT-BR,Elemental,earth/fire,Enorme,13,,,,,REVISAR
-auc-magmin-tunneler,Arcana Unleashed Compendium,Magmin Tunneler,Magmin Tunneler,Revisar tradução manual,Elemental,earth/fire,Médio,3,,,,,REVISAR
+auc-living-miracle,Arcana Unleashed Compendium,Living Miracle,Milagre Vivo,Oficial D&D/WoW PT-BR,Celestial,,Enorme,13,,,,,REVISAR
+auc-magma-elemental,Arcana Unleashed Compendium,Magma Elemental,Elemental do Magma,Oficial D&D/WoW PT-BR,Elemental,earth/fire,Enorme,13,,,,,REVISAR
+auc-magmin-tunneler,Arcana Unleashed Compendium,Magmin Tunneler,Escavador Magmin,Revisar tradução manual,Elemental,earth/fire,Médio,3,,,,,REVISAR
 auc-metal-golem-armor,Arcana Unleashed Compendium,Metal Golem Armor,Metal Golem Armor,Sugestão D&D PT-BR,Constructo,,Imenso,12,,,,,REVISAR
-auc-molten-ooze,Arcana Unleashed Compendium,Molten Ooze,Molten Ooze,Revisar tradução manual,Gosma,,Médio,7,,,,,REVISAR
-auc-mud-elemental,Arcana Unleashed Compendium,Mud Elemental,Mud Elemental,Sugestão D&D PT-BR,Elemental,earth/water,Grande,6,,,,,REVISAR
-auc-orc-wartorch,Arcana Unleashed Compendium,Orc Wartorch,Orc Wartorch,Revisar tradução manual,Humanoide,orc,Médio,4,,,,,REVISAR
-auc-primordial-salamander,Arcana Unleashed Compendium,Primordial Salamander,Primordial Salamander,Revisar tradução manual,Elemental,fire,Enorme,10,,,,,REVISAR
+auc-molten-ooze,Arcana Unleashed Compendium,Molten Ooze,Gosma Derretida,Revisar tradução manual,Gosma,,Médio,7,,,,,REVISAR
+auc-mud-elemental,Arcana Unleashed Compendium,Mud Elemental,Elemental de Lama,Oficial D&D/WoW PT-BR,Elemental,earth/water,Grande,6,,,,,REVISAR
+auc-orc-wartorch,Arcana Unleashed Compendium,Orc Wartorch,Tocha de Guerra Orc,Revisar tradução manual,Humanoide,orc,Médio,4,,,,,REVISAR
+auc-primordial-salamander,Arcana Unleashed Compendium,Primordial Salamander,Salamandra Primordial,Revisar tradução manual,Elemental,fire,Enorme,10,,,,,REVISAR
 auc-quicksand-elemental,Arcana Unleashed Compendium,Quicksand Elemental,Quicksand Elemental,Sugestão D&D PT-BR,Elemental,earth/water,Enorme,12,,,,,REVISAR
-auc-ram-of-the-mountain,Arcana Unleashed Compendium,Ram of the Mountain,Ram of the Mountain,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-salamander-inquisitor,Arcana Unleashed Compendium,Salamander Inquisitor,Salamander Inquisitor,Revisar tradução manual,Elemental,fire,Grande,8,,,,,REVISAR
-auc-sand-assassin,Arcana Unleashed Compendium,Sand Assassin,Sand Assassin,Revisar tradução manual,Elemental,"air & earth, no primary",Médio,9,,,,,REVISAR
-auc-sand-elemental,Arcana Unleashed Compendium,Sand Elemental,Sand Elemental,Sugestão D&D PT-BR,Elemental,"air & earth, no primary",Grande,6,,,,,REVISAR
-auc-sandtrap-spider,Arcana Unleashed Compendium,Sandtrap Spider,Sandtrap Aranha,Sugestão D&D PT-BR,Besta,,Médio,2,,,,,REVISAR
-auc-scorch-spider,Arcana Unleashed Compendium,Scorch Spider,Scorch Aranha,Sugestão D&D PT-BR,Elemental,earth/fire,Miúdo,4,,,,,REVISAR
-auc-serpent-of-the-deep,Arcana Unleashed Compendium,Serpent of the Deep,Serpent of the Deep,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
-auc-slag-spirit,Arcana Unleashed Compendium,Slag Spirit,Slag Espírito,Sugestão D&D PT-BR,Elemental,earth/fire,Miúdo,1/2,,,,,REVISAR
+auc-ram-of-the-mountain,Arcana Unleashed Compendium,Ram of the Mountain,Carneiro da Montanha,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-salamander-inquisitor,Arcana Unleashed Compendium,Salamander Inquisitor,Inquisidor Salamandra,Revisar tradução manual,Elemental,fire,Grande,8,,,,,REVISAR
+auc-sand-assassin,Arcana Unleashed Compendium,Sand Assassin,Assassino das Areias,Revisar tradução manual,Elemental,"air & earth, no primary",Médio,9,,,,,REVISAR
+auc-sand-elemental,Arcana Unleashed Compendium,Sand Elemental,Elemental de Areia,Oficial D&D/WoW PT-BR,Elemental,"air & earth, no primary",Grande,6,,,,,REVISAR
+auc-sandtrap-spider,Arcana Unleashed Compendium,Sandtrap Spider,Aranha Armadilha-de-Areia,Sugestão D&D PT-BR,Besta,,Médio,2,,,,,REVISAR
+auc-scorch-spider,Arcana Unleashed Compendium,Scorch Spider,Aranha Abrasadora,Sugestão D&D PT-BR,Elemental,earth/fire,Miúdo,4,,,,,REVISAR
+auc-serpent-of-the-deep,Arcana Unleashed Compendium,Serpent of the Deep,Serpente das Profundezas,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
+auc-slag-spirit,Arcana Unleashed Compendium,Slag Spirit,Espírito de Escória,Oficial D&D/WoW PT-BR,Elemental,earth/fire,Miúdo,1/2,,,,,REVISAR
 auc-slime-elemental,Arcana Unleashed Compendium,Slime Elemental,Slime Elemental,Sugestão D&D PT-BR,Elemental,water/earth,Grande,6,,,,,REVISAR
-auc-sludge-spirit,Arcana Unleashed Compendium,Sludge Spirit,Sludge Espírito,Sugestão D&D PT-BR,Elemental,water/earth,Miúdo,1/2,,,,,REVISAR
-auc-smoke-elemental,Arcana Unleashed Compendium,Smoke Elemental,Smoke Elemental,Sugestão D&D PT-BR,Elemental,fire/air,Grande,6,,,,,REVISAR
-auc-snow-spirit,Arcana Unleashed Compendium,Snow Spirit,Snow Espírito,Sugestão D&D PT-BR,Elemental,water/air,Miúdo,1/2,,,,,REVISAR
-auc-snowman-servant,Arcana Unleashed Compendium,Snowman Servant,Snowman Servant,Revisar tradução manual,Elemental,water/air,Médio,1/4,,,,,REVISAR
-auc-snowman-soldier,Arcana Unleashed Compendium,Snowman Soldier,Snowman Soldier,Revisar tradução manual,Elemental,water/air,Médio,2,,,,,REVISAR
-auc-spark-spirit,Arcana Unleashed Compendium,Spark Spirit,Spark Espírito,Sugestão D&D PT-BR,Elemental,air/fire,Miúdo,1/2,,,,,REVISAR
-auc-spirit-of-light,Arcana Unleashed Compendium,Spirit of Light,Espírito of Light,Sugestão D&D PT-BR,Celestial,,Grande,5,,,,,REVISAR
-auc-squad-of-sprites,Arcana Unleashed Compendium,Squad of Sprites,Squad of Sprites,Revisar tradução manual,Fada,swarm of Tiny fey,Médio,4,,,,,REVISAR
-auc-stallion-of-the-plains,Arcana Unleashed Compendium,Stallion of the Plains,Stallion of the Plains,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-steam-elemental,Arcana Unleashed Compendium,Steam Elemental,Steam Elemental,Sugestão D&D PT-BR,Elemental,"fire & water, no primary",Grande,6,,,,,REVISAR
+auc-sludge-spirit,Arcana Unleashed Compendium,Sludge Spirit,Espírito de Lodo,Sugestão D&D PT-BR,Elemental,water/earth,Miúdo,1/2,,,,,REVISAR
+auc-smoke-elemental,Arcana Unleashed Compendium,Smoke Elemental,Elemental de Fumaça,Oficial D&D/WoW PT-BR,Elemental,fire/air,Grande,6,,,,,REVISAR
+auc-snow-spirit,Arcana Unleashed Compendium,Snow Spirit,Espírito da Neve,Sugestão D&D PT-BR,Elemental,water/air,Miúdo,1/2,,,,,REVISAR
+auc-snowman-servant,Arcana Unleashed Compendium,Snowman Servant,Servo Boneco de Neve,Oficial D&D/WoW PT-BR,Elemental,water/air,Médio,1/4,,,,,REVISAR
+auc-snowman-soldier,Arcana Unleashed Compendium,Snowman Soldier,Soldado Boneco de Neve,Oficial D&D/WoW PT-BR,Elemental,water/air,Médio,2,,,,,REVISAR
+auc-spark-spirit,Arcana Unleashed Compendium,Spark Spirit,Espírito da Faísca,Sugestão D&D PT-BR,Elemental,air/fire,Miúdo,1/2,,,,,REVISAR
+auc-spirit-of-light,Arcana Unleashed Compendium,Spirit of Light,Espírito da Luz,Oficial D&D/WoW PT-BR,Celestial,,Grande,5,,,,,REVISAR
+auc-squad-of-sprites,Arcana Unleashed Compendium,Squad of Sprites,Esquadrão de Sprites,Revisar tradução manual,Fada,swarm of Tiny fey,Médio,4,,,,,REVISAR
+auc-stallion-of-the-plains,Arcana Unleashed Compendium,Stallion of the Plains,Garanhão das Planícies,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-steam-elemental,Arcana Unleashed Compendium,Steam Elemental,Elemental de Vapor,Oficial D&D/WoW PT-BR,Elemental,"fire & water, no primary",Grande,6,,,,,REVISAR
 auc-stone-golem-armor,Arcana Unleashed Compendium,Stone Golem Armor,Pedra Golem Armor,Sugestão D&D PT-BR,Constructo,,Imenso,12,,,,,REVISAR
-auc-storm-elemental,Arcana Unleashed Compendium,Storm Elemental,Tempestade Elemental,Sugestão D&D PT-BR,Elemental,air/fire/water,Enorme,12,,,,,REVISAR
-auc-storm-hag,Arcana Unleashed Compendium,Storm Hag,Tempestade Hag,Sugestão D&D PT-BR,Fada,,Pequeno,10,,,,,REVISAR
-auc-summit-elemental,Arcana Unleashed Compendium,Summit Elemental,Summit Elemental,Sugestão D&D PT-BR,Elemental,earth/air/water,Enorme,12,,,,,REVISAR
-auc-swarm-of-pixies,Arcana Unleashed Compendium,Swarm of Pixies,Enxame de Pixies,Sugestão D&D PT-BR,Fada,swarm of Tiny fey,Médio,2,,,,,REVISAR
+auc-storm-elemental,Arcana Unleashed Compendium,Storm Elemental,Elemental da Tempestade,Oficial D&D/WoW PT-BR,Elemental,air/fire/water,Enorme,12,,,,,REVISAR
+auc-storm-hag,Arcana Unleashed Compendium,Storm Hag,Bruxa da Tempestade,Sugestão D&D PT-BR,Fada,,Pequeno,10,,,,,REVISAR
+auc-summit-elemental,Arcana Unleashed Compendium,Summit Elemental,Elemental do Cume,Oficial D&D/WoW PT-BR,Elemental,earth/air/water,Enorme,12,,,,,REVISAR
+auc-swarm-of-pixies,Arcana Unleashed Compendium,Swarm of Pixies,Enxame de Fadinhas,Sugestão D&D PT-BR,Fada,swarm of Tiny fey,Médio,2,,,,,REVISAR
 auc-thornfoul,Arcana Unleashed Compendium,Thornfoul,Thornfoul,Manter ou revisar,Planta,,Grande,7,,,,,REVISAR
-auc-unity-elemental,Arcana Unleashed Compendium,Unity Elemental,Unity Elemental,Sugestão D&D PT-BR,Elemental,all elements,Médio,22,,,,,REVISAR
-auc-volcanic-bull,Arcana Unleashed Compendium,Volcanic Bull,Volcanic Bull,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
-auc-walking-mountain,Arcana Unleashed Compendium,Walking Mountain,Walking Mountain,Revisar tradução manual,Elemental,earth,Imenso,12,,,,,REVISAR
-auc-web-weaver,Arcana Unleashed Compendium,Web Weaver,Web Weaver,Revisar tradução manual,Fada,shapechanger,Grande,12,,,,,REVISAR
-auc-wildfire-boar,Arcana Unleashed Compendium,Wildfire Boar,Wildfire Boar,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
-auc-wildfire-treant,Arcana Unleashed Compendium,Wildfire Treant,Wildfire Treant,Revisar tradução manual,Planta,,Enorme,15,,,,,REVISAR
-auc-wolf-of-the-forest,Arcana Unleashed Compendium,Wolf of the Forest,Wolf of the Forest,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-unity-elemental,Arcana Unleashed Compendium,Unity Elemental,Elemental da Unidade,Oficial D&D/WoW PT-BR,Elemental,all elements,Médio,22,,,,,REVISAR
+auc-volcanic-bull,Arcana Unleashed Compendium,Volcanic Bull,Touro Vulcânico,Revisar tradução manual,Fada,,Imenso,12,,,,,REVISAR
+auc-walking-mountain,Arcana Unleashed Compendium,Walking Mountain,Montanha Ambulante,Revisar tradução manual,Elemental,earth,Imenso,12,,,,,REVISAR
+auc-web-weaver,Arcana Unleashed Compendium,Web Weaver,Tecelã de Teias,Revisar tradução manual,Fada,shapechanger,Grande,12,,,,,REVISAR
+auc-wildfire-boar,Arcana Unleashed Compendium,Wildfire Boar,Javali das Chamas,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
+auc-wildfire-treant,Arcana Unleashed Compendium,Wildfire Treant,Ente das Chamas,Revisar tradução manual,Planta,,Enorme,15,,,,,REVISAR
+auc-wolf-of-the-forest,Arcana Unleashed Compendium,Wolf of the Forest,Lobo da Floresta,Revisar tradução manual,Fada,,Enorme,12,,,,,REVISAR
 aud-abveku,Arcana Unleashed: Deadfall,Abveku,Abveku,Manter ou revisar,Corruptor,Demon,Médio,14,,,,,REVISAR
-aud-arisen-sarrukh,Arcana Unleashed: Deadfall,Arisen Sarrukh,Arisen Sarrukh,Revisar tradução manual,Morto-vivo,,Médio,18,,,,,REVISAR
+aud-arisen-sarrukh,Arcana Unleashed: Deadfall,Arisen Sarrukh,Sarrukh Ressurgido,Revisar tradução manual,Morto-vivo,,Médio,18,,,,,REVISAR
 aud-rendelith,Arcana Unleashed: Deadfall,Rendelith,Rendelith,Manter ou revisar,Corruptor,Demon,Grande,18,,,,,REVISAR
-aud-sarrukh-tyrant,Arcana Unleashed: Deadfall,Sarrukh Tyrant,Sarrukh Tyrant,Revisar tradução manual,Monstruosidade,,Médio,17,,,,,REVISAR
+aud-sarrukh-tyrant,Arcana Unleashed: Deadfall,Sarrukh Tyrant,Tirano Sarrukh,Revisar tradução manual,Monstruosidade,,Médio,17,,,,,REVISAR
 aud-szass-tam,Arcana Unleashed: Deadfall,Szass Tam,Szass Tam,Revisar tradução manual,Morto-vivo,Wizard,Médio,23,,,,,REVISAR
 aud-xelnene-thrul,Arcana Unleashed: Deadfall,Xelnene Thrul,Xelnene Thrul,Revisar tradução manual,Humanoide,Wizard,Médio,17,,,,,REVISAR
-ebfa-boromar-smuggler,Eberron: Forge of the Artificer,Boromar Smuggler,Boromar Smuggler,Revisar tradução manual,Humanoide,Halfling,Pequeno,1/2,,,,,REVISAR
-ebfa-boromar-underboss,Eberron: Forge of the Artificer,Boromar Underboss,Boromar Underboss,Revisar tradução manual,Humanoide,Halfling,Pequeno,8,,,,,REVISAR
-ebfa-cannith-artificer,Eberron: Forge of the Artificer,Cannith Artificer,Cannith Artificer,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
-ebfa-daask-bruiser,Eberron: Forge of the Artificer,Daask Bruiser,Daask Bruiser,Revisar tradução manual,Humanoide,Gnoll,Médio,9,,,,,REVISAR
-ebfa-daask-raider,Eberron: Forge of the Artificer,Daask Raider,Daask Raider,Revisar tradução manual,Humanoide,Gnoll,Médio,1,,,,,REVISAR
-ebfa-dreaming-dark-infiltrator,Eberron: Forge of the Artificer,Dreaming Dark Infiltrator,Dreaming Sombrio Infiltrator,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,7,,,,,REVISAR
-ebfa-dreaming-dark-mindkiller,Eberron: Forge of the Artificer,Dreaming Dark Mindkiller,Dreaming Sombrio Mindkiller,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
-ebfa-emerald-claw-commander,Eberron: Forge of the Artificer,Emerald Claw Commander,Emerald Claw Commander,Revisar tradução manual,Humanoide,ou Pequeno,Médio,4,,,,,REVISAR
-ebfa-emerald-claw-knight,Eberron: Forge of the Artificer,Emerald Claw Knight,Emerald Claw Cavaleiro,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,2,,,,,REVISAR
-ebfa-ghallanda-troubleshooter,Eberron: Forge of the Artificer,Ghallanda Troubleshooter,Ghallanda Troubleshooter,Revisar tradução manual,Humanoide,Halfling,Pequeno,3,,,,,REVISAR
-ebfa-homunculus-servant,Eberron: Forge of the Artificer,Homunculus Servant,Homunculus Servant,Revisar tradução manual,Constructo,,Miúdo,0,,,,,REVISAR
-ebfa-jorasco-medic,Eberron: Forge of the Artificer,Jorasco Medic,Jorasco Medic,Revisar tradução manual,Humanoide,Halfling,Pequeno,4,,,,,REVISAR
-ebfa-kundarak-warden,Eberron: Forge of the Artificer,Kundarak Warden,Kundarak Guardião,Sugestão D&D PT-BR,Humanoide,Anão,Médio,5,,,,,REVISAR
-ebfa-lyrandar-scion,Eberron: Forge of the Artificer,Lyrandar Scion,Lyrandar Scion,Revisar tradução manual,Humanoide,"Khoravar, ou Pequeno",Médio,4,,,,,REVISAR
-ebfa-medani-inquisitive,Eberron: Forge of the Artificer,Medani Inquisitive,Medani Inquisitive,Revisar tradução manual,Humanoide,"Khoravar, ou Pequeno",Médio,3,,,,,REVISAR
-ebfa-orien-enforcer,Eberron: Forge of the Artificer,Orien Enforcer,Orien Enforcer,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
-ebfa-sentinel-marshal,Eberron: Forge of the Artificer,Sentinel Marshal,Sentinela Marshal,Sugestão D&D PT-BR,Humanoide,"Humano, ou Pequeno",Médio,6,,,,,REVISAR
-ebfa-shadow-marked-agent,Eberron: Forge of the Artificer,Shadow-Marked Agent,Sombrio-Marked Agent,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,7,,,,,REVISAR
-ebfa-sivis-scribe,Eberron: Forge of the Artificer,Sivis Scribe,Sivis Scribe,Revisar tradução manual,Humanoide,Gnomo,Pequeno,3,,,,,REVISAR
-ebfa-steel-defender,Eberron: Forge of the Artificer,Steel Defender,Aço Defender,Sugestão D&D PT-BR,Constructo,,Médio,0,,,,,REVISAR
-ebfa-tarkanan-marauder,Eberron: Forge of the Artificer,Tarkanan Marauder,Tarkanan Marauder,Revisar tradução manual,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
-ebfa-tarkanan-ruffian,Eberron: Forge of the Artificer,Tarkanan Ruffian,Tarkanan Ruffian,Revisar tradução manual,Humanoide,ou Pequeno,Médio,1,,,,,REVISAR
-ebfa-tharashk-hunter,Eberron: Forge of the Artificer,Tharashk Hunter,Tharashk Hunter,Revisar tradução manual,Humanoide,"Humano ou Orc, ou Pequeno",Médio,6,,,,,REVISAR
-ebfa-umbragen-shadow-walker,Eberron: Forge of the Artificer,Umbragen Shadow-Walker,Umbragen Sombrio-Walker,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,9,,,,,REVISAR
-ebfa-vadalis-heir,Eberron: Forge of the Artificer,Vadalis Heir,Vadalis Heir,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
-ebfa-vulkoori-stingblade,Eberron: Forge of the Artificer,Vulkoori Stingblade,Vulkoori Stingblade,Revisar tradução manual,Humanoide,Elfo,Médio,1/2,,,,,REVISAR
-ebfa-vulkoori-venom-priest,Eberron: Forge of the Artificer,Vulkoori Venom-Priest,Vulkoori Venom-Sacerdote,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,2,,,,,REVISAR
+ebfa-boromar-smuggler,Eberron: Forge of the Artificer,Boromar Smuggler,Contrabandista Boromar,Revisar tradução manual,Humanoide,Halfling,Pequeno,1/2,,,,,REVISAR
+ebfa-boromar-underboss,Eberron: Forge of the Artificer,Boromar Underboss,Subchefe Boromar,Revisar tradução manual,Humanoide,Halfling,Pequeno,8,,,,,REVISAR
+ebfa-cannith-artificer,Eberron: Forge of the Artificer,Cannith Artificer,Artífice Cannith,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
+ebfa-daask-bruiser,Eberron: Forge of the Artificer,Daask Bruiser,Brutamontes Daask,Revisar tradução manual,Humanoide,Gnoll,Médio,9,,,,,REVISAR
+ebfa-daask-raider,Eberron: Forge of the Artificer,Daask Raider,Incursor Daask,Revisar tradução manual,Humanoide,Gnoll,Médio,1,,,,,REVISAR
+ebfa-dreaming-dark-infiltrator,Eberron: Forge of the Artificer,Dreaming Dark Infiltrator,Infiltrador das Trevas Sonhadoras,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,7,,,,,REVISAR
+ebfa-dreaming-dark-mindkiller,Eberron: Forge of the Artificer,Dreaming Dark Mindkiller,Assassino Mental das Trevas Sonhadoras,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
+ebfa-emerald-claw-commander,Eberron: Forge of the Artificer,Emerald Claw Commander,Comandante da Garra Esmeralda,Revisar tradução manual,Humanoide,ou Pequeno,Médio,4,,,,,REVISAR
+ebfa-emerald-claw-knight,Eberron: Forge of the Artificer,Emerald Claw Knight,Cavaleiro da Garra Esmeralda,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,2,,,,,REVISAR
+ebfa-ghallanda-troubleshooter,Eberron: Forge of the Artificer,Ghallanda Troubleshooter,Solucionador Ghallanda,Revisar tradução manual,Humanoide,Halfling,Pequeno,3,,,,,REVISAR
+ebfa-homunculus-servant,Eberron: Forge of the Artificer,Homunculus Servant,Servo Homúnculo,Revisar tradução manual,Constructo,,Miúdo,0,,,,,REVISAR
+ebfa-jorasco-medic,Eberron: Forge of the Artificer,Jorasco Medic,Médico Jorasco,Revisar tradução manual,Humanoide,Halfling,Pequeno,4,,,,,REVISAR
+ebfa-kundarak-warden,Eberron: Forge of the Artificer,Kundarak Warden,Guardião Kundarak,Sugestão D&D PT-BR,Humanoide,Anão,Médio,5,,,,,REVISAR
+ebfa-lyrandar-scion,Eberron: Forge of the Artificer,Lyrandar Scion,Rebento Lyrandar,Revisar tradução manual,Humanoide,"Khoravar, ou Pequeno",Médio,4,,,,,REVISAR
+ebfa-medani-inquisitive,Eberron: Forge of the Artificer,Medani Inquisitive,Inquisitivo Medani,Revisar tradução manual,Humanoide,"Khoravar, ou Pequeno",Médio,3,,,,,REVISAR
+ebfa-orien-enforcer,Eberron: Forge of the Artificer,Orien Enforcer,Executor Orien,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
+ebfa-sentinel-marshal,Eberron: Forge of the Artificer,Sentinel Marshal,Marechal Sentinela,Sugestão D&D PT-BR,Humanoide,"Humano, ou Pequeno",Médio,6,,,,,REVISAR
+ebfa-shadow-marked-agent,Eberron: Forge of the Artificer,Shadow-Marked Agent,Agente Marcado pela Sombra,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,7,,,,,REVISAR
+ebfa-sivis-scribe,Eberron: Forge of the Artificer,Sivis Scribe,Escriba Sivis,Revisar tradução manual,Humanoide,Gnomo,Pequeno,3,,,,,REVISAR
+ebfa-steel-defender,Eberron: Forge of the Artificer,Steel Defender,Defensor de Aço,Sugestão D&D PT-BR,Constructo,,Médio,0,,,,,REVISAR
+ebfa-tarkanan-marauder,Eberron: Forge of the Artificer,Tarkanan Marauder,Saqueador Tarkanan,Revisar tradução manual,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
+ebfa-tarkanan-ruffian,Eberron: Forge of the Artificer,Tarkanan Ruffian,Rufião Tarkanan,Revisar tradução manual,Humanoide,ou Pequeno,Médio,1,,,,,REVISAR
+ebfa-tharashk-hunter,Eberron: Forge of the Artificer,Tharashk Hunter,Caçador Tharashk,Revisar tradução manual,Humanoide,"Humano ou Orc, ou Pequeno",Médio,6,,,,,REVISAR
+ebfa-umbragen-shadow-walker,Eberron: Forge of the Artificer,Umbragen Shadow-Walker,Andarilho das Sombras Umbragen,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,9,,,,,REVISAR
+ebfa-vadalis-heir,Eberron: Forge of the Artificer,Vadalis Heir,Herdeiro Vadalis,Revisar tradução manual,Humanoide,"Humano, ou Pequeno",Médio,4,,,,,REVISAR
+ebfa-vulkoori-stingblade,Eberron: Forge of the Artificer,Vulkoori Stingblade,Lâmina-Ferrão Vulkoori,Revisar tradução manual,Humanoide,Elfo,Médio,1/2,,,,,REVISAR
+ebfa-vulkoori-venom-priest,Eberron: Forge of the Artificer,Vulkoori Venom-Priest,Sacerdote do Veneno Vulkoori,Sugestão D&D PT-BR,Humanoide,Elfo,Médio,2,,,,,REVISAR
 fraf-adult-deep-dragon,FR: Adventures in Faerûn,Adult Deep Dragon,Dragão das Profundezas Adulto,Oficial D&D PT-BR,Dragão,,Enorme,11,,,,,SIM
 fraf-adult-spirit-dragon,FR: Adventures in Faerûn,Adult Spirit Dragon,Dragão Espiritual Adulto,Oficial D&D PT-BR,Dragão,,Enorme,15,,,,,SIM
 fraf-ancient-deep-dragon,FR: Adventures in Faerûn,Ancient Deep Dragon,Dragão das Profundezas Ancião,Oficial D&D PT-BR,Dragão,,Imenso,18,,,,,SIM
 fraf-ancient-spirit-dragon,FR: Adventures in Faerûn,Ancient Spirit Dragon,Dragão Espiritual Ancião,Oficial D&D PT-BR,Dragão,,Imenso,22,,,,,SIM
 fraf-aranea,FR: Adventures in Faerûn,Aranea,Aranea,Manter ou revisar,Monstruosidade,,Médio,2,,,,,REVISAR
-fraf-beast-of-malar,FR: Adventures in Faerûn,Beast of Malar,Beast of Malar,Revisar tradução manual,Monstruosidade,,Médio,11,,,,,REVISAR
+fraf-beast-of-malar,FR: Adventures in Faerûn,Beast of Malar,Besta de Malar,Revisar tradução manual,Monstruosidade,,Médio,11,,,,,REVISAR
 fraf-biha-babir,FR: Adventures in Faerûn,Biha Babir,Biha Babir,Revisar tradução manual,Elemental,Genie,Grande,12,,,,,REVISAR
-fraf-cultist-of-bane,FR: Adventures in Faerûn,Cultist of Bane,Cultista of Bane,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,9,,,,,REVISAR
-fraf-cultist-of-bhaal,FR: Adventures in Faerûn,Cultist of Bhaal,Cultista of Bhaal,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,7,,,,,REVISAR
-fraf-cultist-of-myrkul,FR: Adventures in Faerûn,Cultist of Myrkul,Cultista of Myrkul,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
-fraf-dead-three-scion,FR: Adventures in Faerûn,Dead Three Scion,Dead Three Scion,Revisar tradução manual,Humanoide,ou Pequeno,Médio,16,,,,,REVISAR
-fraf-deep-dragon-wyrmling,FR: Adventures in Faerûn,Deep Dragon Wyrmling,Dragão das Profundezas Filhote,Sugestão D&D PT-BR,Dragão,,Médio,1,,,,,REVISAR
-fraf-domestic-wonder,FR: Adventures in Faerûn,Domestic Wonder,Domestic Wonder,Revisar tradução manual,Constructo,,Médio,0,,,,,REVISAR
-fraf-drow-elite-warrior-of-lolth,FR: Adventures in Faerûn,Drow Elite Warrior of Lolth,Drow Elite Guerreiro of Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,5,,,,,REVISAR
-fraf-drow-mage-of-lolth,FR: Adventures in Faerûn,Drow Mage of Lolth,Drow Mago of Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,7,,,,,REVISAR
-fraf-drow-of-lolth,FR: Adventures in Faerûn,Drow of Lolth,Drow of Lolth,Revisar tradução manual,Humanoide,Elf,Médio,1/4,,,,,REVISAR
-fraf-drow-priestess-of-lolth,FR: Adventures in Faerûn,Drow Priestess of Lolth,Drow Sacerdotisa of Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,8,,,,,REVISAR
-fraf-flying-wonder,FR: Adventures in Faerûn,Flying Wonder,Flying Wonder,Revisar tradução manual,Constructo,,Miúdo,0,,,,,REVISAR
+fraf-cultist-of-bane,FR: Adventures in Faerûn,Cultist of Bane,Cultista de Bane,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,9,,,,,REVISAR
+fraf-cultist-of-bhaal,FR: Adventures in Faerûn,Cultist of Bhaal,Cultista de Bhaal,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,7,,,,,REVISAR
+fraf-cultist-of-myrkul,FR: Adventures in Faerûn,Cultist of Myrkul,Cultista de Myrkul,Sugestão D&D PT-BR,Humanoide,ou Pequeno,Médio,11,,,,,REVISAR
+fraf-dead-three-scion,FR: Adventures in Faerûn,Dead Three Scion,Rebento dos Três Mortos,Revisar tradução manual,Humanoide,ou Pequeno,Médio,16,,,,,REVISAR
+fraf-deep-dragon-wyrmling,FR: Adventures in Faerûn,Deep Dragon Wyrmling,Filhote de Dragão das Profundezas,Sugestão D&D PT-BR,Dragão,,Médio,1,,,,,REVISAR
+fraf-domestic-wonder,FR: Adventures in Faerûn,Domestic Wonder,Maravilha Doméstica,Revisar tradução manual,Constructo,,Médio,0,,,,,REVISAR
+fraf-drow-elite-warrior-of-lolth,FR: Adventures in Faerûn,Drow Elite Warrior of Lolth,Guerreiro de Elite Drow de Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,5,,,,,REVISAR
+fraf-drow-mage-of-lolth,FR: Adventures in Faerûn,Drow Mage of Lolth,Mago Drow de Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,7,,,,,REVISAR
+fraf-drow-of-lolth,FR: Adventures in Faerûn,Drow of Lolth,Drow de Lolth,Revisar tradução manual,Humanoide,Elf,Médio,1/4,,,,,REVISAR
+fraf-drow-priestess-of-lolth,FR: Adventures in Faerûn,Drow Priestess of Lolth,Sacerdotisa Drow de Lolth,Sugestão D&D PT-BR,Humanoide,Elf,Médio,8,,,,,REVISAR
+fraf-flying-wonder,FR: Adventures in Faerûn,Flying Wonder,Maravilha Voadora,Revisar tradução manual,Constructo,,Miúdo,0,,,,,REVISAR
 fraf-karas-chembryl,FR: Adventures in Faerûn,Karas Chembryl,Karas Chembryl,Revisar tradução manual,Humanoide,Human,Médio,8,,,,,REVISAR
 fraf-manshoon,FR: Adventures in Faerûn,Manshoon,Manshoon,Manter ou revisar,Humanoide,"Human, Wizard",Médio,13,,,,,REVISAR
-fraf-nimblewright-guard,FR: Adventures in Faerûn,Nimblewright Guard,Nimblewright Guarda,Sugestão D&D PT-BR,Constructo,,Médio,3,,,,,REVISAR
-fraf-nimblewright-hulk,FR: Adventures in Faerûn,Nimblewright Hulk,Nimblewright Hulk,Revisar tradução manual,Constructo,,Grande,7,,,,,REVISAR
-fraf-nimblewright-steed,FR: Adventures in Faerûn,Nimblewright Steed,Nimblewright Steed,Revisar tradução manual,Constructo,,Grande,2,,,,,REVISAR
-fraf-phaerimm-agent,FR: Adventures in Faerûn,Phaerimm Agent,Phaerimm Agent,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
-fraf-phaerimm-hatchling,FR: Adventures in Faerûn,Phaerimm Hatchling,Phaerimm Hatchling,Revisar tradução manual,Aberração,,Pequeno,1/4,,,,,REVISAR
-fraf-polar-serpent,FR: Adventures in Faerûn,Polar Serpent,Polar Serpent,Revisar tradução manual,Elemental,,Grande,3,,,,,REVISAR
+fraf-nimblewright-guard,FR: Adventures in Faerûn,Nimblewright Guard,Guarda Nimblewright,Sugestão D&D PT-BR,Constructo,,Médio,3,,,,,REVISAR
+fraf-nimblewright-hulk,FR: Adventures in Faerûn,Nimblewright Hulk,Colosso Nimblewright,Revisar tradução manual,Constructo,,Grande,7,,,,,REVISAR
+fraf-nimblewright-steed,FR: Adventures in Faerûn,Nimblewright Steed,Corcel Nimblewright,Revisar tradução manual,Constructo,,Grande,2,,,,,REVISAR
+fraf-phaerimm-agent,FR: Adventures in Faerûn,Phaerimm Agent,Agente Phaerimm,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
+fraf-phaerimm-hatchling,FR: Adventures in Faerûn,Phaerimm Hatchling,Filhote Phaerimm,Revisar tradução manual,Aberração,,Pequeno,1/4,,,,,REVISAR
+fraf-polar-serpent,FR: Adventures in Faerûn,Polar Serpent,Serpente Polar,Revisar tradução manual,Elemental,,Grande,3,,,,,REVISAR
 fraf-queen-forfallen,FR: Adventures in Faerûn,Queen Forfallen,Rainha Forfallen,Sugestão D&D PT-BR,Constructo,,Médio,10,,,,,REVISAR
-fraf-rusted-behemoth,FR: Adventures in Faerûn,Rusted Behemoth,Rusted Behemoth,Revisar tradução manual,Constructo,,Enorme,9,,,,,REVISAR
-fraf-rusted-berserker,FR: Adventures in Faerûn,Rusted Berserker,Rusted Berserker,Revisar tradução manual,Constructo,,Médio,4,,,,,REVISAR
-fraf-rusted-wyrm,FR: Adventures in Faerûn,Rusted Wyrm,Rusted Wyrm,Revisar tradução manual,Constructo,,Imenso,14,,,,,REVISAR
-fraf-sammaster-dracolich-form,FR: Adventures in Faerûn,Sammaster (Dracolich Form),Sammaster (Dracolich Form),Revisar tradução manual,Morto-vivo,,Enorme,22,,,,,REVISAR
-fraf-sammaster-lich-form,FR: Adventures in Faerûn,Sammaster (Lich Form),Sammaster (Lich Form),Revisar tradução manual,Morto-vivo,Wizard,Médio,22,,,,,REVISAR
-fraf-spirit-dragon-wyrmling,FR: Adventures in Faerûn,Spirit Dragon Wyrmling,Dragão Espiritual Filhote,Sugestão D&D PT-BR,Dragão,,Médio,2,,,,,REVISAR
-fraf-spore-of-moander,FR: Adventures in Faerûn,Spore of Moander,Spore of Moander,Revisar tradução manual,Planta,,Enorme,12,,,,,REVISAR
+fraf-rusted-behemoth,FR: Adventures in Faerûn,Rusted Behemoth,Behemoth Enferrujado,Revisar tradução manual,Constructo,,Enorme,9,,,,,REVISAR
+fraf-rusted-berserker,FR: Adventures in Faerûn,Rusted Berserker,Furioso Enferrujado,Revisar tradução manual,Constructo,,Médio,4,,,,,REVISAR
+fraf-rusted-wyrm,FR: Adventures in Faerûn,Rusted Wyrm,Dragão Enferrujado,Revisar tradução manual,Constructo,,Imenso,14,,,,,REVISAR
+fraf-sammaster-dracolich-form,FR: Adventures in Faerûn,Sammaster (Dracolich Form),Sammaster (Forma de Dracolich),Revisar tradução manual,Morto-vivo,,Enorme,22,,,,,REVISAR
+fraf-sammaster-lich-form,FR: Adventures in Faerûn,Sammaster (Lich Form),Sammaster (Forma de Lich),Revisar tradução manual,Morto-vivo,Wizard,Médio,22,,,,,REVISAR
+fraf-spirit-dragon-wyrmling,FR: Adventures in Faerûn,Spirit Dragon Wyrmling,Filhote de Dragão Espiritual,Sugestão D&D PT-BR,Dragão,,Médio,2,,,,,REVISAR
+fraf-spore-of-moander,FR: Adventures in Faerûn,Spore of Moander,Esporo de Moander,Revisar tradução manual,Planta,,Enorme,12,,,,,REVISAR
 fraf-swanmay,FR: Adventures in Faerûn,Swanmay,Swanmay,Manter ou revisar,Fada,,Médio,3,,,,,REVISAR
 fraf-valindra-shadowmantle,FR: Adventures in Faerûn,Valindra Shadowmantle,Valindra Shadowmantle,Revisar tradução manual,Morto-vivo,Wizard,Médio,21,,,,,REVISAR
-fraf-werewyvern,FR: Adventures in Faerûn,Werewyvern,Werewyvern,Manter ou revisar,Dragão,Lycanthrope,Médio,8,,,,,REVISAR
+fraf-werewyvern,FR: Adventures in Faerûn,Werewyvern,Licantropo-Wyvern,Manter ou revisar,Dragão,Lycanthrope,Médio,8,,,,,REVISAR
 fraf-young-deep-dragon,FR: Adventures in Faerûn,Young Deep Dragon,Dragão das Profundezas Jovem,Oficial D&D PT-BR,Dragão,,Grande,5,,,,,SIM
 fraf-young-spirit-dragon,FR: Adventures in Faerûn,Young Spirit Dragon,Dragão Espiritual Jovem,Oficial D&D PT-BR,Dragão,,Grande,8,,,,,SIM
-fraf-zhentilar-paladin-of-bane,FR: Adventures in Faerûn,Zhentilar Paladin of Bane,Zhentilar Paladin of Bane,Revisar tradução manual,Humanoide,ou Pequeno,Médio,4,,,,,REVISAR
-fraf-zhentilar-soldier,FR: Adventures in Faerûn,Zhentilar Soldier,Zhentilar Soldier,Revisar tradução manual,Humanoide,ou Pequeno,Médio,1,,,,,REVISAR
+fraf-zhentilar-paladin-of-bane,FR: Adventures in Faerûn,Zhentilar Paladin of Bane,Paladino Zhentilar de Bane,Revisar tradução manual,Humanoide,ou Pequeno,Médio,4,,,,,REVISAR
+fraf-zhentilar-soldier,FR: Adventures in Faerûn,Zhentilar Soldier,Soldado Zhentilar,Revisar tradução manual,Humanoide,ou Pequeno,Médio,1,,,,,REVISAR
 fraf-zlan,FR: Adventures in Faerûn,Zlan,Zlan,Manter ou revisar,Morto-vivo,Wizard,Enorme,18,,,,,REVISAR
 hotb-animated-flying-sword,Heroes of the Borderlands,Animated Flying Sword,Espada Voadora Animada,Oficial D&D PT-BR,Constructo,,Pequeno,1/4,,,,,SIM
 hotb-bandit,Heroes of the Borderlands,Bandit,Bandido,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,1/8,,,,,SIM
-hotb-bugbear-warrior,Heroes of the Borderlands,Bugbear Warrior,Bugbear Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Médio,1,,,,,SIM
+hotb-bugbear-warrior,Heroes of the Borderlands,Bugbear Warrior,Guerreiro Bugbear,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,1,,,,,SIM
 hotb-carrion-crawler,Heroes of the Borderlands,Carrion Crawler,Rastejador de Carniça,Oficial D&D PT-BR,Monstruosidade,,Grande,2,,,,,SIM
 hotb-commoner,Heroes of the Borderlands,Commoner,Plebeu,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,0,,,,,SIM
 hotb-copper-dragon-wyrmling,Heroes of the Borderlands,Copper Dragon Wyrmling,Filhote de Dragão de Cobre,Oficial D&D PT-BR,Dragão,Metallic,Médio,1,,,,,SIM
 hotb-cultist,Heroes of the Borderlands,Cultist,Cultista,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,1/8,,,,,SIM
-hotb-curate,Heroes of the Borderlands,Curate,Curate,Manter ou revisar,Humanoide,,Médio,6,,,,,REVISAR
+hotb-curate,Heroes of the Borderlands,Curate,Clérigo Curato,Manter ou revisar,Humanoide,,Médio,6,,,,,REVISAR
 hotb-gelatinous-cube,Heroes of the Borderlands,Gelatinous Cube,Cubo Gelatinoso,Oficial D&D PT-BR,Gosma,,Grande,2,,,,,SIM
 hotb-giant-centipede,Heroes of the Borderlands,Giant Centipede,Centopeia Gigante,Oficial D&D PT-BR,Besta,,Pequeno,1/4,,,,,SIM
 hotb-giant-fire-beetle,Heroes of the Borderlands,Giant Fire Beetle,Besouro de Fogo Gigante,Oficial D&D PT-BR,Besta,,Pequeno,0,,,,,SIM
 hotb-giant-spider,Heroes of the Borderlands,Giant Spider,Aranha Gigante,Oficial D&D PT-BR,Besta,,Grande,1,,,,,SIM
 hotb-gnoll-warrior,Heroes of the Borderlands,Gnoll Warrior,Gnoll Guerreiro,Oficial D&D PT-BR,Corruptor,,Médio,1/2,,,,,SIM
 hotb-goblin-boss,Heroes of the Borderlands,Goblin Boss,Chefe Goblin,Oficial D&D PT-BR,Fada,Goblinoid,Pequeno,1,,,,,SIM
-hotb-goblin-warrior,Heroes of the Borderlands,Goblin Warrior,Goblin Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
-hotb-gray-ooze-glob,Heroes of the Borderlands,Gray Ooze Glob,Gray Ooze Glob,Revisar tradução manual,Gosma,,Pequeno,1/2,,,,,REVISAR
+hotb-goblin-warrior,Heroes of the Borderlands,Goblin Warrior,Guerreiro Goblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
+hotb-gray-ooze-glob,Heroes of the Borderlands,Gray Ooze Glob,Glóbulo de Limo Cinzento,Revisar tradução manual,Gosma,,Pequeno,1/2,,,,,REVISAR
 hotb-guard,Heroes of the Borderlands,Guard,Guarda,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,1/8,,,,,SIM
 hotb-guard-captain,Heroes of the Borderlands,Guard Captain,Capitão da Guarda,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,4,,,,,SIM
-hotb-hobgoblin-warrior,Heroes of the Borderlands,Hobgoblin Warrior,Hobgoblin Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Médio,1/2,,,,,SIM
+hotb-hobgoblin-warrior,Heroes of the Borderlands,Hobgoblin Warrior,Guerreiro Hobgoblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,1/2,,,,,SIM
 hotb-ivlis,Heroes of the Borderlands,Ivlis,Ivlis,Manter ou revisar,Humanoide,Human,Médio,2,,,,,REVISAR
 hotb-jacko,Heroes of the Borderlands,Jacko,Jacko,Manter ou revisar,Humanoide,Halfling,Pequeno,1,,,,,REVISAR
 hotb-knight,Heroes of the Borderlands,Knight,Cavaleiro,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,3,,,,,SIM
 hotb-kobold-warrior,Heroes of the Borderlands,Kobold Warrior,Kobold Guerreiro,Oficial D&D PT-BR,Dragão,,Pequeno,1/8,,,,,SIM
-hotb-kuo-toa-marauder,Heroes of the Borderlands,Kuo-Toa Marauder,Kuo-Toa Marauder,Manter ou revisar,Aberração,,Médio,1/2,,,,,REVISAR
-hotb-lizardfolk-warden,Heroes of the Borderlands,Lizardfolk Warden,Lizardfolk Guardião,Sugestão D&D PT-BR,Elemental,,Médio,1,,,,,REVISAR
+hotb-kuo-toa-marauder,Heroes of the Borderlands,Kuo-Toa Marauder,Saqueador Kuo-Toa,Manter ou revisar,Aberração,,Médio,1/2,,,,,REVISAR
+hotb-lizardfolk-warden,Heroes of the Borderlands,Lizardfolk Warden,Guardião Povo-Lagarto,Sugestão D&D PT-BR,Elemental,,Médio,1,,,,,REVISAR
 hotb-mimic,Heroes of the Borderlands,Mimic,Mímico,Oficial D&D PT-BR,Monstruosidade,,Médio,2,,,,,SIM
 hotb-minotaur-of-baphomet,Heroes of the Borderlands,Minotaur of Baphomet,Minotauro de Bafomé,Oficial D&D PT-BR,Monstruosidade,,Grande,3,,,,,SIM
 hotb-narthus,Heroes of the Borderlands,Narthus,Narthus,Manter ou revisar,Humanoide,Human,Médio,1,,,,,REVISAR
 hotb-noble,Heroes of the Borderlands,Noble,Nobre,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,1/8,,,,,SIM
 hotb-nothic,Heroes of the Borderlands,Nothic,Nothic,Oficial D&D PT-BR (mantido),Aberração,,Médio,2,,,,,SIM
 hotb-ogre,Heroes of the Borderlands,Ogre,Ogro,Oficial D&D PT-BR,Gigante,,Grande,2,,,,,SIM
-hotb-ogre-zombie,Heroes of the Borderlands,Ogre Zombie,Ogro Zumbi,Oficial D&D PT-BR,Morto-vivo,,Grande,2,,,,,SIM
+hotb-ogre-zombie,Heroes of the Borderlands,Ogre Zombie,Zumbi Ogro,Oficial D&D/WoW PT-BR,Morto-vivo,,Grande,2,,,,,SIM
 hotb-owlbear,Heroes of the Borderlands,Owlbear,Urso-Coruja,Oficial D&D PT-BR,Monstruosidade,,Grande,3,,,,,SIM
 hotb-pral,Heroes of the Borderlands,Pral,Pral,Manter ou revisar,Humanoide,Human,Médio,1,,,,,REVISAR
 hotb-red-dragon-wyrmling,Heroes of the Borderlands,Red Dragon Wyrmling,Filhote de Dragão Vermelho,Oficial D&D PT-BR,Dragão,Chromatic,Médio,4,,,,,SIM
 hotb-skeleton,Heroes of the Borderlands,Skeleton,Esqueleto,Oficial D&D PT-BR,Morto-vivo,,Médio,1/4,,,,,SIM
-hotb-sprite-skirmisher,Heroes of the Borderlands,Sprite Skirmisher,Sprite Escaramuçador,Sugestão D&D PT-BR,Fada,,Miúdo,1/4,,,,,REVISAR
-hotb-steam-mephit,Heroes of the Borderlands,Steam Mephit,Steam Mephit,Revisar tradução manual,Elemental,,Pequeno,1/4,,,,,REVISAR
+hotb-sprite-skirmisher,Heroes of the Borderlands,Sprite Skirmisher,Escaramuçador Sprite,Sugestão D&D PT-BR,Fada,,Miúdo,1/4,,,,,REVISAR
+hotb-steam-mephit,Heroes of the Borderlands,Steam Mephit,Mefite de Vapor,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/4,,,,,REVISAR
 hotb-stirge,Heroes of the Borderlands,Stirge,Estirge,Oficial D&D PT-BR,Monstruosidade,,Miúdo,1/8,,,,,SIM
 hotb-vinx,Heroes of the Borderlands,Vinx,Vinx,Manter ou revisar,Humanoide,Dwarf,Médio,1/4,,,,,REVISAR
-hotb-wight-lifedrinker,Heroes of the Borderlands,Wight Lifedrinker,Tumular Lifedrinker,Sugestão D&D PT-BR,Morto-vivo,,Médio,3,,,,,REVISAR
+hotb-wight-lifedrinker,Heroes of the Borderlands,Wight Lifedrinker,Criatura Tumular Sorvedora de Vida,Sugestão D&D PT-BR,Morto-vivo,,Médio,3,,,,,REVISAR
 hotb-zombie,Heroes of the Borderlands,Zombie,Zumbi,Oficial D&D PT-BR,Morto-vivo,,Médio,1/4,,,,,SIM
-lfl-incarnation-of-transience,Lorwyn: First Light,Incarnation of Transience,Incarnation of Transience,Revisar tradução manual,Fada,,Enorme,7,,,,,REVISAR
-lfl-incarnation-of-vibrance,Lorwyn: First Light,Incarnation of Vibrance,Incarnation of Vibrance,Revisar tradução manual,Fada,,Enorme,10,,,,,REVISAR
-lfl-lorwyn-giant,Lorwyn: First Light,Lorwyn Giant,Lorwyn Gigante,Sugestão D&D PT-BR,Gigante,,Enorme,6,,,,,REVISAR
-lfl-merrow-doublespeaker,Lorwyn: First Light,Merrow Doublespeaker,Merrow Doublespeaker,Revisar tradução manual,Monstruosidade,,Médio,4,,,,,REVISAR
-lfl-merrow-haranguer,Lorwyn: First Light,Merrow Haranguer,Merrow Haranguer,Revisar tradução manual,Monstruosidade,,Médio,5,,,,,REVISAR
-lfl-noggle-ransacker,Lorwyn: First Light,Noggle Ransacker,Noggle Ransacker,Revisar tradução manual,Fada,,Pequeno,1/4,,,,,REVISAR
-lfl-noggle-wild-mage,Lorwyn: First Light,Noggle Wild Mage,Noggle Wild Mago,Sugestão D&D PT-BR,Fada,,Pequeno,1,,,,,REVISAR
-lfl-shadowmoor-giant,Lorwyn: First Light,Shadowmoor Giant,Shadowmoor Gigante,Sugestão D&D PT-BR,Gigante,,Enorme,8,,,,,REVISAR
+lfl-incarnation-of-transience,Lorwyn: First Light,Incarnation of Transience,Encarnação da Transiência,Revisar tradução manual,Fada,,Enorme,7,,,,,REVISAR
+lfl-incarnation-of-vibrance,Lorwyn: First Light,Incarnation of Vibrance,Encarnação da Vibrância,Revisar tradução manual,Fada,,Enorme,10,,,,,REVISAR
+lfl-lorwyn-giant,Lorwyn: First Light,Lorwyn Giant,Gigante de Lorwyn,Sugestão D&D PT-BR,Gigante,,Enorme,6,,,,,REVISAR
+lfl-merrow-doublespeaker,Lorwyn: First Light,Merrow Doublespeaker,Orador Duplo Merrow,Revisar tradução manual,Monstruosidade,,Médio,4,,,,,REVISAR
+lfl-merrow-haranguer,Lorwyn: First Light,Merrow Haranguer,Arengador Merrow,Revisar tradução manual,Monstruosidade,,Médio,5,,,,,REVISAR
+lfl-noggle-ransacker,Lorwyn: First Light,Noggle Ransacker,Pilhador Noggle,Revisar tradução manual,Fada,,Pequeno,1/4,,,,,REVISAR
+lfl-noggle-wild-mage,Lorwyn: First Light,Noggle Wild Mage,Mago Selvagem Noggle,Sugestão D&D PT-BR,Fada,,Pequeno,1,,,,,REVISAR
+lfl-shadowmoor-giant,Lorwyn: First Light,Shadowmoor Giant,Gigante de Shadowmoor,Sugestão D&D PT-BR,Gigante,,Enorme,8,,,,,REVISAR
 mm24-aarakocra-aeromancer,Monster Manual 2024,Aarakocra Aeromancer,Aarakocra Aeromante,Adaptação D&D 5.5 PT-BR,Elemental,,Médio,4,"Mountain, Planar (Elemental Plane of Air)","Montanha, Planar (Plano Elemental do Ar)",,,REVISAR
 mm24-aarakocra-skirmisher,Monster Manual 2024,Aarakocra Skirmisher,Aarakocra Escaramuçador,Adaptação D&D 5.5 PT-BR,Elemental,,Médio,1/4,"Mountain, Planar (Elemental Plane of Air)","Montanha, Planar (Plano Elemental do Ar)",,,REVISAR
-mm24-aberrant-cultist,Monster Manual 2024,Aberrant Cultist,Aberrant Cultista,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
+mm24-aberrant-cultist,Monster Manual 2024,Aberrant Cultist,Cultista Aberrante,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
 mm24-aboleth,Monster Manual 2024,Aboleth,Aboleth,Oficial D&D PT-BR (mantido),Aberração,,Grande,10,"Underdark, Underwater","Subterrâneo, Subaquático",Relics,Relíquias,SIM
 mm24-abominable-yeti,Monster Manual 2024,Abominable Yeti,Yeti Abominável,Oficial D&D PT-BR,Monstruosidade,,Médio,9,,,,,SIM
 mm24-adult-black-dragon,Monster Manual 2024,Adult Black Dragon,Dragão Negro Adulto,Oficial D&D PT-BR,Dragão,Chromatic,Enorme,14,,,,,SIM
@@ -249,10 +249,10 @@ mm24-adult-copper-dragon,Monster Manual 2024,Adult Copper Dragon,Dragão de Cobr
 mm24-adult-gold-dragon,Monster Manual 2024,Adult Gold Dragon,Dragão Dourado Adulto,Oficial D&D PT-BR,Dragão,Metallic,Enorme,17,,,,,SIM
 mm24-adult-green-dragon,Monster Manual 2024,Adult Green Dragon,Dragão Verde Adulto,Oficial D&D PT-BR,Dragão,Chromatic,Enorme,15,,,,,SIM
 mm24-adult-red-dragon,Monster Manual 2024,Adult Red Dragon,Dragão Vermelho Adulto,Oficial D&D PT-BR,Dragão,Chromatic,Enorme,17,,,,,SIM
-mm24-adult-silver-dragon,Monster Manual 2024,Adult Silver Dragon,Dragão Prateado Adulto,Oficial D&D PT-BR,Dragão,Metallic,Enorme,16,,,,,SIM
+mm24-adult-silver-dragon,Monster Manual 2024,Adult Silver Dragon,Dragão de Prata Adulto,Oficial D&D/WoW PT-BR,Dragão,Metallic,Enorme,16,,,,,SIM
 mm24-adult-white-dragon,Monster Manual 2024,Adult White Dragon,Dragão Branco Adulto,Oficial D&D PT-BR,Dragão,Chromatic,Enorme,13,,,,,SIM
 mm24-air-elemental,Monster Manual 2024,Air Elemental,Elemental do Ar,Oficial D&D PT-BR,Elemental,,Grande,5,Planar (Beastlands),Planar (Terras das Feras),Relics,Relíquias,SIM
-mm24-allosaurus,Monster Manual 2024,Allosaurus,Allosaurus,Manter ou revisar,Besta,Dinosau,Grande,2,,,,,REVISAR
+mm24-allosaurus,Monster Manual 2024,Allosaurus,Alossauro,Manter ou revisar,Besta,Dinosau,Grande,2,,,,,REVISAR
 mm24-ancient-black-dragon,Monster Manual 2024,Ancient Black Dragon,Dragão Negro Ancião,Oficial D&D PT-BR,Dragão,,Médio,21,,,,,SIM
 mm24-ancient-blue-dragon,Monster Manual 2024,Ancient Blue Dragon,Dragão Azul Ancião,Oficial D&D PT-BR,Dragão,,Médio,23,,,,,SIM
 mm24-ancient-brass-dragon,Monster Manual 2024,Ancient Brass Dragon,Dragão de Latão Ancião,Oficial D&D PT-BR,Dragão,,Médio,20,,,,,SIM
@@ -261,9 +261,9 @@ mm24-ancient-copper-dragon,Monster Manual 2024,Ancient Copper Dragon,Dragão de 
 mm24-ancient-gold-dragon,Monster Manual 2024,Ancient Gold Dragon,Dragão Dourado Ancião,Oficial D&D PT-BR,Dragão,,Médio,24,,,,,SIM
 mm24-ancient-green-dragon,Monster Manual 2024,Ancient Green Dragon,Dragão Verde Ancião,Oficial D&D PT-BR,Dragão,,Médio,22,,,,,SIM
 mm24-ancient-red-dragon,Monster Manual 2024,Ancient Red Dragon,Dragão Vermelho Ancião,Oficial D&D PT-BR,Dragão,Chromatic,Imenso,24,,,,,SIM
-mm24-ancient-silver-dragon,Monster Manual 2024,Ancient Silver Dragon,Dragão Prateado Ancião,Oficial D&D PT-BR,Dragão,,Médio,23,,,,,SIM
+mm24-ancient-silver-dragon,Monster Manual 2024,Ancient Silver Dragon,Dragão de Prata Ancião,Oficial D&D/WoW PT-BR,Dragão,,Médio,23,,,,,SIM
 mm24-ancient-white-dragon,Monster Manual 2024,Ancient White Dragon,Dragão Branco Ancião,Oficial D&D PT-BR,Dragão,,Médio,20,,,,,SIM
-mm24-animal-lord,Monster Manual 2024,Animal Lord,Animal Senhor,Sugestão D&D PT-BR,Celestial,,Médio,20,,,,,REVISAR
+mm24-animal-lord,Monster Manual 2024,Animal Lord,Senhor dos Animais,Sugestão D&D PT-BR,Celestial,,Médio,20,,,,,REVISAR
 mm24-animated-armor,Monster Manual 2024,Animated Armor,Armadura Animada,Oficial D&D PT-BR,Constructo,,Médio,1,,,,,SIM
 mm24-animated-broom,Monster Manual 2024,Animated Broom,Vassoura Animada,Oficial D&D PT-BR,Constructo,,Pequeno,1/4,,,,,SIM
 mm24-animated-flying-sword,Monster Manual 2024,Animated Flying Sword,Espada Voadora Animada,Oficial D&D PT-BR,Constructo,,Médio,1/4,,,,,SIM
@@ -272,23 +272,23 @@ mm24-ankheg,Monster Manual 2024,Ankheg,Ankheg,Oficial D&D PT-BR (mantido),Monstr
 mm24-ankylosaurus,Monster Manual 2024,Ankylosaurus,Anquilossauro,Oficial D&D PT-BR,Besta,Dinosaur,Enorme,3,,,,,SIM
 mm24-ape,Monster Manual 2024,Ape,Macaco,Oficial D&D PT-BR,Besta,,Médio,1/2,,,,,SIM
 mm24-arcanaloth,Monster Manual 2024,Arcanaloth,Arcanaloth,Oficial D&D PT-BR (mantido),Corruptor,Yugoloth,Médio,12,,,,,SIM
-mm24-arch-hag,Monster Manual 2024,Arch-hag,Arch-hag,Manter ou revisar,Fada,,Grande,21,,,,,REVISAR
+mm24-arch-hag,Monster Manual 2024,Arch-hag,Arquibruxa,Manter ou revisar,Fada,,Grande,21,,,,,REVISAR
 mm24-archelon,Monster Manual 2024,Archelon,Archelon,Manter ou revisar,Besta,Dinosaur,Enorme,4,,,,,REVISAR
 mm24-archmage,Monster Manual 2024,Archmage,Arquimago,Oficial D&D PT-BR,Humanoide,Wizard,Médio,12,,,,,SIM
 mm24-archpriest,Monster Manual 2024,Archpriest,Arquisacerdote,Adaptação D&D 5.5 PT-BR,Humanoide,Cleric,Médio,12,,,,,REVISAR
 mm24-assassin,Monster Manual 2024,Assassin,Assassino,Oficial D&D PT-BR,Humanoide,,Médio,8,,,,,SIM
 mm24-awakened-shrub,Monster Manual 2024,Awakened Shrub,Arbusto Desperto,Oficial D&D PT-BR,Planta,,Pequeno,0,,,,,SIM
 mm24-awakened-tree,Monster Manual 2024,Awakened Tree,Árvore Desperta,Oficial D&D PT-BR,Planta,,Enorme,2,,,,,SIM
-mm24-axe-beak,Monster Manual 2024,Axe Beak,Bico de Machado,Oficial D&D PT-BR,Monstruosidade,,Médio,1/4,"Arctic, Grassland, Hill","Ártico, Campina, Colina",None,Nenhum,SIM
-mm24-azer-pyromancer,Monster Manual 2024,Azer Pyromancer,Azer Piromante,Sugestão D&D PT-BR,Elemental,,Médio,6,,,,,REVISAR
-mm24-azer-sentinel,Monster Manual 2024,Azer Sentinel,Azer Sentinela,Sugestão D&D PT-BR,Elemental,,Médio,2,Planar (Abyss),Planar (Abismo),Armaments,Armamentos,REVISAR
-mm24-baboon,Monster Manual 2024,Baboon,Baboon,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
-mm24-badger,Monster Manual 2024,Badger,Badger,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
+mm24-axe-beak,Monster Manual 2024,Axe Beak,Bico-de-Machado,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,1/4,"Arctic, Grassland, Hill","Ártico, Campina, Colina",None,Nenhum,SIM
+mm24-azer-pyromancer,Monster Manual 2024,Azer Pyromancer,Piromante Azer,Oficial D&D/WoW PT-BR,Elemental,,Médio,6,,,,,REVISAR
+mm24-azer-sentinel,Monster Manual 2024,Azer Sentinel,Sentinela Azer,Oficial D&D/WoW PT-BR,Elemental,,Médio,2,Planar (Abyss),Planar (Abismo),Armaments,Armamentos,REVISAR
+mm24-baboon,Monster Manual 2024,Baboon,Babuíno,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-badger,Monster Manual 2024,Badger,Texugo,Oficial D&D/WoW PT-BR,Besta,,Pequeno,0,,,,,REVISAR
 mm24-balor,Monster Manual 2024,Balor,Balor,Oficial D&D PT-BR (mantido),Corruptor,Demon,Enorme,19,,,,,SIM
 mm24-bandit,Monster Manual 2024,Bandit,Bandido,Oficial D&D PT-BR,Humanoide,,Médio,1/8,,,,,SIM
-mm24-bandit-captain,Monster Manual 2024,Bandit Captain,Capitão dos Bandidos,Oficial D&D PT-BR,Humanoide,,Médio,2,,,,,SIM
-mm24-bandit-crime-lord,Monster Manual 2024,Bandit Crime Lord,Bandit Crime Senhor,Sugestão D&D PT-BR,Humanoide,,Médio,11,,,,,REVISAR
-mm24-bandit-deceiver,Monster Manual 2024,Bandit Deceiver,Bandit Deceiver,Revisar tradução manual,Humanoide,,Médio,7,,,,,REVISAR
+mm24-bandit-captain,Monster Manual 2024,Bandit Captain,Capitão Bandido,Oficial D&D/WoW PT-BR,Humanoide,,Médio,2,,,,,SIM
+mm24-bandit-crime-lord,Monster Manual 2024,Bandit Crime Lord,Chefão do Crime Bandido,Oficial D&D/WoW PT-BR,Humanoide,,Médio,11,,,,,REVISAR
+mm24-bandit-deceiver,Monster Manual 2024,Bandit Deceiver,Enganador Bandido,Oficial D&D/WoW PT-BR,Humanoide,,Médio,7,,,,,REVISAR
 mm24-banshee,Monster Manual 2024,Banshee,Banshee,Oficial D&D PT-BR (mantido),Morto-vivo,,Médio,4,Planar (Nine Hells),Planar (Nove Infernos),Any,Qualquer,SIM
 mm24-barbed-devil,Monster Manual 2024,Barbed Devil,Diabo Farpado,Oficial D&D PT-BR,Corruptor,Devil,Médio,5,,,,,SIM
 mm24-barlgura,Monster Manual 2024,Barlgura,Barlgura,Manter ou revisar,Corruptor,Demon,Grande,5,,,,,REVISAR
@@ -296,32 +296,32 @@ mm24-basilisk,Monster Manual 2024,Basilisk,Basilisco,Oficial D&D PT-BR,Monstruos
 mm24-bearded-devil,Monster Manual 2024,Bearded Devil,Diabo Barbado,Oficial D&D PT-BR,Corruptor,Devil,Médio,3,,,,,SIM
 mm24-behir,Monster Manual 2024,Behir,Behir,Manter ou revisar,Monstruosidade,,Enorme,11,Underdark,Subterrâneo,Any,Qualquer,REVISAR
 mm24-beholder,Monster Manual 2024,Beholder,Observador,Oficial D&D PT-BR,Aberração,,Grande,13,,,,,SIM
-mm24-beholder-zombie,Monster Manual 2024,Beholder Zombie,Beholder Zumbi,Sugestão D&D PT-BR,Morto-vivo,,Grande,5,,,,,REVISAR
-mm24-berserker,Monster Manual 2024,Berserker,Berserker,Manter ou revisar,Humanoide,,Médio,2,,,,,REVISAR
-mm24-black-bear,Monster Manual 2024,Black Bear,Black Bear,Revisar tradução manual,Besta,,Médio,1/2,,,,,REVISAR
+mm24-beholder-zombie,Monster Manual 2024,Beholder Zombie,Zumbi Observador,Oficial D&D/WoW PT-BR,Morto-vivo,,Grande,5,,,,,REVISAR
+mm24-berserker,Monster Manual 2024,Berserker,Furioso,Oficial D&D/WoW PT-BR,Humanoide,,Médio,2,,,,,REVISAR
+mm24-black-bear,Monster Manual 2024,Black Bear,Urso Negro,Revisar tradução manual,Besta,,Médio,1/2,,,,,REVISAR
 mm24-black-dragon-wyrmling,Monster Manual 2024,Black Dragon Wyrmling,Filhote de Dragão Negro,Oficial D&D PT-BR,Dragão,Chromatic,Médio,2,Swamp,Pântano,Relics,Relíquias,SIM
-mm24-black-pudding,Monster Manual 2024,Black Pudding,Black Pudding,Revisar tradução manual,Gosma,,Grande,4,,,,,REVISAR
-mm24-blink-dog,Monster Manual 2024,Blink Dog,Cão Teleportador,Oficial D&D PT-BR,Fada,,Médio,1/4,,,,,SIM
-mm24-blob-of-annihilation,Monster Manual 2024,Blob of Annihilation,Blob of Annihilation,Revisar tradução manual,Gosma,Titan,Imenso,23,,,,,REVISAR
+mm24-black-pudding,Monster Manual 2024,Black Pudding,Pudim Negro,Revisar tradução manual,Gosma,,Grande,4,,,,,REVISAR
+mm24-blink-dog,Monster Manual 2024,Blink Dog,Cão Intermitente,Oficial D&D/WoW PT-BR,Fada,,Médio,1/4,,,,,SIM
+mm24-blob-of-annihilation,Monster Manual 2024,Blob of Annihilation,Bolha da Aniquilação,Revisar tradução manual,Gosma,Titan,Imenso,23,,,,,REVISAR
 mm24-blue-dragon-wyrmling,Monster Manual 2024,Blue Dragon Wyrmling,Filhote de Dragão Azul,Oficial D&D PT-BR,Dragão,Chromatic,Médio,3,"Coastal, Desert","Costeiro, Deserto",Relics,Relíquias,SIM
-mm24-blue-slaad,Monster Manual 2024,Blue Slaad,Blue Slaad,Revisar tradução manual,Aberração,,Grande,7,,,,,REVISAR
-mm24-boar,Monster Manual 2024,Boar,Boar,Manter ou revisar,Besta,,Médio,1/4,,,,,REVISAR
+mm24-blue-slaad,Monster Manual 2024,Blue Slaad,Slaad Azul,Revisar tradução manual,Aberração,,Grande,7,,,,,REVISAR
+mm24-boar,Monster Manual 2024,Boar,Javali,Manter ou revisar,Besta,,Médio,1/4,,,,,REVISAR
 mm24-bone-devil,Monster Manual 2024,Bone Devil,Diabo dos Ossos,Oficial D&D PT-BR,Corruptor,Devil,Grande,9,,,,,SIM
-mm24-bone-naga,Monster Manual 2024,Bone Naga,Osso Naga,Sugestão D&D PT-BR,Morto-vivo,,Grande,4,Desert,Deserto,Arcana,Arcano,REVISAR
+mm24-bone-naga,Monster Manual 2024,Bone Naga,Naga de Ossos,Sugestão D&D PT-BR,Morto-vivo,,Grande,4,Desert,Deserto,Arcana,Arcano,REVISAR
 mm24-brass-dragon-wyrmling,Monster Manual 2024,Brass Dragon Wyrmling,Filhote de Dragão de Latão,Oficial D&D PT-BR,Dragão,,Médio,1,,,,,SIM
-mm24-brazen-gorgon,Monster Manual 2024,Brazen Gorgon,Brazen Gorgon,Revisar tradução manual,Constructo,,Grande,9,,,,,REVISAR
+mm24-brazen-gorgon,Monster Manual 2024,Brazen Gorgon,Gorgona de Bronze,Revisar tradução manual,Constructo,,Grande,9,,,,,REVISAR
 mm24-bronze-dragon-wyrmling,Monster Manual 2024,Bronze Dragon Wyrmling,Filhote de Dragão de Bronze,Oficial D&D PT-BR,Dragão,Metallic,Médio,2,Coastal,Costeiro,I mplements,Implementos,SIM
-mm24-brown-bear,Monster Manual 2024,Brown Bear,Brown Bear,Revisar tradução manual,Besta,,Grande,1,,,,,REVISAR
-mm24-bugbear-stalker,Monster Manual 2024,Bugbear Stalker,Bugbear Stalker,Revisar tradução manual,Fada,,Médio,3,,,,,REVISAR
-mm24-bugbear-warrior,Monster Manual 2024,Bugbear Warrior,Bugbear Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Médio,1,"Crassland, Hill, Mountain","Campina, Colina, Montanha",None,Nenhum,SIM
+mm24-brown-bear,Monster Manual 2024,Brown Bear,Urso Pardo,Revisar tradução manual,Besta,,Grande,1,,,,,REVISAR
+mm24-bugbear-stalker,Monster Manual 2024,Bugbear Stalker,Espreitador Bugbear,Oficial D&D/WoW PT-BR,Fada,,Médio,3,,,,,REVISAR
+mm24-bugbear-warrior,Monster Manual 2024,Bugbear Warrior,Guerreiro Bugbear,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,1,"Crassland, Hill, Mountain","Campina, Colina, Montanha",None,Nenhum,SIM
 mm24-bulette,Monster Manual 2024,Bulette,Bulette,Oficial D&D PT-BR (mantido),Monstruosidade,,Médio,5,,,,,SIM
-mm24-bulette-pup,Monster Manual 2024,Bulette Pup,Bulette Pup,Revisar tradução manual,Monstruosidade,,Médio,2,"Grassland, Hill","Campina, Colina",None,Nenhum,REVISAR
+mm24-bulette-pup,Monster Manual 2024,Bulette Pup,Filhote de Bulette,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,2,"Grassland, Hill","Campina, Colina",None,Nenhum,REVISAR
 mm24-bullywug-warrior,Monster Manual 2024,Bullywug Warrior,Bullywug Guerreiro,Oficial D&D PT-BR,Fada,,Médio,1/4,Swamp,Pântano,"Implements, Individual","Implementos, Individual",SIM
 mm24-cambion,Monster Manual 2024,Cambion,Cambion,Manter ou revisar,Corruptor,,Médio,5,"Underdark, Urban","Subterrâneo, Urbano",None,Nenhum,REVISAR
-mm24-camel,Monster Manual 2024,Camel,Camel,Manter ou revisar,Besta,,Grande,1/8,,,,,REVISAR
+mm24-camel,Monster Manual 2024,Camel,Camelo,Manter ou revisar,Besta,,Grande,1/8,,,,,REVISAR
 mm24-carrion-crawler,Monster Manual 2024,Carrion Crawler,Rastejador de Carniça,Oficial D&D PT-BR,Monstruosidade,,Médio,2,,,,,SIM
-mm24-cat,Monster Manual 2024,Cat,Cat,Manter ou revisar,Besta,,Grande,0,,,,,REVISAR
-mm24-centaur-trooper,Monster Manual 2024,Centaur Trooper,Centaur Trooper,Revisar tradução manual,Fada,,Médio,2,,,,,REVISAR
+mm24-cat,Monster Manual 2024,Cat,Gato,Oficial D&D/WoW PT-BR,Besta,,Grande,0,,,,,REVISAR
+mm24-centaur-trooper,Monster Manual 2024,Centaur Trooper,Soldado Centauro,Oficial D&D/WoW PT-BR,Fada,,Médio,2,,,,,REVISAR
 mm24-chain-devil,Monster Manual 2024,Chain Devil,Diabo das Correntes,Oficial D&D PT-BR,Corruptor,Devil,Médio,8,,,,,SIM
 mm24-chasme,Monster Manual 2024,Chasme,Chasme,Manter ou revisar,Corruptor,Demon,Grande,6,,,,,REVISAR
 mm24-chimera,Monster Manual 2024,Chimera,Quimera,Oficial D&D PT-BR,Monstruosidade,,Grande,6,"Grassland, Hill, Mountain","Campina, Colina, Montanha",Any,Qualquer,SIM
@@ -329,365 +329,365 @@ mm24-chuul,Monster Manual 2024,Chuul,Chuul,Manter ou revisar,Aberração,,Grande
 mm24-clay-golem,Monster Manual 2024,Clay Golem,Golem de Barro,Oficial D&D PT-BR,Constructo,,Médio,9,,,,,SIM
 mm24-cloaker,Monster Manual 2024,Cloaker,Cloaker,Manter ou revisar,Aberração,,Grande,8,,,,,REVISAR
 mm24-cloud-giant,Monster Manual 2024,Cloud Giant,Gigante das Nuvens,Oficial D&D PT-BR,Gigante,,Enorme,9,,,,,SIM
-mm24-cockatrice-regent,Monster Manual 2024,Cockatrice Regent,Cockatrice Regent,Revisar tradução manual,Monstruosidade,,Médio,8,,,,,REVISAR
-mm24-colossus,Monster Manual 2024,Colossus,Colossus,Manter ou revisar,Constructo,Titan,Imenso,25,,,,,REVISAR
+mm24-cockatrice-regent,Monster Manual 2024,Cockatrice Regent,Cocatriz Regente,Revisar tradução manual,Monstruosidade,,Médio,8,,,,,REVISAR
+mm24-colossus,Monster Manual 2024,Colossus,Colosso,Manter ou revisar,Constructo,Titan,Imenso,25,,,,,REVISAR
 mm24-commoner,Monster Manual 2024,Commoner,Plebeu,Oficial D&D PT-BR,Humanoide,,Médio,0,,,,,SIM
-mm24-constrictor-snake,Monster Manual 2024,Constrictor Snake,Constrictor Snake,Revisar tradução manual,Besta,,Grande,1/4,,,,,REVISAR
+mm24-constrictor-snake,Monster Manual 2024,Constrictor Snake,Serpente Constritora,Revisar tradução manual,Besta,,Grande,1/4,,,,,REVISAR
 mm24-copper-dragon-wyrmling,Monster Manual 2024,Copper Dragon Wyrmling,Filhote de Dragão de Cobre,Oficial D&D PT-BR,Dragão,Metallic,Médio,1,,,,,SIM
 mm24-couatl,Monster Manual 2024,Couatl,Couatl,Manter ou revisar,Celestial,,Médio,4,,,,,REVISAR
-mm24-crab,Monster Manual 2024,Crab,Crab,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
-mm24-crocodile,Monster Manual 2024,Crocodile,Crocodile,Manter ou revisar,Besta,,Grande,1/2,,,,,REVISAR
+mm24-crab,Monster Manual 2024,Crab,Caranguejo,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-crocodile,Monster Manual 2024,Crocodile,Crocodilo,Manter ou revisar,Besta,,Grande,1/2,,,,,REVISAR
 mm24-cultist,Monster Manual 2024,Cultist,Cultista,Oficial D&D PT-BR,Humanoide,,Médio,1/8,,,,,SIM
 mm24-cultist-fanatic,Monster Manual 2024,Cultist Fanatic,Fanático Cultista,Oficial D&D PT-BR,Humanoide,,Médio,2,,,,,SIM
-mm24-cultist-hierophant,Monster Manual 2024,Cultist Hierophant,Cultista Hierophant,Sugestão D&D PT-BR,Humanoide,,Médio,10,,,,,REVISAR
-mm24-cyclops-sentry,Monster Manual 2024,Cyclops Sentry,Cyclops Sentry,Revisar tradução manual,Gigante,,Enorme,6,,,,,REVISAR
+mm24-cultist-hierophant,Monster Manual 2024,Cultist Hierophant,Hierofante Cultista,Oficial D&D/WoW PT-BR,Humanoide,,Médio,10,,,,,REVISAR
+mm24-cyclops-sentry,Monster Manual 2024,Cyclops Sentry,Sentinela Ciclope,Revisar tradução manual,Gigante,,Enorme,6,,,,,REVISAR
 mm24-dao,Monster Manual 2024,Dao,Dao,Manter ou revisar,Elemental,Genie,Grande,11,Underdark,Subterrâneo,None,Nenhum,REVISAR
-mm24-darkmantle,Monster Manual 2024,Darkmantle,Darkmantle,Manter ou revisar,Aberração,,Pequeno,1/2,,,,,REVISAR
-mm24-death-cultist,Monster Manual 2024,Death Cultist,Death Cultista,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
-mm24-death-dog,Monster Manual 2024,Death Dog,Death Dog,Revisar tradução manual,Monstruosidade,,Médio,1,Any,Qualquer,Armaments,Armamentos,REVISAR
+mm24-darkmantle,Monster Manual 2024,Darkmantle,Manto Sombrio,Manter ou revisar,Aberração,,Pequeno,1/2,,,,,REVISAR
+mm24-death-cultist,Monster Manual 2024,Death Cultist,Cultista da Morte,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
+mm24-death-dog,Monster Manual 2024,Death Dog,Cão da Morte,Revisar tradução manual,Monstruosidade,,Médio,1,Any,Qualquer,Armaments,Armamentos,REVISAR
 mm24-death-knight,Monster Manual 2024,Death Knight,Cavaleiro da Morte,Oficial D&D PT-BR,Morto-vivo,,Médio,17,,,,,SIM
-mm24-death-knight-aspirant,Monster Manual 2024,Death Knight Aspirant,Death Cavaleiro Aspirant,Sugestão D&D PT-BR,Morto-vivo,,Médio,11,Underdark,Subterrâneo,Any,Qualquer,REVISAR
-mm24-death-slaad,Monster Manual 2024,Death Slaad,Death Slaad,Revisar tradução manual,Aberração,,Médio,10,Planar (Upper Planes),Planar (Planos Superiores),Any,Qualquer,REVISAR
+mm24-death-knight-aspirant,Monster Manual 2024,Death Knight Aspirant,Aspirante a Cavaleiro da Morte,Sugestão D&D PT-BR,Morto-vivo,,Médio,11,Underdark,Subterrâneo,Any,Qualquer,REVISAR
+mm24-death-slaad,Monster Manual 2024,Death Slaad,Slaad da Morte,Revisar tradução manual,Aberração,,Médio,10,Planar (Upper Planes),Planar (Planos Superiores),Any,Qualquer,REVISAR
 mm24-death-tyrant,Monster Manual 2024,Death Tyrant,Tirano da Morte,Oficial D&D PT-BR,Morto-vivo,Beholder,Grande,14,,,,,SIM
-mm24-deer,Monster Manual 2024,Deer,Deer,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
+mm24-deer,Monster Manual 2024,Deer,Cervo,Oficial D&D/WoW PT-BR,Besta,,Médio,0,,,,,REVISAR
 mm24-demilich,Monster Manual 2024,Demilich,Semilich,Oficial D&D PT-BR,Morto-vivo,,Miúdo,18,,,,,SIM
 mm24-deva,Monster Manual 2024,Deva,Deva,Manter ou revisar,Celestial,Angel,Médio,10,Forest,Floresta,None,Nenhum,REVISAR
-mm24-dire-wolf,Monster Manual 2024,Dire Wolf,Dire Wolf,Revisar tradução manual,Besta,,Grande,1,,,,,REVISAR
-mm24-dire-worg,Monster Manual 2024,Dire Worg,Dire Worg,Revisar tradução manual,Fada,,Enorme,10,,,,,REVISAR
+mm24-dire-wolf,Monster Manual 2024,Dire Wolf,Lobo Atroz,Oficial D&D/WoW PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-dire-worg,Monster Manual 2024,Dire Worg,Worg Terrível,Revisar tradução manual,Fada,,Enorme,10,,,,,REVISAR
 mm24-displacer-beast,Monster Manual 2024,Displacer Beast,Besta Deslocadora,Oficial D&D PT-BR,Monstruosidade,,Grande,3,,,,,SIM
 mm24-djinni,Monster Manual 2024,Djinni,Djinni,Manter ou revisar,Elemental,Cenie,Grande,11,,,,,REVISAR
 mm24-doppelganger,Monster Manual 2024,Doppelganger,Duplicante,Oficial D&D PT-BR,Monstruosidade,,Médio,3,,,,,SIM
 mm24-dracolich,Monster Manual 2024,Dracolich,Dracolich,Oficial D&D PT-BR (mantido),Morto-vivo,,Médio,17,,,,,SIM
-mm24-draft-horse,Monster Manual 2024,Draft Horse,Draft Horse,Revisar tradução manual,Besta,,Grande,1/4,,,,,REVISAR
+mm24-draft-horse,Monster Manual 2024,Draft Horse,Cavalo de Tração,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
 mm24-dragon-turtle,Monster Manual 2024,Dragon Turtle,Tartaruga-Dragão,Oficial D&D PT-BR,Dragão,,Médio,17,"Coastal, Underwater","Costeiro, Subaquático",Any,Qualquer,SIM
 mm24-drider,Monster Manual 2024,Drider,Drider,Oficial D&D PT-BR (mantido),Monstruosidade,,Grande,6,,,,,SIM
-mm24-druid,Monster Manual 2024,Druid,Druid,Manter ou revisar,Humanoide,Druid,Médio,2,Any,Qualquer,"lndividual, Relics","Individual, Relíquias",REVISAR
+mm24-druid,Monster Manual 2024,Druid,Druida,Oficial D&D/WoW PT-BR,Humanoide,Druid,Médio,2,Any,Qualquer,"lndividual, Relics","Individual, Relíquias",REVISAR
 mm24-dryad,Monster Manual 2024,Dryad,Dríade,Oficial D&D PT-BR,Fada,,Médio,1,,,,,SIM
-mm24-dust-mephit,Monster Manual 2024,Dust Mephit,Dust Mephit,Revisar tradução manual,Elemental,,Pequeno,1/2,,,,,REVISAR
-mm24-eagle,Monster Manual 2024,Eagle,Eagle,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
+mm24-dust-mephit,Monster Manual 2024,Dust Mephit,Mefite de Poeira,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/2,,,,,REVISAR
+mm24-eagle,Monster Manual 2024,Eagle,Águia,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
 mm24-earth-elemental,Monster Manual 2024,Earth Elemental,Elemental da Terra,Oficial D&D PT-BR,Elemental,,Grande,5,,,,,SIM
 mm24-efreeti,Monster Manual 2024,Efreeti,Efreeti,Manter ou revisar,Elemental,Cenie,Grande,11,Planar (Elemental Chaos),Planar (elemental chaos),None,Nenhum,REVISAR
-mm24-elemental-cataclysm,Monster Manual 2024,Elemental Cataclysm,Elemental Cataclysm,Sugestão D&D PT-BR,Elemental,Titan,Imenso,22,,,,,REVISAR
+mm24-elemental-cataclysm,Monster Manual 2024,Elemental Cataclysm,Cataclismo Elemental,Oficial D&D/WoW PT-BR,Elemental,Titan,Imenso,22,,,,,REVISAR
 mm24-elemental-cultist,Monster Manual 2024,Elemental Cultist,Elemental Cultista,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
-mm24-elephant,Monster Manual 2024,Elephant,Elephant,Manter ou revisar,Besta,,Enorme,4,,,,,REVISAR
-mm24-elk,Monster Manual 2024,Elk,Elk,Manter ou revisar,Besta,,Grande,1/4,,,,,REVISAR
-mm24-empyrean,Monster Manual 2024,Empyrean,Empyrean,Manter ou revisar,Celestial,Titan,Enorme,23,,,,,REVISAR
-mm24-empyrean-iota,Monster Manual 2024,Empyrean Iota,Empyrean Iota,Revisar tradução manual,Celestial,Titan,Médio,1,,,,,REVISAR
+mm24-elephant,Monster Manual 2024,Elephant,Elefante,Oficial D&D/WoW PT-BR,Besta,,Enorme,4,,,,,REVISAR
+mm24-elk,Monster Manual 2024,Elk,Alce,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
+mm24-empyrean,Monster Manual 2024,Empyrean,Empíreo,Manter ou revisar,Celestial,Titan,Enorme,23,,,,,REVISAR
+mm24-empyrean-iota,Monster Manual 2024,Empyrean Iota,Iota Empíreo,Revisar tradução manual,Celestial,Titan,Médio,1,,,,,REVISAR
 mm24-erinyes,Monster Manual 2024,Erinyes,Erinyes,Manter ou revisar,Corruptor,Devil,Médio,12,,,,,REVISAR
 mm24-ettercap,Monster Manual 2024,Ettercap,Ettercap,Oficial D&D PT-BR (mantido),Monstruosidade,,Médio,2,Forest,Floresta,I mplements,Implementos,SIM
 mm24-ettin,Monster Manual 2024,Ettin,Ettin,Oficial D&D PT-BR (mantido),Gigante,,Grande,4,Forest,Floresta,I mplements,Implementos,SIM
-mm24-faerie-dragon-adult,Monster Manual 2024,Faerie Dragon Adult,Faerie Dragon Adulto,Sugestão D&D PT-BR,Dragão,,Médio,2,,,,,REVISAR
-mm24-faerie-dragon-youth,Monster Manual 2024,Faerie Dragon Youth,Faerie Dragon Youth,Revisar tradução manual,Dragão,,Miúdo,1,,,,,REVISAR
-mm24-fiend-cultist,Monster Manual 2024,Fiend Cultist,Fiend Cultista,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
+mm24-faerie-dragon-adult,Monster Manual 2024,Faerie Dragon Adult,Dragão das Fadas Adulto,Sugestão D&D PT-BR,Dragão,,Médio,2,,,,,REVISAR
+mm24-faerie-dragon-youth,Monster Manual 2024,Faerie Dragon Youth,Dragão das Fadas Jovem,Revisar tradução manual,Dragão,,Miúdo,1,,,,,REVISAR
+mm24-fiend-cultist,Monster Manual 2024,Fiend Cultist,Cultista Infernal,Sugestão D&D PT-BR,Humanoide,,Médio,8,,,,,REVISAR
 mm24-fire-elemental,Monster Manual 2024,Fire Elemental,Elemental do Fogo,Oficial D&D PT-BR,Elemental,,Médio,5,,,,,SIM
 mm24-fire-giant,Monster Manual 2024,Fire Giant,Gigante do Fogo,Oficial D&D PT-BR,Gigante,,Enorme,9,,,,,SIM
-mm24-flameskull,Monster Manual 2024,Flameskull,Flameskull,Manter ou revisar,Morto-vivo,,Miúdo,4,,,,,REVISAR
-mm24-flaming-skeleton,Monster Manual 2024,Flaming Skeleton,Flaming Esqueleto,Sugestão D&D PT-BR,Morto-vivo,,Grande,3,,,,,REVISAR
+mm24-flameskull,Monster Manual 2024,Flameskull,Crânio Flamejante,Manter ou revisar,Morto-vivo,,Miúdo,4,,,,,REVISAR
+mm24-flaming-skeleton,Monster Manual 2024,Flaming Skeleton,Esqueleto Flamejante,Sugestão D&D PT-BR,Morto-vivo,,Grande,3,,,,,REVISAR
 mm24-flesh-golem,Monster Manual 2024,Flesh Golem,Golem de Carne,Oficial D&D PT-BR,Constructo,,Médio,5,,,,,SIM
 mm24-flumph,Monster Manual 2024,Flumph,Flumph,Manter ou revisar,Aberração,,Pequeno,1/8,Underdark,Subterrâneo,Any,Qualquer,REVISAR
-mm24-flying-snake,Monster Manual 2024,Flying Snake,Flying Snake,Revisar tradução manual,Monstruosidade,,Médio,1/8,,,,,REVISAR
+mm24-flying-snake,Monster Manual 2024,Flying Snake,Serpente Voadora,Revisar tradução manual,Monstruosidade,,Médio,1/8,,,,,REVISAR
 mm24-fomorian,Monster Manual 2024,Fomorian,Fomorian,Manter ou revisar,Gigante,,Enorme,8,Underdark,Subterrâneo,Any,Qualquer,REVISAR
-mm24-frog,Monster Manual 2024,Frog,Frog,Manter ou revisar,Besta,,Enorme,0,,,,,REVISAR
+mm24-frog,Monster Manual 2024,Frog,Sapo,Oficial D&D/WoW PT-BR,Besta,,Enorme,0,,,,,REVISAR
 mm24-frost-giant,Monster Manual 2024,Frost Giant,Gigante do Gelo,Oficial D&D PT-BR,Gigante,,Enorme,8,"Arctic, Mountain","Ártico, Montanha",Armaments,Armamentos,SIM
 mm24-galeb-duhr,Monster Manual 2024,Galeb Duhr,Galeb Duhr,Revisar tradução manual,Elemental,,Médio,6,"Underdark, Urban","Subterrâneo, Urbano",Any,Qualquer,REVISAR
 mm24-gargoyle,Monster Manual 2024,Gargoyle,Gárgula,Oficial D&D PT-BR,Elemental,,Médio,2,,,,,SIM
-mm24-gas-spore-fungus,Monster Manual 2024,Gas Spore Fungus,Gas Spore Fungus,Revisar tradução manual,Planta,,Grande,1/2,,,,,REVISAR
+mm24-gas-spore-fungus,Monster Manual 2024,Gas Spore Fungus,Fungo Esporo de Gás,Oficial D&D/WoW PT-BR,Planta,,Grande,1/2,,,,,REVISAR
 mm24-gelatinous-cube,Monster Manual 2024,Gelatinous Cube,Cubo Gelatinoso,Oficial D&D PT-BR,Gosma,,Grande,2,,,,,SIM
-mm24-ghast-cravecaller,Monster Manual 2024,Ghast Cravecaller,Ghast Cravecaller,Revisar tradução manual,Morto-vivo,,Médio,6,,,,,REVISAR
+mm24-ghast-cravecaller,Monster Manual 2024,Ghast Cravecaller,Lívido Chamador-de-Ânsias,Revisar tradução manual,Morto-vivo,,Médio,6,,,,,REVISAR
 mm24-ghost,Monster Manual 2024,Ghost,Fantasma,Oficial D&D PT-BR,Morto-vivo,,Médio,4,,,,,SIM
 mm24-ghoul,Monster Manual 2024,Ghoul,Carniçal,Oficial D&D PT-BR,Morto-vivo,,Médio,1,,,,,SIM
-mm24-giant-ape,Monster Manual 2024,Giant Ape,Gigante Ape,Sugestão D&D PT-BR,Besta,,Enorme,7,,,,,REVISAR
-mm24-giant-axe-beak,Monster Manual 2024,Giant Axe Beak,Gigante Axe Beak,Sugestão D&D PT-BR,Monstruosidade,,Enorme,5,,,,,REVISAR
-mm24-giant-badger,Monster Manual 2024,Giant Badger,Gigante Badger,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
-mm24-giant-bat,Monster Manual 2024,Giant Bat,Gigante Bat,Sugestão D&D PT-BR,Besta,,Grande,1/4,,,,,REVISAR
-mm24-giant-boar,Monster Manual 2024,Giant Boar,Gigante Boar,Sugestão D&D PT-BR,Besta,,Grande,2,,,,,REVISAR
+mm24-giant-ape,Monster Manual 2024,Giant Ape,Símio Gigante,Sugestão D&D PT-BR,Besta,,Enorme,7,,,,,REVISAR
+mm24-giant-axe-beak,Monster Manual 2024,Giant Axe Beak,Bico-de-Machado Gigante,Sugestão D&D PT-BR,Monstruosidade,,Enorme,5,,,,,REVISAR
+mm24-giant-badger,Monster Manual 2024,Giant Badger,Texugo Gigante,Oficial D&D/WoW PT-BR,Besta,,Médio,1/4,,,,,REVISAR
+mm24-giant-bat,Monster Manual 2024,Giant Bat,Morcego Gigante,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
+mm24-giant-boar,Monster Manual 2024,Giant Boar,Javali Gigante,Sugestão D&D PT-BR,Besta,,Grande,2,,,,,REVISAR
 mm24-giant-centipede,Monster Manual 2024,Giant Centipede,Centopeia Gigante,Oficial D&D PT-BR,Besta,,Pequeno,1/4,,,,,SIM
-mm24-giant-constrictor-snake,Monster Manual 2024,Giant Constrictor Snake,Gigante Constrictor Snake,Sugestão D&D PT-BR,Besta,,Enorme,2,,,,,REVISAR
-mm24-giant-crab,Monster Manual 2024,Giant Crab,Gigante Crab,Sugestão D&D PT-BR,Besta,,Médio,1/8,,,,,REVISAR
-mm24-giant-crocodile,Monster Manual 2024,Giant Crocodile,Gigante Crocodile,Sugestão D&D PT-BR,Besta,,Enorme,5,,,,,REVISAR
-mm24-giant-eagle,Monster Manual 2024,Giant Eagle,Gigante Eagle,Sugestão D&D PT-BR,Celestial,,Enorme,1,,,,,REVISAR
-mm24-giant-elk,Monster Manual 2024,Giant Elk,Gigante Elk,Sugestão D&D PT-BR,Celestial,,Médio,2,,,,,REVISAR
+mm24-giant-constrictor-snake,Monster Manual 2024,Giant Constrictor Snake,Serpente Constritora Gigante,Sugestão D&D PT-BR,Besta,,Enorme,2,,,,,REVISAR
+mm24-giant-crab,Monster Manual 2024,Giant Crab,Caranguejo Gigante,Sugestão D&D PT-BR,Besta,,Médio,1/8,,,,,REVISAR
+mm24-giant-crocodile,Monster Manual 2024,Giant Crocodile,Crocodilo Gigante,Oficial D&D/WoW PT-BR,Besta,,Enorme,5,,,,,REVISAR
+mm24-giant-eagle,Monster Manual 2024,Giant Eagle,Águia Gigante,Oficial D&D/WoW PT-BR,Celestial,,Enorme,1,,,,,REVISAR
+mm24-giant-elk,Monster Manual 2024,Giant Elk,Alce Gigante,Oficial D&D/WoW PT-BR,Celestial,,Médio,2,,,,,REVISAR
 mm24-giant-fire-beetle,Monster Manual 2024,Giant Fire Beetle,Besouro de Fogo Gigante,Oficial D&D PT-BR,Besta,,Médio,0,,,,,SIM
-mm24-giant-frog,Monster Manual 2024,Giant Frog,Gigante Frog,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
-mm24-giant-goat,Monster Manual 2024,Giant Goat,Gigante Goat,Sugestão D&D PT-BR,Besta,,Grande,1/2,,,,,REVISAR
-mm24-giant-hyena,Monster Manual 2024,Giant Hyena,Gigante Hyena,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
-mm24-giant-lizard,Monster Manual 2024,Giant Lizard,Gigante Lizard,Sugestão D&D PT-BR,Besta,,Grande,1/4,,,,,REVISAR
-mm24-giant-octopus,Monster Manual 2024,Giant Octopus,Gigante Octopus,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
-mm24-giant-owl,Monster Manual 2024,Giant Owl,Gigante Owl,Sugestão D&D PT-BR,Celestial,,Grande,1/4,,,,,REVISAR
-mm24-giant-rat,Monster Manual 2024,Giant Rat,Gigante Rat,Sugestão D&D PT-BR,Besta,,Médio,1/8,,,,,REVISAR
-mm24-giant-scorpion,Monster Manual 2024,Giant Scorpion,Gigante Scorpion,Sugestão D&D PT-BR,Besta,,Enorme,3,,,,,REVISAR
-mm24-giant-seahorse,Monster Manual 2024,Giant Seahorse,Gigante Seahorse,Sugestão D&D PT-BR,Besta,,Grande,1/2,,,,,REVISAR
+mm24-giant-frog,Monster Manual 2024,Giant Frog,Sapo Gigante,Oficial D&D/WoW PT-BR,Besta,,Médio,1/4,,,,,REVISAR
+mm24-giant-goat,Monster Manual 2024,Giant Goat,Cabra Gigante,Sugestão D&D PT-BR,Besta,,Grande,1/2,,,,,REVISAR
+mm24-giant-hyena,Monster Manual 2024,Giant Hyena,Hiena Gigante,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-giant-lizard,Monster Manual 2024,Giant Lizard,Lagarto Gigante,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
+mm24-giant-octopus,Monster Manual 2024,Giant Octopus,Polvo Gigante,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-giant-owl,Monster Manual 2024,Giant Owl,Coruja Gigante,Oficial D&D/WoW PT-BR,Celestial,,Grande,1/4,,,,,REVISAR
+mm24-giant-rat,Monster Manual 2024,Giant Rat,Rato Gigante,Sugestão D&D PT-BR,Besta,,Médio,1/8,,,,,REVISAR
+mm24-giant-scorpion,Monster Manual 2024,Giant Scorpion,Escorpião Gigante,Oficial D&D/WoW PT-BR,Besta,,Enorme,3,,,,,REVISAR
+mm24-giant-seahorse,Monster Manual 2024,Giant Seahorse,Cavalo-Marinho Gigante,Oficial D&D/WoW PT-BR,Besta,,Grande,1/2,,,,,REVISAR
 mm24-giant-spider,Monster Manual 2024,Giant Spider,Aranha Gigante,Oficial D&D PT-BR,Besta,,Grande,1,,,,,SIM
-mm24-giant-squid,Monster Manual 2024,Giant Squid,Gigante Squid,Sugestão D&D PT-BR,Besta,,Médio,6,,,,,REVISAR
-mm24-giant-toad,Monster Manual 2024,Giant Toad,Gigante Toad,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
-mm24-giant-venomous-snake,Monster Manual 2024,Giant Venomous Snake,Gigante Venomous Snake,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
-mm24-giant-vulture,Monster Manual 2024,Giant Vulture,Gigante Vulture,Sugestão D&D PT-BR,Monstruosidade,,Grande,1,,,,,REVISAR
-mm24-giant-wasp,Monster Manual 2024,Giant Wasp,Gigante Wasp,Sugestão D&D PT-BR,Besta,,Médio,1/2,,,,,REVISAR
-mm24-giant-weasel,Monster Manual 2024,Giant Weasel,Gigante Weasel,Sugestão D&D PT-BR,Besta,,Médio,1/8,,,,,REVISAR
+mm24-giant-squid,Monster Manual 2024,Giant Squid,Lula Gigante,Oficial D&D/WoW PT-BR,Besta,,Médio,6,,,,,REVISAR
+mm24-giant-toad,Monster Manual 2024,Giant Toad,Sapo Gigante,Sugestão D&D PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-giant-venomous-snake,Monster Manual 2024,Giant Venomous Snake,Serpente Peçonhenta Gigante,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
+mm24-giant-vulture,Monster Manual 2024,Giant Vulture,Abutre Gigante,Oficial D&D/WoW PT-BR,Monstruosidade,,Grande,1,,,,,REVISAR
+mm24-giant-wasp,Monster Manual 2024,Giant Wasp,Vespa Gigante,Sugestão D&D PT-BR,Besta,,Médio,1/2,,,,,REVISAR
+mm24-giant-weasel,Monster Manual 2024,Giant Weasel,Doninha Gigante,Oficial D&D/WoW PT-BR,Besta,,Médio,1/8,,,,,REVISAR
 mm24-giant-wolf-spider,Monster Manual 2024,Giant Wolf Spider,Aranha-Lobo Gigante,Oficial D&D PT-BR,Besta,,Miúdo,1/4,,,,,SIM
-mm24-gibbering-mouther,Monster Manual 2024,Gibbering Mouther,Gibbering Mouther,Revisar tradução manual,Aberração,,Médio,2,Underdark,Subterrâneo,None,Nenhum,REVISAR
-mm24-githyanki-dracomancer,Monster Manual 2024,Githyanki Dracomancer,Githyanki Dracomancer,Revisar tradução manual,Aberração,Gith,Médio,16,,,,,REVISAR
-mm24-githyanki-knight,Monster Manual 2024,Githyanki Knight,Githyanki Cavaleiro,Sugestão D&D PT-BR,Aberração,Cith,Médio,8,,,,,REVISAR
-mm24-githzerai-monk,Monster Manual 2024,Githzerai Monk,Githzerai Monk,Revisar tradução manual,Aberração,Cith,Médio,2,,,,,REVISAR
-mm24-githzerai-psion,Monster Manual 2024,Githzerai Psion,Githzerai Psion,Revisar tradução manual,Aberração,Cith,Médio,12,,,,,REVISAR
-mm24-githzerai-zerth,Monster Manual 2024,Githzerai Zerth,Githzerai Zerth,Revisar tradução manual,Aberração,Cith,Médio,6,,,,,REVISAR
+mm24-gibbering-mouther,Monster Manual 2024,Gibbering Mouther,Abocanhador Matraqueante,Revisar tradução manual,Aberração,,Médio,2,Underdark,Subterrâneo,None,Nenhum,REVISAR
+mm24-githyanki-dracomancer,Monster Manual 2024,Githyanki Dracomancer,Dracomante Githyanki,Revisar tradução manual,Aberração,Gith,Médio,16,,,,,REVISAR
+mm24-githyanki-knight,Monster Manual 2024,Githyanki Knight,Cavaleiro Githyanki,Sugestão D&D PT-BR,Aberração,Cith,Médio,8,,,,,REVISAR
+mm24-githzerai-monk,Monster Manual 2024,Githzerai Monk,Monge Githzerai,Revisar tradução manual,Aberração,Cith,Médio,2,,,,,REVISAR
+mm24-githzerai-psion,Monster Manual 2024,Githzerai Psion,Psiônico Githzerai,Revisar tradução manual,Aberração,Cith,Médio,12,,,,,REVISAR
+mm24-githzerai-zerth,Monster Manual 2024,Githzerai Zerth,Zerth Githzerai,Revisar tradução manual,Aberração,Cith,Médio,6,,,,,REVISAR
 mm24-glabrezu,Monster Manual 2024,Glabrezu,Glabrezu,Manter ou revisar,Corruptor,Demon,Grande,9,Planar (Abyss),Planar (Abismo),Relics,Relíquias,REVISAR
-mm24-gladiator,Monster Manual 2024,Gladiator,Gladiator,Manter ou revisar,Humanoide,,Médio,5,,,,,REVISAR
-mm24-gnoll-demoniac,Monster Manual 2024,Gnoll Demoniac,Gnoll Demoniac,Revisar tradução manual,Corruptor,,Médio,8,,,,,REVISAR
-mm24-gnoll-fang-of-yeenoghu,Monster Manual 2024,Gnoll Fang of Yeenoghu,Gnoll Fang of Yeenoghu,Revisar tradução manual,Corruptor,,Médio,4,,,,,REVISAR
-mm24-gnoll-pack-lord,Monster Manual 2024,Gnoll Pack Lord,Gnoll Pack Senhor,Sugestão D&D PT-BR,Corruptor,,Médio,2,,,,,REVISAR
+mm24-gladiator,Monster Manual 2024,Gladiator,Gladiador,Oficial D&D/WoW PT-BR,Humanoide,,Médio,5,,,,,REVISAR
+mm24-gnoll-demoniac,Monster Manual 2024,Gnoll Demoniac,Gnoll Demoníaco,Revisar tradução manual,Corruptor,,Médio,8,,,,,REVISAR
+mm24-gnoll-fang-of-yeenoghu,Monster Manual 2024,Gnoll Fang of Yeenoghu,Presa de Yeenoghu Gnoll,Revisar tradução manual,Corruptor,,Médio,4,,,,,REVISAR
+mm24-gnoll-pack-lord,Monster Manual 2024,Gnoll Pack Lord,Líder de Matilha Gnoll,Sugestão D&D PT-BR,Corruptor,,Médio,2,,,,,REVISAR
 mm24-gnoll-warrior,Monster Manual 2024,Gnoll Warrior,Gnoll Guerreiro,Oficial D&D PT-BR,Corruptor,,Médio,1/2,,,,,SIM
-mm24-goat,Monster Manual 2024,Goat,Goat,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
+mm24-goat,Monster Manual 2024,Goat,Cabra,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
 mm24-goblin-boss,Monster Manual 2024,Goblin Boss,Chefe Goblin,Oficial D&D PT-BR,Fada,Goblinoid,Pequeno,1,,,,,SIM
-mm24-goblin-hexer,Monster Manual 2024,Goblin Hexer,Goblin Hexer,Revisar tradução manual,Fada,Goblinoid,Pequeno,3,,,,,REVISAR
-mm24-goblin-minion,Monster Manual 2024,Goblin Minion,Goblin Minion,Revisar tradução manual,Fada,Goblinoid,Pequeno,1/8,,,,,REVISAR
-mm24-goblin-warrior,Monster Manual 2024,Goblin Warrior,Goblin Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
+mm24-goblin-hexer,Monster Manual 2024,Goblin Hexer,Bruxo Goblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Pequeno,3,,,,,REVISAR
+mm24-goblin-minion,Monster Manual 2024,Goblin Minion,Lacaio Goblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Pequeno,1/8,,,,,REVISAR
+mm24-goblin-warrior,Monster Manual 2024,Goblin Warrior,Guerreiro Goblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
 mm24-gold-dragon-wyrmling,Monster Manual 2024,Gold Dragon Wyrmling,Filhote de Dragão Dourado,Oficial D&D PT-BR,Dragão,,Médio,3,,,,,SIM
 mm24-gorgon,Monster Manual 2024,Gorgon,Górgona,Oficial D&D PT-BR,Constructo,,Médio,5,,,,,SIM
 mm24-goristro,Monster Manual 2024,Goristro,Goristro,Manter ou revisar,Corruptor,Demon,Enorme,17,Planar (Abyss),Planar (Abismo),Armaments,Armamentos,REVISAR
-mm24-graveyard-revenant,Monster Manual 2024,Graveyard Revenant,Graveyard Revenant,Revisar tradução manual,Morto-vivo,,Médio,7,,,,,REVISAR
-mm24-gray-slaad,Monster Manual 2024,Gray Slaad,Gray Slaad,Revisar tradução manual,Aberração,,Médio,9,,,,,REVISAR
+mm24-graveyard-revenant,Monster Manual 2024,Graveyard Revenant,Ressurgido do Cemitério,Revisar tradução manual,Morto-vivo,,Médio,7,,,,,REVISAR
+mm24-gray-slaad,Monster Manual 2024,Gray Slaad,Slaad Cinzento,Revisar tradução manual,Aberração,,Médio,9,,,,,REVISAR
 mm24-green-dragon-wyrmling,Monster Manual 2024,Green Dragon Wyrmling,Filhote de Dragão Verde,Oficial D&D PT-BR,Dragão,Chromatic,Médio,2,Forest,Floresta,Arcana,Arcano,SIM
 mm24-green-hag,Monster Manual 2024,Green Hag,Bruxa Verde,Oficial D&D PT-BR,Fada,,Médio,3,U nderdark,Subterrâneo,None,Nenhum,SIM
-mm24-green-slaad,Monster Manual 2024,Green Slaad,Green Slaad,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
+mm24-green-slaad,Monster Manual 2024,Green Slaad,Slaad Verde,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
 mm24-grell,Monster Manual 2024,Grell,Grell,Manter ou revisar,Aberração,,Médio,3,,,,,REVISAR
 mm24-grick,Monster Manual 2024,Grick,Grick,Manter ou revisar,Aberração,,Médio,2,,,,,REVISAR
 mm24-griffon,Monster Manual 2024,Griffon,Grifo,Oficial D&D PT-BR,Monstruosidade,,Médio,2,Underdark,Subterrâneo,Any,Qualquer,SIM
 mm24-grimlock,Monster Manual 2024,Grimlock,Grimlock,Manter ou revisar,Aberração,,Médio,1/4,,,,,REVISAR
 mm24-guard,Monster Manual 2024,Guard,Guarda,Oficial D&D PT-BR,Humanoide,,Médio,1/8,,,,,SIM
 mm24-guard-captain,Monster Manual 2024,Guard Captain,Capitão da Guarda,Oficial D&D PT-BR,Humanoide,,Médio,4,,,,,SIM
-mm24-guardian-naga,Monster Manual 2024,Guardian Naga,Guardian Naga,Revisar tradução manual,Celestial,,Grande,10,,,,,REVISAR
-mm24-gulthias-blight,Monster Manual 2024,Gulthias Blight,Gulthias Blight,Revisar tradução manual,Planta,,Médio,16,,,,,REVISAR
-mm24-half-dragon,Monster Manual 2024,Half-Dragon,Half-Dragon,Manter ou revisar,Dragão,,Médio,5,,,,,REVISAR
+mm24-guardian-naga,Monster Manual 2024,Guardian Naga,Naga Guardiã,Revisar tradução manual,Celestial,,Grande,10,,,,,REVISAR
+mm24-gulthias-blight,Monster Manual 2024,Gulthias Blight,Praga de Gulthias,Revisar tradução manual,Planta,,Médio,16,,,,,REVISAR
+mm24-half-dragon,Monster Manual 2024,Half-Dragon,Meio-Dragão,Manter ou revisar,Dragão,,Médio,5,,,,,REVISAR
 mm24-harpy,Monster Manual 2024,Harpy,Harpia,Oficial D&D PT-BR,Monstruosidade,,Médio,1,,,,,SIM
-mm24-haunting-revenant,Monster Manual 2024,Haunting Revenant,Haunting Revenant,Revisar tradução manual,Morto-vivo,,Enorme,10,,,,,REVISAR
+mm24-haunting-revenant,Monster Manual 2024,Haunting Revenant,Ressurgido Assombrado,Revisar tradução manual,Morto-vivo,,Enorme,10,,,,,REVISAR
 mm24-hell-hound,Monster Manual 2024,Hell Hound,Cão Infernal,Oficial D&D PT-BR,Corruptor,,Médio,3,,,,,SIM
 mm24-helmed-horror,Monster Manual 2024,Helmed Horror,Horror de Elmo,Oficial D&D PT-BR,Constructo,,Médio,4,Planar (Abyss),Planar (Abismo),Any,Qualquer,SIM
 mm24-hezrou,Monster Manual 2024,Hezrou,Hezrou,Manter ou revisar,Corruptor,Demon,Grande,8,,,,,REVISAR
 mm24-hill-giant,Monster Manual 2024,Hill Giant,Gigante da Colina,Oficial D&D PT-BR,Gigante,,Médio,5,,,,,SIM
 mm24-hippogriff,Monster Manual 2024,Hippogriff,Hipogrifo,Oficial D&D PT-BR,Monstruosidade,,Médio,1,"Crassland, Hill, Mountain","Campina, Colina, Montanha",None,Nenhum,SIM
-mm24-hippopotamus,Monster Manual 2024,Hippopotamus,Hippopotamus,Manter ou revisar,Besta,,Grande,4,,,,,REVISAR
-mm24-hobgoblin-captain,Monster Manual 2024,Hobgoblin Captain,Hobgoblin Capitão,Sugestão D&D PT-BR,Fada,Goblinoid,Médio,3,,,,,REVISAR
-mm24-hobgoblin-warlord,Monster Manual 2024,Hobgoblin Warlord,Hobgoblin Warlord,Revisar tradução manual,Fada,,Médio,6,,,,,REVISAR
-mm24-hobgoblin-warrior,Monster Manual 2024,Hobgoblin Warrior,Hobgoblin Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Médio,1/2,,,,,SIM
-mm24-homunculus,Monster Manual 2024,Homunculus,Homunculus,Manter ou revisar,Constructo,,Miúdo,0,,,,,REVISAR
-mm24-hook-horror,Monster Manual 2024,Hook Horror,Hook Horror,Revisar tradução manual,Monstruosidade,,Grande,3,Planar (Nine Hells),Planar (Nove Infernos),Relics,Relíquias,REVISAR
-mm24-horned-devil,Monster Manual 2024,Horned Devil,Horned Devil,Revisar tradução manual,Corruptor,Devil,Grande,11,,,,,REVISAR
+mm24-hippopotamus,Monster Manual 2024,Hippopotamus,Hipopótamo,Oficial D&D/WoW PT-BR,Besta,,Grande,4,,,,,REVISAR
+mm24-hobgoblin-captain,Monster Manual 2024,Hobgoblin Captain,Capitão Hobgoblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,3,,,,,REVISAR
+mm24-hobgoblin-warlord,Monster Manual 2024,Hobgoblin Warlord,Senhor da Guerra Hobgoblin,Oficial D&D/WoW PT-BR,Fada,,Médio,6,,,,,REVISAR
+mm24-hobgoblin-warrior,Monster Manual 2024,Hobgoblin Warrior,Guerreiro Hobgoblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,1/2,,,,,SIM
+mm24-homunculus,Monster Manual 2024,Homunculus,Homúnculo,Manter ou revisar,Constructo,,Miúdo,0,,,,,REVISAR
+mm24-hook-horror,Monster Manual 2024,Hook Horror,Horror de Gancho,Revisar tradução manual,Monstruosidade,,Grande,3,Planar (Nine Hells),Planar (Nove Infernos),Relics,Relíquias,REVISAR
+mm24-horned-devil,Monster Manual 2024,Horned Devil,Diabo Chifrudo,Revisar tradução manual,Corruptor,Devil,Grande,11,,,,,REVISAR
 mm24-hydra,Monster Manual 2024,Hydra,Hidra,Oficial D&D PT-BR,Monstruosidade,,Médio,9,"Coastal, Swamp","Costeiro, Pântano",Any,Qualquer,SIM
-mm24-hyena,Monster Manual 2024,Hyena,Hyena,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
-mm24-ice-devil,Monster Manual 2024,Ice Devil,Gelo Devil,Sugestão D&D PT-BR,Corruptor,Devil,Grande,14,,,,,REVISAR
-mm24-ice-mephit,Monster Manual 2024,Ice Mephit,Gelo Mephit,Sugestão D&D PT-BR,Elemental,,Pequeno,1/2,,,,,REVISAR
+mm24-hyena,Monster Manual 2024,Hyena,Hiena,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
+mm24-ice-devil,Monster Manual 2024,Ice Devil,Diabo de Gelo,Sugestão D&D PT-BR,Corruptor,Devil,Grande,14,,,,,REVISAR
+mm24-ice-mephit,Monster Manual 2024,Ice Mephit,Mefite de Gelo,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/2,,,,,REVISAR
 mm24-imp,Monster Manual 2024,Imp,Diabrete,Oficial D&D PT-BR,Corruptor,Devil,Miúdo,1,Any,Qualquer,None,Nenhum,SIM
 mm24-incubus,Monster Manual 2024,Incubus,Íncubo,Oficial D&D PT-BR,Corruptor,,Médio,4,,,,,SIM
-mm24-intellect-devourer,Monster Manual 2024,Intellect Devourer,Intellect Devourer,Revisar tradução manual,Aberração,,Miúdo,2,,,,,REVISAR
-mm24-invisible-stalker,Monster Manual 2024,Invisible Stalker,Invisible Stalker,Revisar tradução manual,Elemental,,Grande,6,Urban,Urbano,None,Nenhum,REVISAR
+mm24-intellect-devourer,Monster Manual 2024,Intellect Devourer,Devorador de Intelecto,Revisar tradução manual,Aberração,,Miúdo,2,,,,,REVISAR
+mm24-invisible-stalker,Monster Manual 2024,Invisible Stalker,Perseguidor Invisível,Revisar tradução manual,Elemental,,Grande,6,Urban,Urbano,None,Nenhum,REVISAR
 mm24-iron-golem,Monster Manual 2024,Iron Golem,Golem de Ferro,Oficial D&D PT-BR,Constructo,,Grande,16,"Desert, Crassland","Deserto, Campina",lmplements,Implementos,SIM
-mm24-jackal,Monster Manual 2024,Jackal,Jackal,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
-mm24-jackalwere,Monster Manual 2024,Jackalwere,Jackalwere,Manter ou revisar,Corruptor,,Pequeno,1/2,,,,,REVISAR
-mm24-juvenile-shadow-dragon,Monster Manual 2024,Juvenile Shadow Dragon,Juvenile Sombrio Dragon,Sugestão D&D PT-BR,Dragão,,Médio,4,,,,,REVISAR
+mm24-jackal,Monster Manual 2024,Jackal,Chacal,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
+mm24-jackalwere,Monster Manual 2024,Jackalwere,Homem-Chacal,Manter ou revisar,Corruptor,,Pequeno,1/2,,,,,REVISAR
+mm24-juvenile-shadow-dragon,Monster Manual 2024,Juvenile Shadow Dragon,Dragão das Sombras Juvenil,Sugestão D&D PT-BR,Dragão,,Médio,4,,,,,REVISAR
 mm24-kenku,Monster Manual 2024,Kenku,Kenku,Manter ou revisar,Monstruosidade,,Médio,1/4,,,,,REVISAR
-mm24-killer-whale,Monster Manual 2024,Killer Whale,Killer Whale,Revisar tradução manual,Besta,,Enorme,3,,,,,REVISAR
+mm24-killer-whale,Monster Manual 2024,Killer Whale,Orca,Revisar tradução manual,Besta,,Enorme,3,,,,,REVISAR
 mm24-knight,Monster Manual 2024,Knight,Cavaleiro,Oficial D&D PT-BR,Humanoide,,Médio,3,,,,,SIM
 mm24-kobold-warrior,Monster Manual 2024,Kobold Warrior,Kobold Guerreiro,Oficial D&D PT-BR,Dragão,,Pequeno,1/8,,,,,SIM
 mm24-kraken,Monster Manual 2024,Kraken,Kraken,Oficial D&D PT-BR (mantido),Monstruosidade,,Médio,23,,,,,SIM
 mm24-kuo-toa,Monster Manual 2024,Kuo-toa,Kuo-toa,Manter ou revisar,Aberração,,Médio,1/4,,,,,REVISAR
-mm24-kuo-toa-archpriest,Monster Manual 2024,Kuo-toa Archpriest,Kuo-toa Archpriest,Manter ou revisar,Aberração,,Médio,6,,,,,REVISAR
-mm24-kuo-toa-monitor,Monster Manual 2024,Kuo-toa Monitor,Kuo-toa Monitor,Manter ou revisar,Aberração,,Médio,3,,,,,REVISAR
-mm24-kuo-toa-whip,Monster Manual 2024,Kuo-toa Whip,Kuo-toa Whip,Manter ou revisar,Aberração,,Médio,1,,,,,REVISAR
-mm24-lacedon-ghoul,Monster Manual 2024,Lacedon Ghoul,Lacedon Ghoul,Revisar tradução manual,Morto-vivo,,Médio,1,,,,,REVISAR
+mm24-kuo-toa-archpriest,Monster Manual 2024,Kuo-toa Archpriest,Arquisacerdote Kuo-toa,Manter ou revisar,Aberração,,Médio,6,,,,,REVISAR
+mm24-kuo-toa-monitor,Monster Manual 2024,Kuo-toa Monitor,Monitor Kuo-toa,Manter ou revisar,Aberração,,Médio,3,,,,,REVISAR
+mm24-kuo-toa-whip,Monster Manual 2024,Kuo-toa Whip,Flagelador Kuo-toa,Manter ou revisar,Aberração,,Médio,1,,,,,REVISAR
+mm24-lacedon-ghoul,Monster Manual 2024,Lacedon Ghoul,Carniçal Lacedon,Revisar tradução manual,Morto-vivo,,Médio,1,,,,,REVISAR
 mm24-lamia,Monster Manual 2024,Lamia,Lamia,Manter ou revisar,Corruptor,,Grande,4,,,,,REVISAR
 mm24-larva,Monster Manual 2024,Larva,Larva,Manter ou revisar,Corruptor,,Médio,0,,,,,REVISAR
 mm24-lemure,Monster Manual 2024,Lemure,Lemure,Manter ou revisar,Corruptor,Devil,Médio,0,,,,,REVISAR
 mm24-lich,Monster Manual 2024,Lich,Lich,Oficial D&D PT-BR (mantido),Morto-vivo,Wizard,Médio,21,"Forest, Swamp","Floresta, Pântano",lndividual,Individual,SIM
-mm24-lion,Monster Manual 2024,Lion,Lion,Manter ou revisar,Besta,,Grande,1,,,,,REVISAR
-mm24-lizard,Monster Manual 2024,Lizard,Lizard,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
-mm24-lizardfolk-geomancer,Monster Manual 2024,Lizardfolk Geomancer,Lizardfolk Geomancer,Revisar tradução manual,Elemental,,Médio,2,,,,,REVISAR
-mm24-lizardfolk-sovereign,Monster Manual 2024,Lizardfolk Sovereign,Lizardfolk Sovereign,Revisar tradução manual,Elemental,,Médio,4,Any,Qualquer,"Arcana, lndividual","Arcano, Individual",REVISAR
+mm24-lion,Monster Manual 2024,Lion,Leão,Oficial D&D/WoW PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-lizard,Monster Manual 2024,Lizard,Lagarto,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-lizardfolk-geomancer,Monster Manual 2024,Lizardfolk Geomancer,Geomante Povo-Lagarto,Revisar tradução manual,Elemental,,Médio,2,,,,,REVISAR
+mm24-lizardfolk-sovereign,Monster Manual 2024,Lizardfolk Sovereign,Soberano Povo-Lagarto,Oficial D&D/WoW PT-BR,Elemental,,Médio,4,Any,Qualquer,"Arcana, lndividual","Arcano, Individual",REVISAR
 mm24-mage,Monster Manual 2024,Mage,Mago,Oficial D&D PT-BR,Humanoide,Wizard,Médio,6,,,,,SIM
-mm24-mage-apprentice,Monster Manual 2024,Mage Apprentice,Mago Apprentice,Sugestão D&D PT-BR,Humanoide,Wizard,Médio,2,,,,,REVISAR
-mm24-magma-mephit,Monster Manual 2024,Magma Mephit,Magma Mephit,Revisar tradução manual,Elemental,,Pequeno,1/2,,,,,REVISAR
+mm24-mage-apprentice,Monster Manual 2024,Mage Apprentice,Aprendiz de Mago,Oficial D&D/WoW PT-BR,Humanoide,Wizard,Médio,2,,,,,REVISAR
+mm24-magma-mephit,Monster Manual 2024,Magma Mephit,Mefite de Magma,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/2,,,,,REVISAR
 mm24-magmin,Monster Manual 2024,Magmin,Magmin,Manter ou revisar,Elemental,,Pequeno,1/2,,,,,REVISAR
-mm24-mammoth,Monster Manual 2024,Mammoth,Mammoth,Manter ou revisar,Besta,,Enorme,6,,,,,REVISAR
+mm24-mammoth,Monster Manual 2024,Mammoth,Mamute,Oficial D&D/WoW PT-BR,Besta,,Enorme,6,,,,,REVISAR
 mm24-manes,Monster Manual 2024,Manes,Manes,Manter ou revisar,Corruptor,Demon,Pequeno,1/8,,,,,REVISAR
-mm24-manes-vaporspawn,Monster Manual 2024,Manes Vaporspawn,Manes Vaporspawn,Revisar tradução manual,Corruptor,Demon,Médio,1,Planar (Abyss),Planar (Abismo),None,Nenhum,REVISAR
+mm24-manes-vaporspawn,Monster Manual 2024,Manes Vaporspawn,Cria-de-Vapor Manes,Revisar tradução manual,Corruptor,Demon,Médio,1,Planar (Abyss),Planar (Abismo),None,Nenhum,REVISAR
 mm24-manticore,Monster Manual 2024,Manticore,Manticora,Oficial D&D PT-BR,Monstruosidade,,Grande,3,,,,,SIM
 mm24-marid,Monster Manual 2024,Marid,Marid,Manter ou revisar,Elemental,Cenie,Grande,11,,,,,REVISAR
 mm24-marilith,Monster Manual 2024,Marilith,Marilith,Manter ou revisar,Corruptor,Demon,Grande,16,,,,,REVISAR
 mm24-medusa,Monster Manual 2024,Medusa,Medusa,Oficial D&D PT-BR,Monstruosidade,,Médio,6,,,,,SIM
-mm24-merfolk-skirmisher,Monster Manual 2024,Merfolk Skirmisher,Merfolk Escaramuçador,Sugestão D&D PT-BR,Elemental,,Médio,1/8,"Coastal, U nderwater","Costeiro, u nderwater",I nd ivid ua I,Individual,REVISAR
-mm24-merfolk-wavebender,Monster Manual 2024,Merfolk Wavebender,Merfolk Wavebender,Revisar tradução manual,Elemental,,Médio,6,,,,,REVISAR
+mm24-merfolk-skirmisher,Monster Manual 2024,Merfolk Skirmisher,Escaramuçador Povo do Mar,Sugestão D&D PT-BR,Elemental,,Médio,1/8,"Coastal, U nderwater","Costeiro, u nderwater",I nd ivid ua I,Individual,REVISAR
+mm24-merfolk-wavebender,Monster Manual 2024,Merfolk Wavebender,Dobrador de Ondas Povo do Mar,Revisar tradução manual,Elemental,,Médio,6,,,,,REVISAR
 mm24-merrow,Monster Manual 2024,Merrow,Merrow,Manter ou revisar,Monstruosidade,,Grande,2,,,,,REVISAR
 mm24-mezzoloth,Monster Manual 2024,Mezzoloth,Mezzoloth,Manter ou revisar,Corruptor,Yugoloth,Médio,5,Pla na r (Cehen na),pla na r (cehen na),Armaments,Armamentos,REVISAR
 mm24-mimic,Monster Manual 2024,Mimic,Mímico,Oficial D&D PT-BR,Monstruosidade,,Médio,2,,,,,SIM
 mm24-mind-flayer,Monster Manual 2024,Mind Flayer,Devorador de Mentes,Oficial D&D PT-BR,Aberração,,Médio,7,,,,,SIM
-mm24-mind-flayer-arcanist,Monster Manual 2024,Mind Flayer Arcanist,Mind Flayer Arcanist,Revisar tradução manual,Aberração,,Médio,11,U nderdark,Subterrâneo,Armaments,Armamentos,REVISAR
+mm24-mind-flayer-arcanist,Monster Manual 2024,Mind Flayer Arcanist,Devorador de Mentes Arcanista,Revisar tradução manual,Aberração,,Médio,11,U nderdark,Subterrâneo,Armaments,Armamentos,REVISAR
 mm24-minotaur-of-baphomet,Monster Manual 2024,Minotaur of Baphomet,Minotauro de Bafomé,Oficial D&D PT-BR,Monstruosidade,,Grande,3,Planar (Mechanus),Planar (mechanus),None,Nenhum,SIM
-mm24-minotaur-skeleton,Monster Manual 2024,Minotaur Skeleton,Minotaur Esqueleto,Sugestão D&D PT-BR,Morto-vivo,,Médio,2,,,,,REVISAR
+mm24-minotaur-skeleton,Monster Manual 2024,Minotaur Skeleton,Esqueleto de Minotauro,Oficial D&D/WoW PT-BR,Morto-vivo,,Médio,2,,,,,REVISAR
 mm24-modron-duodrone,Monster Manual 2024,Modron Duodrone,Modron Duodrone,Revisar tradução manual,Constructo,,Médio,1/4,,,,,REVISAR
 mm24-modron-monodrone,Monster Manual 2024,Modron Monodrone,Modron Monodrone,Revisar tradução manual,Constructo,,Médio,1/8,,,,,REVISAR
 mm24-modron-pentadrone,Monster Manual 2024,Modron Pentadrone,Modron Pentadrone,Revisar tradução manual,Constructo,,Médio,2,,,,,REVISAR
 mm24-modron-quadrone,Monster Manual 2024,Modron Quadrone,Modron Quadrone,Revisar tradução manual,Constructo,,Médio,1,,,,,REVISAR
 mm24-modron-tridrone,Monster Manual 2024,Modron Tridrone,Modron Tridrone,Revisar tradução manual,Constructo,,Médio,1/2,,,,,REVISAR
-mm24-mud-mephit,Monster Manual 2024,Mud Mephit,Mud Mephit,Revisar tradução manual,Elemental,,Pequeno,1/4,,,,,REVISAR
-mm24-mule,Monster Manual 2024,Mule,Mule,Manter ou revisar,Besta,,Médio,1/8,,,,,REVISAR
+mm24-mud-mephit,Monster Manual 2024,Mud Mephit,Mefite de Lama,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/4,,,,,REVISAR
+mm24-mule,Monster Manual 2024,Mule,Mula,Manter ou revisar,Besta,,Médio,1/8,,,,,REVISAR
 mm24-mummy,Monster Manual 2024,Mummy,Múmia,Oficial D&D PT-BR,Morto-vivo,,Médio,3,,,,,SIM
 mm24-mummy-lord,Monster Manual 2024,Mummy Lord,Senhor das Múmias,Oficial D&D PT-BR,Morto-vivo,Cleric,Médio,15,,,,,SIM
 mm24-myconid-adult,Monster Manual 2024,Myconid Adult,Miconídeo Adulto,Oficial D&D PT-BR,Planta,,Médio,1/2,,,,,SIM
-mm24-myconid-sovereign,Monster Manual 2024,Myconid Sovereign,Myconid Sovereign,Revisar tradução manual,Planta,,Grande,2,,,,,REVISAR
-mm24-myconid-spore-servant,Monster Manual 2024,Myconid Spore Servant,Myconid Spore Servant,Revisar tradução manual,Planta,,Médio,1,,,,,REVISAR
-mm24-myconid-sprout,Monster Manual 2024,Myconid Sprout,Myconid Sprout,Revisar tradução manual,Planta,,Pequeno,0,Underdark,Subterrâneo,Any,Qualquer,REVISAR
+mm24-myconid-sovereign,Monster Manual 2024,Myconid Sovereign,Soberano Miconide,Revisar tradução manual,Planta,,Grande,2,,,,,REVISAR
+mm24-myconid-spore-servant,Monster Manual 2024,Myconid Spore Servant,Servo de Esporos Miconide,Revisar tradução manual,Planta,,Médio,1,,,,,REVISAR
+mm24-myconid-sprout,Monster Manual 2024,Myconid Sprout,Broto Miconide,Revisar tradução manual,Planta,,Pequeno,0,Underdark,Subterrâneo,Any,Qualquer,REVISAR
 mm24-nalfeshnee,Monster Manual 2024,Nalfeshnee,Nalfeshnee,Manter ou revisar,Corruptor,Demon,Grande,13,,,,,REVISAR
 mm24-needle-blight,Monster Manual 2024,Needle Blight,Praga das Agulhas,Oficial D&D PT-BR,Planta,,Médio,1/4,,,,,SIM
 mm24-night-hag,Monster Manual 2024,Night Hag,Bruxa da Noite,Oficial D&D PT-BR,Corruptor,,Médio,5,,,,,SIM
 mm24-nightmare,Monster Manual 2024,Nightmare,Pesadelo,Oficial D&D PT-BR,Corruptor,,Grande,3,,,,,SIM
 mm24-noble,Monster Manual 2024,Noble,Nobre,Oficial D&D PT-BR,Humanoide,,Médio,1/8,,,,,SIM
-mm24-noble-prodigy,Monster Manual 2024,Noble Prodigy,Noble Prodigy,Revisar tradução manual,Humanoide,,Médio,10,,,,,REVISAR
+mm24-noble-prodigy,Monster Manual 2024,Noble Prodigy,Prodígio Nobre,Oficial D&D/WoW PT-BR,Humanoide,,Médio,10,,,,,REVISAR
 mm24-nothic,Monster Manual 2024,Nothic,Nothic,Oficial D&D PT-BR (mantido),Aberração,,Médio,2,Pl a na r (Cehen na),pl a na r (cehen na),Arm a ments,Armamentos,SIM
 mm24-nycaloth,Monster Manual 2024,Nycaloth,Nycaloth,Manter ou revisar,Corruptor,Yugoloth,Grande,9,Underdark,Subterrâneo,None,Nenhum,REVISAR
 mm24-ochre-jelly,Monster Manual 2024,Ochre Jelly,Geleia Ocre,Oficial D&D PT-BR,Gosma,,Grande,2,,,,,SIM
-mm24-octopus,Monster Manual 2024,Octopus,Octopus,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
+mm24-octopus,Monster Manual 2024,Octopus,Polvo,Manter ou revisar,Besta,,Pequeno,0,,,,,REVISAR
 mm24-ogre,Monster Manual 2024,Ogre,Ogro,Oficial D&D PT-BR,Gigante,,Grande,2,,,,,SIM
-mm24-ogre-zombie,Monster Manual 2024,Ogre Zombie,Ogro Zumbi,Oficial D&D PT-BR,Morto-vivo,,Grande,2,,,,,SIM
-mm24-ogrillon-ogre,Monster Manual 2024,Ogrillon Ogre,Ogrillon Ogre,Revisar tradução manual,Gigante,,Grande,1,,,,,REVISAR
+mm24-ogre-zombie,Monster Manual 2024,Ogre Zombie,Zumbi Ogro,Oficial D&D/WoW PT-BR,Morto-vivo,,Grande,2,,,,,SIM
+mm24-ogrillon-ogre,Monster Manual 2024,Ogrillon Ogre,Ogro Ogrillon,Revisar tradução manual,Gigante,,Grande,1,,,,,REVISAR
 mm24-oni,Monster Manual 2024,Oni,Oni,Manter ou revisar,Corruptor,,Grande,7,,,,,REVISAR
 mm24-otyugh,Monster Manual 2024,Otyugh,Otyugh,Manter ou revisar,Aberração,,Médio,5,Underdark,Subterrâneo,Any,Qualquer,REVISAR
-mm24-owl,Monster Manual 2024,Owl,Owl,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-owl,Monster Manual 2024,Owl,Coruja,Oficial D&D/WoW PT-BR,Besta,,Miúdo,0,,,,,REVISAR
 mm24-owlbear,Monster Manual 2024,Owlbear,Urso-Coruja,Oficial D&D PT-BR,Monstruosidade,,Médio,3,,,,,SIM
-mm24-panther,Monster Manual 2024,Panther,Panther,Manter ou revisar,Besta,,Miúdo,1/4,,,,,REVISAR
+mm24-panther,Monster Manual 2024,Panther,Pantera,Oficial D&D/WoW PT-BR,Besta,,Miúdo,1/4,,,,,REVISAR
 mm24-pegasus,Monster Manual 2024,Pegasus,Pégaso,Oficial D&D PT-BR,Celestial,,Médio,2,,,,,SIM
-mm24-performer,Monster Manual 2024,Performer,Performer,Manter ou revisar,Humanoide,,Médio,1/2,,,,,REVISAR
-mm24-performer-legend,Monster Manual 2024,Performer Legend,Performer Legend,Revisar tradução manual,Humanoide,,Médio,10,,,,,REVISAR
-mm24-performer-maestro,Monster Manual 2024,Performer Maestro,Performer Maestro,Revisar tradução manual,Humanoide,,Médio,6,,,,,REVISAR
+mm24-performer,Monster Manual 2024,Performer,Artista,Manter ou revisar,Humanoide,,Médio,1/2,,,,,REVISAR
+mm24-performer-legend,Monster Manual 2024,Performer Legend,Artista Lendário,Revisar tradução manual,Humanoide,,Médio,10,,,,,REVISAR
+mm24-performer-maestro,Monster Manual 2024,Performer Maestro,Artista Maestro,Revisar tradução manual,Humanoide,,Médio,6,,,,,REVISAR
 mm24-peryton,Monster Manual 2024,Peryton,Peryton,Manter ou revisar,Monstruosidade,,Médio,2,,,,,REVISAR
-mm24-phase-spider,Monster Manual 2024,Phase Spider,Aranha Transplanar,Oficial D&D PT-BR,Monstruosidade,,Médio,3,,,,,SIM
-mm24-piercer,Monster Manual 2024,Piercer,Piercer,Manter ou revisar,Aberração,,Médio,1/2,,,,,REVISAR
+mm24-phase-spider,Monster Manual 2024,Phase Spider,Aranha Interplanar,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,3,,,,,SIM
+mm24-piercer,Monster Manual 2024,Piercer,Perfurador,Oficial D&D/WoW PT-BR,Aberração,,Médio,1/2,,,,,REVISAR
 mm24-piranha,Monster Manual 2024,Piranha,Piranha,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
 mm24-pirate,Monster Manual 2024,Pirate,Pirata,Oficial D&D PT-BR,Humanoide,,Médio,1,,,,,SIM
-mm24-pirate-admiral,Monster Manual 2024,Pirate Admiral,Pirate Admiral,Revisar tradução manual,Humanoide,,Médio,12,,,,,REVISAR
+mm24-pirate-admiral,Monster Manual 2024,Pirate Admiral,Almirante Pirata,Oficial D&D/WoW PT-BR,Humanoide,,Médio,12,,,,,REVISAR
 mm24-pirate-captain,Monster Manual 2024,Pirate Captain,Capitão Pirata,Oficial D&D PT-BR,Humanoide,,Médio,6,,,,,SIM
 mm24-pit-fiend,Monster Manual 2024,Pit Fiend,Senhor das Profundezas,Oficial D&D PT-BR,Corruptor,Devil,Grande,20,,,,,SIM
-mm24-pixie-wonderbringer,Monster Manual 2024,Pixie Wonderbringer,Pixie Wonderbringer,Revisar tradução manual,Fada,,Miúdo,5,,,,,REVISAR
+mm24-pixie-wonderbringer,Monster Manual 2024,Pixie Wonderbringer,Fadinha Portadora de Maravilhas,Oficial D&D/WoW PT-BR,Fada,,Miúdo,5,,,,,REVISAR
 mm24-planetar,Monster Manual 2024,Planetar,Planetar,Manter ou revisar,Celestial,Angel,Grande,16,"Underdark, Urban","Subterrâneo, Urbano",Any,Qualquer,REVISAR
-mm24-plesiosaurus,Monster Manual 2024,Plesiosaurus,Plesiosaurus,Manter ou revisar,Besta,Dinosau,Grande,2,,,,,REVISAR
-mm24-polar-bear,Monster Manual 2024,Polar Bear,Polar Bear,Revisar tradução manual,Besta,,Grande,2,,,,,REVISAR
+mm24-plesiosaurus,Monster Manual 2024,Plesiosaurus,Plesiossauro,Manter ou revisar,Besta,Dinosau,Grande,2,,,,,REVISAR
+mm24-polar-bear,Monster Manual 2024,Polar Bear,Urso Polar,Revisar tradução manual,Besta,,Grande,2,,,,,REVISAR
 mm24-poltergeist,Monster Manual 2024,Poltergeist,Poltergeist,Manter ou revisar,Morto-vivo,,Médio,2,Any,Qualquer,"lndividual, Relics","Individual, Relíquias",REVISAR
-mm24-pony,Monster Manual 2024,Pony,Pony,Manter ou revisar,Besta,,Médio,1/8,,,,,REVISAR
+mm24-pony,Monster Manual 2024,Pony,Pônei,Oficial D&D/WoW PT-BR,Besta,,Médio,1/8,,,,,REVISAR
 mm24-priest,Monster Manual 2024,Priest,Sacerdote,Sugestão D&D PT-BR,Humanoide,Cleric,Médio,2,,,,,REVISAR
-mm24-priest-acolyte,Monster Manual 2024,Priest Acolyte,Sacerdote Acolyte,Sugestão D&D PT-BR,Humanoide,Cleric,Médio,1/4,,,,,REVISAR
-mm24-pseudodragon,Monster Manual 2024,Pseudodragon,Pseudodragon,Manter ou revisar,Dragão,,Miúdo,1/4,,,,,REVISAR
+mm24-priest-acolyte,Monster Manual 2024,Priest Acolyte,Acólito Sacerdote,Oficial D&D/WoW PT-BR,Humanoide,Cleric,Médio,1/4,,,,,REVISAR
+mm24-pseudodragon,Monster Manual 2024,Pseudodragon,Pseudodragão,Manter ou revisar,Dragão,,Miúdo,1/4,,,,,REVISAR
 mm24-purple-worm,Monster Manual 2024,Purple Worm,Verme Púrpura,Oficial D&D PT-BR,Monstruosidade,,Médio,15,"Desert, Underdark","Deserto, Subterrâneo",None,Nenhum,SIM
 mm24-quaggoth,Monster Manual 2024,Quaggoth,Quaggoth,Manter ou revisar,Monstruosidade,,Médio,2,,,,,REVISAR
 mm24-quaggoth-thonot,Monster Manual 2024,Quaggoth Thonot,Quaggoth Thonot,Revisar tradução manual,Monstruosidade,,Médio,3,,,,,REVISAR
 mm24-quasit,Monster Manual 2024,Quasit,Quasit,Manter ou revisar,Corruptor,Demon,Miúdo,1,Planar (Abyss),Planar (Abismo),None,Nenhum,REVISAR
-mm24-questing-knight,Monster Manual 2024,Questing Knight,Questing Cavaleiro,Sugestão D&D PT-BR,Humanoide,,Médio,12,,,,,REVISAR
+mm24-questing-knight,Monster Manual 2024,Questing Knight,Cavaleiro Andante,Oficial D&D/WoW PT-BR,Humanoide,,Médio,12,,,,,REVISAR
 mm24-rakshasa,Monster Manual 2024,Rakshasa,Rakshasa,Oficial D&D PT-BR (mantido),Corruptor,,Médio,13,"Planar (Nine Hells), Urban","Planar (Nove Infernos), Urbano",Relics,Relíquias,SIM
-mm24-rat,Monster Manual 2024,Rat,Rat,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
-mm24-raven,Monster Manual 2024,Raven,Raven,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-rat,Monster Manual 2024,Rat,Rato,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
+mm24-raven,Monster Manual 2024,Raven,Corvo,Oficial D&D/WoW PT-BR,Besta,,Miúdo,0,,,,,REVISAR
 mm24-red-dragon-wyrmling,Monster Manual 2024,Red Dragon Wyrmling,Filhote de Dragão Vermelho,Oficial D&D PT-BR,Dragão,Chromatic,Médio,4,,,,,SIM
-mm24-red-slaad,Monster Manual 2024,Red Slaad,Red Slaad,Revisar tradução manual,Aberração,,Grande,5,,,,,REVISAR
-mm24-reef-shark,Monster Manual 2024,Reef Shark,Reef Shark,Revisar tradução manual,Besta,,Médio,1/2,,,,,REVISAR
+mm24-red-slaad,Monster Manual 2024,Red Slaad,Slaad Vermelho,Revisar tradução manual,Aberração,,Grande,5,,,,,REVISAR
+mm24-reef-shark,Monster Manual 2024,Reef Shark,Tubarão de Recife,Oficial D&D/WoW PT-BR,Besta,,Médio,1/2,,,,,REVISAR
 mm24-remorhaz,Monster Manual 2024,Remorhaz,Remorhaz,Manter ou revisar,Monstruosidade,,Enorme,11,,,,,REVISAR
-mm24-revenant,Monster Manual 2024,Revenant,Revenant,Manter ou revisar,Morto-vivo,,Médio,5,"Forest, Swamp, Urban","Floresta, Pântano, Urbano",Any,Qualquer,REVISAR
-mm24-rhinoceros,Monster Manual 2024,Rhinoceros,Rhinoceros,Manter ou revisar,Besta,,Grande,2,,,,,REVISAR
-mm24-riding-horse,Monster Manual 2024,Riding Horse,Riding Horse,Revisar tradução manual,Besta,,Grande,1/4,,,,,REVISAR
+mm24-revenant,Monster Manual 2024,Revenant,Ressurgido,Manter ou revisar,Morto-vivo,,Médio,5,"Forest, Swamp, Urban","Floresta, Pântano, Urbano",Any,Qualquer,REVISAR
+mm24-rhinoceros,Monster Manual 2024,Rhinoceros,Rinoceronte,Oficial D&D/WoW PT-BR,Besta,,Grande,2,,,,,REVISAR
+mm24-riding-horse,Monster Manual 2024,Riding Horse,Cavalo de Montaria,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
 mm24-roc,Monster Manual 2024,Roc,Roca,Oficial D&D PT-BR,Monstruosidade,,Médio,11,,,,,SIM
 mm24-roper,Monster Manual 2024,Roper,Roper,Manter ou revisar,Aberração,,Grande,5,Underdark,Subterrâneo,Any,Qualquer,REVISAR
 mm24-rust-monster,Monster Manual 2024,Rust Monster,Monstro da Ferrugem,Oficial D&D PT-BR,Monstruosidade,,Médio,1/2,"Coastal, Underwater","Costeiro, Subaquático",Any,Qualquer,SIM
-mm24-saber-toothed-tiger,Monster Manual 2024,Saber-Toothed Tiger,Saber-Toothed Tiger,Manter ou revisar,Besta,,Miúdo,2,,,,,REVISAR
-mm24-sahuagin-baron,Monster Manual 2024,Sahuagin Baron,Sahuagin Baron,Revisar tradução manual,Corruptor,,Grande,5,,,,,REVISAR
-mm24-sahuagin-priest,Monster Manual 2024,Sahuagin Priest,Sahuagin Sacerdote,Sugestão D&D PT-BR,Corruptor,,Médio,2,,,,,REVISAR
-mm24-sahuagin-warrior,Monster Manual 2024,Sahuagin Warrior,Sahuagin Guerreiro,Sugestão D&D PT-BR,Corruptor,,Médio,1/2,,,,,REVISAR
+mm24-saber-toothed-tiger,Monster Manual 2024,Saber-Toothed Tiger,Tigre Dente-de-Sabre,Oficial D&D/WoW PT-BR,Besta,,Miúdo,2,,,,,REVISAR
+mm24-sahuagin-baron,Monster Manual 2024,Sahuagin Baron,Barão Sahuagin,Oficial D&D/WoW PT-BR,Corruptor,,Grande,5,,,,,REVISAR
+mm24-sahuagin-priest,Monster Manual 2024,Sahuagin Priest,Sacerdote Sahuagin,Oficial D&D/WoW PT-BR,Corruptor,,Médio,2,,,,,REVISAR
+mm24-sahuagin-warrior,Monster Manual 2024,Sahuagin Warrior,Guerreiro Sahuagin,Oficial D&D/WoW PT-BR,Corruptor,,Médio,1/2,,,,,REVISAR
 mm24-salamander,Monster Manual 2024,Salamander,Salamandra,Oficial D&D PT-BR,Elemental,,Grande,5,,,,,SIM
-mm24-salamander-fire-snake,Monster Manual 2024,Salamander Fire Snake,Salamander Fogo Snake,Sugestão D&D PT-BR,Elemental,,Médio,1,,,,,REVISAR
-mm24-salamander-inferno-master,Monster Manual 2024,Salamander Inferno Master,Salamander Inferno Master,Revisar tradução manual,Elemental,,Grande,15,"Forest, Planar (Feywild)","Floresta, Planar (Faéria)",lmplements,Implementos,REVISAR
-mm24-satyr,Monster Manual 2024,Satyr,Satyr,Manter ou revisar,Fada,,Médio,1/2,,,,,REVISAR
-mm24-satyr-revelmaster,Monster Manual 2024,Satyr Revelmaster,Satyr Revelmaster,Revisar tradução manual,Fada,,Médio,6,Crassland,Campina,None,Nenhum,REVISAR
+mm24-salamander-fire-snake,Monster Manual 2024,Salamander Fire Snake,Serpente de Fogo Salamandra,Sugestão D&D PT-BR,Elemental,,Médio,1,,,,,REVISAR
+mm24-salamander-inferno-master,Monster Manual 2024,Salamander Inferno Master,Mestre do Inferno Salamandra,Revisar tradução manual,Elemental,,Grande,15,"Forest, Planar (Feywild)","Floresta, Planar (Faéria)",lmplements,Implementos,REVISAR
+mm24-satyr,Monster Manual 2024,Satyr,Sátiro,Oficial D&D/WoW PT-BR,Fada,,Médio,1/2,,,,,REVISAR
+mm24-satyr-revelmaster,Monster Manual 2024,Satyr Revelmaster,Mestre da Folia Sátiro,Oficial D&D/WoW PT-BR,Fada,,Médio,6,Crassland,Campina,None,Nenhum,REVISAR
 mm24-scarecrow,Monster Manual 2024,Scarecrow,Espantalho,Oficial D&D PT-BR,Constructo,,Médio,1,"Farmland, Rural","farmland, rural",None,Nenhum,SIM
-mm24-scorpion,Monster Manual 2024,Scorpion,Scorpion,Manter ou revisar,Besta,,Grande,0,,,,,REVISAR
+mm24-scorpion,Monster Manual 2024,Scorpion,Escorpião,Manter ou revisar,Besta,,Grande,0,,,,,REVISAR
 mm24-scout,Monster Manual 2024,Scout,Batedor,Oficial D&D PT-BR,Humanoide,,Médio,1/2,Any,Qualquer,"Implements, Individual","Implementos, Individual",SIM
-mm24-scout-captain,Monster Manual 2024,Scout Captain,Scout Capitão,Sugestão D&D PT-BR,Humanoide,,Médio,3,"Coasta l, U nde rwate r","coasta l, u nde rwate r",Arcan a,Arcano,REVISAR
+mm24-scout-captain,Monster Manual 2024,Scout Captain,Capitão Batedor,Oficial D&D/WoW PT-BR,Humanoide,,Médio,3,"Coasta l, U nde rwate r","coasta l, u nde rwate r",Arcan a,Arcano,REVISAR
 mm24-sea-hag,Monster Manual 2024,Sea Hag,Bruxa do Mar,Oficial D&D PT-BR,Fada,,Médio,2,,,,,SIM
-mm24-seahorse,Monster Manual 2024,Seahorse,Seahorse,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
+mm24-seahorse,Monster Manual 2024,Seahorse,Cavalo-Marinho,Manter ou revisar,Besta,,Miúdo,0,,,,,REVISAR
 mm24-shadow,Monster Manual 2024,Shadow,Sombra,Oficial D&D PT-BR,Morto-vivo,,Médio,1/2,,,,,SIM
-mm24-shadow-demon,Monster Manual 2024,Shadow Demon,Sombrio Demon,Sugestão D&D PT-BR,Corruptor,Demon,Médio,4,,,,,REVISAR
-mm24-shadow-dragon,Monster Manual 2024,Shadow Dragon,Sombrio Dragon,Sugestão D&D PT-BR,Dragão,,Enorme,13,,,,,REVISAR
-mm24-shambling-mound,Monster Manual 2024,Shambling Mound,Shambling Mound,Revisar tradução manual,Planta,,Grande,5,,,,,REVISAR
+mm24-shadow-demon,Monster Manual 2024,Shadow Demon,Demônio das Sombras,Sugestão D&D PT-BR,Corruptor,Demon,Médio,4,,,,,REVISAR
+mm24-shadow-dragon,Monster Manual 2024,Shadow Dragon,Dragão das Sombras,Sugestão D&D PT-BR,Dragão,,Enorme,13,,,,,REVISAR
+mm24-shambling-mound,Monster Manual 2024,Shambling Mound,Monte Errante,Revisar tradução manual,Planta,,Grande,5,,,,,REVISAR
 mm24-shield-guardian,Monster Manual 2024,Shield Guardian,Guardião do Escudo,Oficial D&D PT-BR,Constructo,,Médio,7,"Mountain, Urban","Montanha, Urbano",Arcana,Arcano,SIM
 mm24-shrieker-fungus,Monster Manual 2024,Shrieker Fungus,Fungo Gritador,Oficial D&D PT-BR,Planta,,Médio,0,,,,,SIM
-mm24-silver-dragon-wyrmling,Monster Manual 2024,Silver Dragon Wyrmling,Filhote de Dragão Prateado,Oficial D&D PT-BR,Dragão,Metallic,Médio,2,"Mountain, Urban","Montanha, Urbano",Arcana,Arcano,SIM
+mm24-silver-dragon-wyrmling,Monster Manual 2024,Silver Dragon Wyrmling,Filhote de Dragão de Prata,Oficial D&D/WoW PT-BR,Dragão,Metallic,Médio,2,"Mountain, Urban","Montanha, Urbano",Arcana,Arcano,SIM
 mm24-skeleton,Monster Manual 2024,Skeleton,Esqueleto,Oficial D&D PT-BR,Morto-vivo,,Médio,1/4,,,,,SIM
-mm24-slaad-tadpole,Monster Manual 2024,Slaad Tadpole,Slaad Tadpole,Revisar tradução manual,Aberração,,Miúdo,1/8,Planar (Limbo),Planar (limbo),Any,Qualquer,REVISAR
-mm24-smoke-mephit,Monster Manual 2024,Smoke Mephit,Smoke Mephit,Revisar tradução manual,Elemental,,Pequeno,1/4,,,,,REVISAR
+mm24-slaad-tadpole,Monster Manual 2024,Slaad Tadpole,Girino Slaad,Revisar tradução manual,Aberração,,Miúdo,1/8,Planar (Limbo),Planar (limbo),Any,Qualquer,REVISAR
+mm24-smoke-mephit,Monster Manual 2024,Smoke Mephit,Mefite de Fumaça,Oficial D&D/WoW PT-BR,Elemental,,Pequeno,1/4,,,,,REVISAR
 mm24-solar,Monster Manual 2024,Solar,Solar,Manter ou revisar,Celestial,Angel,Grande,21,,,,,REVISAR
-mm24-spectator,Monster Manual 2024,Spectator,Spectator,Manter ou revisar,Aberração,Beholder,Médio,3,Underdark,Subterrâneo,Any,Qualquer,REVISAR
+mm24-spectator,Monster Manual 2024,Spectator,Espectador,Manter ou revisar,Aberração,Beholder,Médio,3,Underdark,Subterrâneo,Any,Qualquer,REVISAR
 mm24-specter,Monster Manual 2024,Specter,Espectro,Oficial D&D PT-BR,Morto-vivo,,Médio,1,"Desert, Planar (Upper Planes)","Deserto, Planar (Planos Superiores)",Arcana,Arcano,SIM
-mm24-sphinx-of-lore,Monster Manual 2024,Sphinx of Lore,Sphinx of Lore,Revisar tradução manual,Celestial,,Grande,11,,,,,REVISAR
-mm24-sphinx-of-valor,Monster Manual 2024,Sphinx of Valor,Sphinx of Valor,Revisar tradução manual,Celestial,,Grande,17,,,,,REVISAR
-mm24-sphinx-of-wonder,Monster Manual 2024,Sphinx of Wonder,Sphinx of Wonder,Revisar tradução manual,Celestial,,Grande,1,,,,,REVISAR
+mm24-sphinx-of-lore,Monster Manual 2024,Sphinx of Lore,Esfinge do Saber,Revisar tradução manual,Celestial,,Grande,11,,,,,REVISAR
+mm24-sphinx-of-valor,Monster Manual 2024,Sphinx of Valor,Esfinge do Valor,Revisar tradução manual,Celestial,,Grande,17,,,,,REVISAR
+mm24-sphinx-of-wonder,Monster Manual 2024,Sphinx of Wonder,Esfinge da Maravilha,Revisar tradução manual,Celestial,,Grande,1,,,,,REVISAR
 mm24-spider,Monster Manual 2024,Spider,Aranha,Oficial D&D PT-BR,Besta,,Miúdo,0,,,,,SIM
-mm24-spined-devil,Monster Manual 2024,Spined Devil,Spined Devil,Revisar tradução manual,Corruptor,Devil,Pequeno,2,,,,,REVISAR
-mm24-spirit-naga,Monster Manual 2024,Spirit Naga,Espírito Naga,Sugestão D&D PT-BR,Corruptor,,Médio,9,,,,,REVISAR
-mm24-sprite,Monster Manual 2024,Sprite,Duende,Oficial D&D PT-BR,Fada,,Miúdo,1/4,,,,,SIM
-mm24-spy,Monster Manual 2024,Spy,Spy,Manter ou revisar,Humanoide,,Médio,1,,,,,REVISAR
+mm24-spined-devil,Monster Manual 2024,Spined Devil,Diabo Espinhoso,Revisar tradução manual,Corruptor,Devil,Pequeno,2,,,,,REVISAR
+mm24-spirit-naga,Monster Manual 2024,Spirit Naga,Naga Espiritual,Sugestão D&D PT-BR,Corruptor,,Médio,9,,,,,REVISAR
+mm24-sprite,Monster Manual 2024,Sprite,Sprite,Oficial D&D/WoW PT-BR,Fada,,Miúdo,1/4,,,,,SIM
+mm24-spy,Monster Manual 2024,Spy,Espião,Oficial D&D/WoW PT-BR,Humanoide,,Médio,1,,,,,REVISAR
 mm24-stirge,Monster Manual 2024,Stirge,Estirge,Oficial D&D PT-BR,Monstruosidade,,Miúdo,1/8,,,,,SIM
-mm24-stone-giant,Monster Manual 2024,Stone Giant,Gigante de Pedra,Oficial D&D PT-BR,Gigante,,Médio,7,Any,Qualquer,None,Nenhum,SIM
+mm24-stone-giant,Monster Manual 2024,Stone Giant,Gigante da Pedra,Oficial D&D/WoW PT-BR,Gigante,,Médio,7,Any,Qualquer,None,Nenhum,SIM
 mm24-stone-golem,Monster Manual 2024,Stone Golem,Golem de Pedra,Oficial D&D PT-BR,Constructo,,Médio,10,"Coastal, U nderwater","Costeiro, u nderwater",Armaments,Armamentos,SIM
 mm24-storm-giant,Monster Manual 2024,Storm Giant,Gigante da Tempestade,Oficial D&D PT-BR,Gigante,,Médio,13,,,,,SIM
 mm24-succubus,Monster Manual 2024,Succubus,Súcubo,Oficial D&D PT-BR,Corruptor,,Médio,4,,,,,SIM
-mm24-swarm-of-bats,Monster Manual 2024,Swarm of Bats,Enxame de Bats,Sugestão D&D PT-BR,Besta,,Grande,1/4,,,,,REVISAR
-mm24-swarm-of-crawling-claws,Monster Manual 2024,Swarm of Crawling Claws,Enxame de Crawling Claws,Sugestão D&D PT-BR,Morto-vivo,,Médio,3,,,,,REVISAR
+mm24-swarm-of-bats,Monster Manual 2024,Swarm of Bats,Enxame de Morcegos,Oficial D&D/WoW PT-BR,Besta,,Grande,1/4,,,,,REVISAR
+mm24-swarm-of-crawling-claws,Monster Manual 2024,Swarm of Crawling Claws,Enxame de Garras Rastejantes,Sugestão D&D PT-BR,Morto-vivo,,Médio,3,,,,,REVISAR
 mm24-swarm-of-dretches,Monster Manual 2024,Swarm of Dretches,Enxame de Dretches,Sugestão D&D PT-BR,Corruptor,Demon,Grande,4,,,,,REVISAR
-mm24-swarm-of-larvae,Monster Manual 2024,Swarm of Larvae,Enxame de Larvae,Sugestão D&D PT-BR,Corruptor,,Grande,1,,,,,REVISAR
-mm24-swarm-of-lemures,Monster Manual 2024,Swarm of Lemures,Enxame de Lemures,Sugestão D&D PT-BR,Corruptor,Devil,Grande,3,Any,Qualquer,Arcana,Arcano,REVISAR
+mm24-swarm-of-larvae,Monster Manual 2024,Swarm of Larvae,Enxame de Larvas,Sugestão D&D PT-BR,Corruptor,,Grande,1,,,,,REVISAR
+mm24-swarm-of-lemures,Monster Manual 2024,Swarm of Lemures,Enxame de Lêmures,Sugestão D&D PT-BR,Corruptor,Devil,Grande,3,Any,Qualquer,Arcana,Arcano,REVISAR
 mm24-swarm-of-piranhas,Monster Manual 2024,Swarm of Piranhas,Enxame de Piranhas,Sugestão D&D PT-BR,Besta,,Médio,1,,,,,REVISAR
-mm24-swarm-of-rats,Monster Manual 2024,Swarm of Rats,Enxame de Rats,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
-mm24-swarm-of-ravens,Monster Manual 2024,Swarm of Ravens,Enxame de Ravens,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
-mm24-swarm-of-stirges,Monster Manual 2024,Swarm of Stirges,Enxame de Stirges,Sugestão D&D PT-BR,Monstruosidade,,Médio,2,,,,,REVISAR
-mm24-swarm-of-venomous-snakes,Monster Manual 2024,Swarm of Venomous Snakes,Enxame de Venomous Snakes,Sugestão D&D PT-BR,Besta,,Médio,2,,,,,REVISAR
+mm24-swarm-of-rats,Monster Manual 2024,Swarm of Rats,Enxame de Ratos,Sugestão D&D PT-BR,Besta,,Médio,1/4,,,,,REVISAR
+mm24-swarm-of-ravens,Monster Manual 2024,Swarm of Ravens,Enxame de Corvos,Oficial D&D/WoW PT-BR,Besta,,Médio,1/4,,,,,REVISAR
+mm24-swarm-of-stirges,Monster Manual 2024,Swarm of Stirges,Enxame de Estirges,Sugestão D&D PT-BR,Monstruosidade,,Médio,2,,,,,REVISAR
+mm24-swarm-of-venomous-snakes,Monster Manual 2024,Swarm of Venomous Snakes,Enxame de Serpentes Peçonhentas,Sugestão D&D PT-BR,Besta,,Médio,2,,,,,REVISAR
 mm24-tarrasque,Monster Manual 2024,Tarrasque,Tarrasque,Oficial D&D PT-BR (mantido),Monstruosidade,Titan,Imenso,30,,,,,SIM
-mm24-thri-kreen-marauder,Monster Manual 2024,Thri-kreen Marauder,Thri-kreen Marauder,Manter ou revisar,Monstruosidade,,Médio,1,Any,Qualquer,Armaments,Armamentos,REVISAR
-mm24-tiger,Monster Manual 2024,Tiger,Tiger,Manter ou revisar,Besta,,Grande,1,,,,,REVISAR
-mm24-tough,Monster Manual 2024,Tough,Tough,Manter ou revisar,Humanoide,,Médio,1/2,,,,,REVISAR
-mm24-tough-boss,Monster Manual 2024,Tough Boss,Tough Chefe,Sugestão D&D PT-BR,Humanoide,,Médio,4,,,,,REVISAR
+mm24-thri-kreen-marauder,Monster Manual 2024,Thri-kreen Marauder,Saqueador Thri-kreen,Manter ou revisar,Monstruosidade,,Médio,1,Any,Qualquer,Armaments,Armamentos,REVISAR
+mm24-tiger,Monster Manual 2024,Tiger,Tigre,Oficial D&D/WoW PT-BR,Besta,,Grande,1,,,,,REVISAR
+mm24-tough,Monster Manual 2024,Tough,Valentão,Oficial D&D/WoW PT-BR,Humanoide,,Médio,1/2,,,,,REVISAR
+mm24-tough-boss,Monster Manual 2024,Tough Boss,Chefe Valentão,Oficial D&D/WoW PT-BR,Humanoide,,Médio,4,,,,,REVISAR
 mm24-treant,Monster Manual 2024,Treant,Ente,Oficial D&D PT-BR,Planta,,Enorme,9,,,,,SIM
-mm24-tree-blight,Monster Manual 2024,Tree Blight,Tree Blight,Revisar tradução manual,Planta,,Enorme,7,,,,,REVISAR
-mm24-triceratops,Monster Manual 2024,Triceratops,Triceratops,Manter ou revisar,Besta,Dinosaur,Enorme,5,,,,,REVISAR
-mm24-troglodyte,Monster Manual 2024,Troglodyte,Troglodyte,Manter ou revisar,Monstruosidade,,Médio,1/4,,,,,REVISAR
+mm24-tree-blight,Monster Manual 2024,Tree Blight,Praga Arbórea,Revisar tradução manual,Planta,,Enorme,7,,,,,REVISAR
+mm24-triceratops,Monster Manual 2024,Triceratops,Tricerátope,Manter ou revisar,Besta,Dinosaur,Enorme,5,,,,,REVISAR
+mm24-troglodyte,Monster Manual 2024,Troglodyte,Troglodita,Manter ou revisar,Monstruosidade,,Médio,1/4,,,,,REVISAR
 mm24-troll,Monster Manual 2024,Troll,Troll,Oficial D&D PT-BR (mantido),Gigante,,Médio,5,,,,,SIM
-mm24-twig-blight,Monster Manual 2024,Twig Blight,Twig Blight,Revisar tradução manual,Planta,,Pequeno,1/8,,,,,REVISAR
-mm24-tyrannosaurus-rex,Monster Manual 2024,Tyrannosaurus Rex,Tyrannosaurus Rex,Revisar tradução manual,Besta,Dinosau,Enorme,9,,,,,REVISAR
+mm24-twig-blight,Monster Manual 2024,Twig Blight,Praga de Galhos,Revisar tradução manual,Planta,,Pequeno,1/8,,,,,REVISAR
+mm24-tyrannosaurus-rex,Monster Manual 2024,Tyrannosaurus Rex,Tiranossauro Rex,Revisar tradução manual,Besta,Dinosau,Enorme,9,,,,,REVISAR
 mm24-ultroloth,Monster Manual 2024,Ultroloth,Ultroloth,Manter ou revisar,Corruptor,Yugoloth,Médio,13,Underdark,Subterrâneo,None,Nenhum,REVISAR
 mm24-umber-hulk,Monster Manual 2024,Umber Hulk,Hulk Umbral,Oficial D&D PT-BR,Monstruosidade,,Grande,5,"Forest, Planar (Feywild)","Floresta, Planar (Faéria)",Any,Qualquer,SIM
 mm24-unicorn,Monster Manual 2024,Unicorn,Unicórnio,Oficial D&D PT-BR,Celestial,,Grande,5,"Underdark, Urban","Subterrâneo, Urbano",Any,Qualquer,SIM
 mm24-vampire,Monster Manual 2024,Vampire,Vampiro,Oficial D&D PT-BR,Morto-vivo,,Médio,13,,,,,SIM
-mm24-vampire-familiar,Monster Manual 2024,Vampire Familiar,Vampire Familiar,Revisar tradução manual,Humanoide,,Médio,3,,,,,REVISAR
-mm24-vampire-nightbringer,Monster Manual 2024,Vampire Nightbringer,Vampire Nightbringer,Revisar tradução manual,Morto-vivo,,Médio,9,,,,,REVISAR
-mm24-vampire-spawn,Monster Manual 2024,Vampire Spawn,Vampire Spawn,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
-mm24-vampire-umbral-lord,Monster Manual 2024,Vampire Umbral Lord,Vampire Umbral Senhor,Sugestão D&D PT-BR,Morto-vivo,,Médio,15,,,,,REVISAR
-mm24-vine-blight,Monster Manual 2024,Vine Blight,Vine Blight,Revisar tradução manual,Planta,,Enorme,1/2,,,,,REVISAR
+mm24-vampire-familiar,Monster Manual 2024,Vampire Familiar,Familiar Vampiro,Revisar tradução manual,Humanoide,,Médio,3,,,,,REVISAR
+mm24-vampire-nightbringer,Monster Manual 2024,Vampire Nightbringer,Vampiro Portador da Noite,Revisar tradução manual,Morto-vivo,,Médio,9,,,,,REVISAR
+mm24-vampire-spawn,Monster Manual 2024,Vampire Spawn,Cria Vampírica,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
+mm24-vampire-umbral-lord,Monster Manual 2024,Vampire Umbral Lord,Senhor Umbral Vampiro,Sugestão D&D PT-BR,Morto-vivo,,Médio,15,,,,,REVISAR
+mm24-vine-blight,Monster Manual 2024,Vine Blight,Praga de Vinhas,Revisar tradução manual,Planta,,Enorme,1/2,,,,,REVISAR
 mm24-violet-fungus,Monster Manual 2024,Violet Fungus,Fungo Violeta,Oficial D&D PT-BR,Planta,,Médio,1/4,,,,,SIM
-mm24-violet-fungus-necrohulk,Monster Manual 2024,Violet Fungus Necrohulk,Violet Fungus Necrohulk,Revisar tradução manual,Planta,,Médio,7,"Hill, Mountain","Colina, Montanha",Any,Qualquer,REVISAR
+mm24-violet-fungus-necrohulk,Monster Manual 2024,Violet Fungus Necrohulk,Necrocolosso Fungo Violeta,Revisar tradução manual,Planta,,Médio,7,"Hill, Mountain","Colina, Montanha",Any,Qualquer,REVISAR
 mm24-vrock,Monster Manual 2024,Vrock,Vrock,Manter ou revisar,Corruptor,Demon,Grande,6,Any,Qualquer,Armaments,Armamentos,REVISAR
-mm24-vulture,Monster Manual 2024,Vulture,Vulture,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
+mm24-vulture,Monster Manual 2024,Vulture,Abutre,Oficial D&D/WoW PT-BR,Besta,,Médio,0,,,,,REVISAR
 mm24-warhorse,Monster Manual 2024,Warhorse,Cavalo de Guerra,Oficial D&D PT-BR,Besta,,Grande,1/2,,,,,SIM
-mm24-warhorse-skeleton,Monster Manual 2024,Warhorse Skeleton,Warhorse Esqueleto,Sugestão D&D PT-BR,Morto-vivo,,Grande,1/2,,,,,REVISAR
-mm24-warrior-commander,Monster Manual 2024,Warrior Commander,Guerreiro Commander,Sugestão D&D PT-BR,Humanoide,,Médio,10,,,,,REVISAR
-mm24-warrior-infantry,Monster Manual 2024,Warrior Infantry,Guerreiro Infantry,Sugestão D&D PT-BR,Humanoide,,Médio,1/8,,,,,REVISAR
-mm24-warrior-veteran,Monster Manual 2024,Warrior Veteran,Guerreiro Veteran,Sugestão D&D PT-BR,Humanoide,,Médio,3,,,,,REVISAR
+mm24-warhorse-skeleton,Monster Manual 2024,Warhorse Skeleton,Esqueleto de Cavalo de Guerra,Oficial D&D/WoW PT-BR,Morto-vivo,,Grande,1/2,,,,,REVISAR
+mm24-warrior-commander,Monster Manual 2024,Warrior Commander,Comandante Guerreiro,Oficial D&D/WoW PT-BR,Humanoide,,Médio,10,,,,,REVISAR
+mm24-warrior-infantry,Monster Manual 2024,Warrior Infantry,Guerreiro de Infantaria,Oficial D&D/WoW PT-BR,Humanoide,,Médio,1/8,,,,,REVISAR
+mm24-warrior-veteran,Monster Manual 2024,Warrior Veteran,Guerreiro Veterano,Oficial D&D/WoW PT-BR,Humanoide,,Médio,3,,,,,REVISAR
 mm24-water-elemental,Monster Manual 2024,Water Elemental,Elemental da Água,Oficial D&D PT-BR,Elemental,,Médio,5,,,,,SIM
-mm24-water-weird,Monster Manual 2024,Water Weird,Água Weird,Sugestão D&D PT-BR,Elemental,,Médio,3,"Arctic, Forest, Hill","Ártico, Floresta, Colina",Relics,Relíquias,REVISAR
-mm24-weasel,Monster Manual 2024,Weasel,Weasel,Manter ou revisar,Besta,,Médio,0,,,,,REVISAR
-mm24-werebear,Monster Manual 2024,Werebear,Werebear,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,5,,,,,REVISAR
-mm24-wereboar,Monster Manual 2024,Wereboar,Wereboar,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,4,"Forest, Urban","Floresta, Urbano",lndividual,Individual,REVISAR
-mm24-wererat,Monster Manual 2024,Wererat,Wererat,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,2,,,,,REVISAR
-mm24-weretiger,Monster Manual 2024,Weretiger,Weretiger,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,4,"Forest, Hill","Floresta, Colina",Any,Qualquer,REVISAR
-mm24-werewolf,Monster Manual 2024,Werewolf,Werewolf,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,3,,,,,REVISAR
+mm24-water-weird,Monster Manual 2024,Water Weird,Estranho d'Água,Oficial D&D/WoW PT-BR,Elemental,,Médio,3,"Arctic, Forest, Hill","Ártico, Floresta, Colina",Relics,Relíquias,REVISAR
+mm24-weasel,Monster Manual 2024,Weasel,Doninha,Oficial D&D/WoW PT-BR,Besta,,Médio,0,,,,,REVISAR
+mm24-werebear,Monster Manual 2024,Werebear,Homem-Urso,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,5,,,,,REVISAR
+mm24-wereboar,Monster Manual 2024,Wereboar,Homem-Javali,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,4,"Forest, Urban","Floresta, Urbano",lndividual,Individual,REVISAR
+mm24-wererat,Monster Manual 2024,Wererat,Homem-Rato,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,2,,,,,REVISAR
+mm24-weretiger,Monster Manual 2024,Weretiger,Homem-Tigre,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,4,"Forest, Hill","Floresta, Colina",Any,Qualquer,REVISAR
+mm24-werewolf,Monster Manual 2024,Werewolf,Lobisomem,Manter ou revisar,Monstruosidade,Lycanthrope,Médio,3,,,,,REVISAR
 mm24-white-dragon-wyrmling,Monster Manual 2024,White Dragon Wyrmling,Filhote de Dragão Branco,Oficial D&D PT-BR,Dragão,Chromatic,Médio,2,,,,,SIM
 mm24-wight,Monster Manual 2024,Wight,Criatura Tumular,Oficial D&D PT-BR,Morto-vivo,,Médio,3,,,,,SIM
 mm24-will-o-wisp,Monster Manual 2024,Will-o'-Wisp,Will-o'-Wisp,Manter ou revisar,Morto-vivo,,Miúdo,2,Arctic,Ártico,None,Nenhum,REVISAR
-mm24-winged-kobold,Monster Manual 2024,Winged Kobold,Winged Kobold,Revisar tradução manual,Dragão,,Pequeno,1/4,Underwater,Subaquático,Any,Qualquer,REVISAR
-mm24-winter-wolf,Monster Manual 2024,Winter Wolf,Winter Wolf,Revisar tradução manual,Monstruosidade,,Médio,3,,,,,REVISAR
-mm24-wolf,Monster Manual 2024,Wolf,Wolf,Manter ou revisar,Besta,,Miúdo,1/4,,,,,REVISAR
+mm24-winged-kobold,Monster Manual 2024,Winged Kobold,Kobold Alado,Oficial D&D/WoW PT-BR,Dragão,,Pequeno,1/4,Underwater,Subaquático,Any,Qualquer,REVISAR
+mm24-winter-wolf,Monster Manual 2024,Winter Wolf,Lobo Invernal,Oficial D&D/WoW PT-BR,Monstruosidade,,Médio,3,,,,,REVISAR
+mm24-wolf,Monster Manual 2024,Wolf,Lobo,Oficial D&D/WoW PT-BR,Besta,,Miúdo,1/4,,,,,REVISAR
 mm24-worg,Monster Manual 2024,Worg,Worg,Oficial D&D PT-BR (mantido),Fada,,Grande,1/2,,,,,SIM
 mm24-wraith,Monster Manual 2024,Wraith,Aparição,Oficial D&D PT-BR,Morto-vivo,,Médio,5,"Planar (Shadowfell), Underdark","Planar (Sombral), Subterrâneo",None,Nenhum,SIM
 mm24-wyvern,Monster Manual 2024,Wyvern,Wyvern,Manter ou revisar,Dragão,,Médio,6,,,,,REVISAR
@@ -702,21 +702,21 @@ mm24-young-copper-dragon,Monster Manual 2024,Young Copper Dragon,Dragão de Cobr
 mm24-young-gold-dragon,Monster Manual 2024,Young Gold Dragon,Dragão Dourado Jovem,Oficial D&D PT-BR,Dragão,Metallic,Grande,10,,,,,SIM
 mm24-young-green-dragon,Monster Manual 2024,Young Green Dragon,Dragão Verde Jovem,Oficial D&D PT-BR,Dragão,Chromotic,Grande,9,,,,,SIM
 mm24-young-red-dragon,Monster Manual 2024,Young Red Dragon,Dragão Vermelho Jovem,Oficial D&D PT-BR,Dragão,Chromatic,Grande,10,,,,,SIM
-mm24-young-remorhaz,Monster Manual 2024,Young Remorhaz,Jovem Remorhaz,Sugestão D&D PT-BR,Monstruosidade,,Médio,5,Arctic,Ártico,None,Nenhum,REVISAR
-mm24-young-silver-dragon,Monster Manual 2024,Young Silver Dragon,Dragão Prateado Jovem,Oficial D&D PT-BR,Dragão,Metallic,Grande,9,,,,,SIM
+mm24-young-remorhaz,Monster Manual 2024,Young Remorhaz,Remorhaz Jovem,Sugestão D&D PT-BR,Monstruosidade,,Médio,5,Arctic,Ártico,None,Nenhum,REVISAR
+mm24-young-silver-dragon,Monster Manual 2024,Young Silver Dragon,Dragão de Prata Jovem,Oficial D&D/WoW PT-BR,Dragão,Metallic,Grande,9,,,,,SIM
 mm24-young-white-dragon,Monster Manual 2024,Young White Dragon,Dragão Branco Jovem,Oficial D&D PT-BR,Dragão,Chromatic,Grande,6,,,,,SIM
-mm24-yuan-ti-abomination,Monster Manual 2024,Yuan-ti Abomination,Yuan-ti Abomination,Manter ou revisar,Monstruosidade,,Grande,7,,,,,REVISAR
-mm24-yuan-ti-infiltrator,Monster Manual 2024,Yuan-ti Infiltrator,Yuan-ti Infiltrator,Manter ou revisar,Monstruosidade,,Médio,1,,,,,REVISAR
-mm24-yuan-ti-malison,Monster Manual 2024,Yuan-ti Malison,Yuan-ti Malison,Manter ou revisar,Monstruosidade,,Médio,3,,,,,REVISAR
+mm24-yuan-ti-abomination,Monster Manual 2024,Yuan-ti Abomination,Abominação Yuan-ti,Manter ou revisar,Monstruosidade,,Grande,7,,,,,REVISAR
+mm24-yuan-ti-infiltrator,Monster Manual 2024,Yuan-ti Infiltrator,Infiltrador Yuan-ti,Manter ou revisar,Monstruosidade,,Médio,1,,,,,REVISAR
+mm24-yuan-ti-malison,Monster Manual 2024,Yuan-ti Malison,Malison Yuan-ti,Manter ou revisar,Monstruosidade,,Médio,3,,,,,REVISAR
 mm24-zombie,Monster Manual 2024,Zombie,Zumbi,Oficial D&D PT-BR,Morto-vivo,,Médio,1/4,,,,,SIM
-nf-caldron-magen,Netheril's Fall,Caldron Magen,Caldron Magen,Revisar tradução manual,Constructo,,Médio,4,,,,,REVISAR
-nf-eldritch-eddy,Netheril's Fall,Eldritch Eddy,Eldritch Eddy,Revisar tradução manual,Constructo,,Grande,6,,,,,REVISAR
-nf-phaerimm-agent,Netheril's Fall,Phaerimm Agent,Phaerimm Agent,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
-nf-phaerimm-elder,Netheril's Fall,Phaerimm Elder,Phaerimm Elder,Revisar tradução manual,Aberração,,Enorme,14,,,,,REVISAR
-nf-phaerimm-hatchling,Netheril's Fall,Phaerimm Hatchling,Phaerimm Hatchling,Revisar tradução manual,Aberração,,Pequeno,1/4,,,,,REVISAR
-nf-phaerimm-scout,Netheril's Fall,Phaerimm Scout,Phaerimm Scout,Revisar tradução manual,Aberração,,Médio,2,,,,,REVISAR
-nf-terran-magen,Netheril's Fall,Terran Magen,Terran Magen,Revisar tradução manual,Constructo,,Médio,8,,,,,REVISAR
-nf-virvos-magen,Netheril's Fall,Virvos Magen,Virvos Magen,Revisar tradução manual,Constructo,,Médio,6,,,,,REVISAR
+nf-caldron-magen,Netheril's Fall,Caldron Magen,Magen de Caldeirão,Revisar tradução manual,Constructo,,Médio,4,,,,,REVISAR
+nf-eldritch-eddy,Netheril's Fall,Eldritch Eddy,Redemoinho Sobrenatural,Revisar tradução manual,Constructo,,Grande,6,,,,,REVISAR
+nf-phaerimm-agent,Netheril's Fall,Phaerimm Agent,Agente Phaerimm,Revisar tradução manual,Aberração,,Grande,8,,,,,REVISAR
+nf-phaerimm-elder,Netheril's Fall,Phaerimm Elder,Ancião Phaerimm,Revisar tradução manual,Aberração,,Enorme,14,,,,,REVISAR
+nf-phaerimm-hatchling,Netheril's Fall,Phaerimm Hatchling,Filhote Phaerimm,Revisar tradução manual,Aberração,,Pequeno,1/4,,,,,REVISAR
+nf-phaerimm-scout,Netheril's Fall,Phaerimm Scout,Batedor Phaerimm,Revisar tradução manual,Aberração,,Médio,2,,,,,REVISAR
+nf-terran-magen,Netheril's Fall,Terran Magen,Magen Terreno,Revisar tradução manual,Constructo,,Médio,8,,,,,REVISAR
+nf-virvos-magen,Netheril's Fall,Virvos Magen,Magen de Virvos,Revisar tradução manual,Constructo,,Médio,6,,,,,REVISAR
 see-cultist,Scions of Elemental Evil,Cultist,Cultista,Oficial D&D PT-BR,Humanoide,,Médio,1/8,,,,,SIM
 see-cultist-fanatic,Scions of Elemental Evil,Cultist Fanatic,Fanático Cultista,Oficial D&D PT-BR,Humanoide,,Médio,2,,,,,SIM
 see-fire-elemental,Scions of Elemental Evil,Fire Elemental,Elemental do Fogo,Oficial D&D PT-BR,Elemental,,Médio,5,,,,,SIM
@@ -728,35 +728,35 @@ see-pirate,Scions of Elemental Evil,Pirate,Pirata,Oficial D&D PT-BR,Humanoide,,M
 see-pirate-captain,Scions of Elemental Evil,Pirate Captain,Capitão Pirata,Oficial D&D PT-BR,Humanoide,,Médio,6,,,,,SIM
 see-stone-golem,Scions of Elemental Evil,Stone Golem,Golem de Pedra,Oficial D&D PT-BR,Constructo,,Médio,10,"Coastal, U nderwater","Costeiro, u nderwater",Armaments,Armamentos,SIM
 see-succubus,Scions of Elemental Evil,Succubus,Súcubo,Oficial D&D PT-BR,Corruptor,,Médio,4,,,,,SIM
-see-tough-boss,Scions of Elemental Evil,Tough Boss,Tough Chefe,Sugestão D&D PT-BR,Humanoide,,Médio,4,,,,,REVISAR
-uni-blink-dog,Uni and the Hunt for the Lost Horn,Blink Dog,Cão Teleportador,Oficial D&D PT-BR,Fada,,Médio,1/4,,,,,SIM
-uni-bugbear-warrior,Uni and the Hunt for the Lost Horn,Bugbear Warrior,Bugbear Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Médio,1,,,,,SIM
-uni-bullywug-bog-sage,Uni and the Hunt for the Lost Horn,Bullywug Bog Sage,Bullywug Bog Sage,Revisar tradução manual,Fada,,Médio,4,,,,,REVISAR
+see-tough-boss,Scions of Elemental Evil,Tough Boss,Chefe Valentão,Oficial D&D/WoW PT-BR,Humanoide,,Médio,4,,,,,REVISAR
+uni-blink-dog,Uni and the Hunt for the Lost Horn,Blink Dog,Cão Intermitente,Oficial D&D/WoW PT-BR,Fada,,Médio,1/4,,,,,SIM
+uni-bugbear-warrior,Uni and the Hunt for the Lost Horn,Bugbear Warrior,Guerreiro Bugbear,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Médio,1,,,,,SIM
+uni-bullywug-bog-sage,Uni and the Hunt for the Lost Horn,Bullywug Bog Sage,Sábio do Pântano Bullywug,Revisar tradução manual,Fada,,Médio,4,,,,,REVISAR
 uni-bullywug-warrior,Uni and the Hunt for the Lost Horn,Bullywug Warrior,Bullywug Guerreiro,Oficial D&D PT-BR,Fada,,Médio,1/4,,,,,SIM
 uni-mage,Uni and the Hunt for the Lost Horn,Mage,Mago,Oficial D&D PT-BR,Humanoide,ou Pequeno,Médio,6,,,,,SIM
-uni-sprite,Uni and the Hunt for the Lost Horn,Sprite,Duende,Oficial D&D PT-BR,Fada,,Miúdo,1/4,,,,,SIM
+uni-sprite,Uni and the Hunt for the Lost Horn,Sprite,Sprite,Oficial D&D/WoW PT-BR,Fada,,Miúdo,1/4,,,,,SIM
 uni-warhorse,Uni and the Hunt for the Lost Horn,Warhorse,Cavalo de Guerra,Oficial D&D PT-BR,Besta,,Grande,1/2,,,,,SIM
 uni-worg,Uni and the Hunt for the Lost Horn,Worg,Worg,Oficial D&D PT-BR (mantido),Fada,,Grande,1/2,,,,,SIM
 whc-ankheg,Welcome to the Hellfire Club,Ankheg,Ankheg,Oficial D&D PT-BR (mantido),Monstruosidade,,Grande,2,,,,,SIM
 whc-barbed-devil,Welcome to the Hellfire Club,Barbed Devil,Diabo Farpado,Oficial D&D PT-BR,Corruptor,Devil,Médio,5,,,,,SIM
 whc-bearded-devil,Welcome to the Hellfire Club,Bearded Devil,Diabo Barbado,Oficial D&D PT-BR,Corruptor,Devil,Médio,3,,,,,SIM
 whc-commoner,Welcome to the Hellfire Club,Commoner,Plebeu,Oficial D&D PT-BR,Humanoide,,Pequeno ou Médio,0,,,,,SIM
-whc-corrupted-rat,Welcome to the Hellfire Club,Corrupted Rat,Corrupted Rat,Revisar tradução manual,Monstruosidade,,Miúdo,0,,,,,REVISAR
-whc-cultist-of-demogorgon,Welcome to the Hellfire Club,Cultist of Demogorgon,Cultista of Demogorgon,Sugestão D&D PT-BR,Humanoide,,Pequeno ou Médio,1/8,,,,,REVISAR
+whc-corrupted-rat,Welcome to the Hellfire Club,Corrupted Rat,Rato Corrompido,Revisar tradução manual,Monstruosidade,,Miúdo,0,,,,,REVISAR
+whc-cultist-of-demogorgon,Welcome to the Hellfire Club,Cultist of Demogorgon,Cultista de Demogorgon,Sugestão D&D PT-BR,Humanoide,,Pequeno ou Médio,1/8,,,,,REVISAR
 whc-dardew,Welcome to the Hellfire Club,Dardew,Dardew,Manter ou revisar,Corruptor,,Médio,5,,,,,REVISAR
 whc-demobat,Welcome to the Hellfire Club,Demobat,Demobat,Manter ou revisar,Corruptor,Demon,Miúdo,1/2,,,,,REVISAR
 whc-demodog,Welcome to the Hellfire Club,Demodog,Demodog,Manter ou revisar,Corruptor,Demon,Pequeno,1,,,,,REVISAR
 whc-demodragon,Welcome to the Hellfire Club,Demodragon,Demodragon,Manter ou revisar,Corruptor,Demon,Enorme,5,,,,,REVISAR
-whc-demogorgon-spawn,Welcome to the Hellfire Club,Demogorgon Spawn,Demogorgon Spawn,Revisar tradução manual,Corruptor,Demon,Médio,2,,,,,REVISAR
+whc-demogorgon-spawn,Welcome to the Hellfire Club,Demogorgon Spawn,Cria de Demogorgon,Revisar tradução manual,Corruptor,Demon,Médio,2,,,,,REVISAR
 whc-dretch,Welcome to the Hellfire Club,Dretch,Dretch,Manter ou revisar,Corruptor,Demon,Pequeno,1/4,,,,,REVISAR
 whc-flizzlebin,Welcome to the Hellfire Club,Flizzlebin,Flizzlebin,Manter ou revisar,Humanoide,Gnome,Pequeno,1,,,,,REVISAR
-whc-giant-corrupted-rat,Welcome to the Hellfire Club,Giant Corrupted Rat,Gigante Corrupted Rat,Sugestão D&D PT-BR,Monstruosidade,,Pequeno,1/2,,,,,REVISAR
+whc-giant-corrupted-rat,Welcome to the Hellfire Club,Giant Corrupted Rat,Rato Corrompido Gigante,Sugestão D&D PT-BR,Monstruosidade,,Pequeno,1/2,,,,,REVISAR
 whc-giant-spider,Welcome to the Hellfire Club,Giant Spider,Aranha Gigante,Oficial D&D PT-BR,Besta,,Grande,1,,,,,SIM
 whc-gnoll-warrior,Welcome to the Hellfire Club,Gnoll Warrior,Gnoll Guerreiro,Oficial D&D PT-BR,Corruptor,,Médio,1/2,,,,,SIM
-whc-goblin-warrior,Welcome to the Hellfire Club,Goblin Warrior,Goblin Guerreiro,Oficial D&D PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
+whc-goblin-warrior,Welcome to the Hellfire Club,Goblin Warrior,Guerreiro Goblin,Oficial D&D/WoW PT-BR,Fada,Goblinoid,Pequeno,1/4,,,,,SIM
 whc-guard,Welcome to the Hellfire Club,Guard,Guarda,Oficial D&D PT-BR,Humanoide,,Pequeno ou Médio,1/8,,,,,SIM
 whc-hell-hound,Welcome to the Hellfire Club,Hell Hound,Cão Infernal,Oficial D&D PT-BR,Corruptor,,Médio,3,,,,,SIM
-whc-imp-trickster,Welcome to the Hellfire Club,Imp Trickster,Imp Trickster,Revisar tradução manual,Corruptor,Devil,Miúdo,1,,,,,REVISAR
+whc-imp-trickster,Welcome to the Hellfire Club,Imp Trickster,Diabrete Trapaceiro,Revisar tradução manual,Corruptor,Devil,Miúdo,1,,,,,REVISAR
 whc-korex,Welcome to the Hellfire Club,Korex,Korex,Manter ou revisar,Humanoide,Elf,Médio,2,,,,,REVISAR
 whc-medusa,Welcome to the Hellfire Club,Medusa,Medusa,Oficial D&D PT-BR,Monstruosidade,,Médio,6,,,,,SIM
 whc-myconid-adult,Welcome to the Hellfire Club,Myconid Adult,Miconídeo Adulto,Oficial D&D PT-BR,Planta,,Médio,1/2,,,,,SIM
@@ -765,90 +765,90 @@ whc-rilly-june,Welcome to the Hellfire Club,Rilly June,Rilly June,Revisar tradu�
 whc-scarecrow,Welcome to the Hellfire Club,Scarecrow,Espantalho,Oficial D&D PT-BR,Constructo,,Médio,1,,,,,SIM
 whc-shadow,Welcome to the Hellfire Club,Shadow,Sombra,Oficial D&D PT-BR,Morto-vivo,,Médio,1/2,,,,,SIM
 whc-shrieker-fungus,Welcome to the Hellfire Club,Shrieker Fungus,Fungo Gritador,Oficial D&D PT-BR,Planta,,Médio,0,,,,,SIM
-whc-swarm-of-corrupted-rats,Welcome to the Hellfire Club,Swarm of Corrupted Rats,Enxame de Corrupted Rats,Sugestão D&D PT-BR,Monstruosidade,Enxame,Médio,1,,,,,REVISAR
-whc-vine-blight-tangler,Welcome to the Hellfire Club,Vine Blight Tangler,Vine Blight Tangler,Revisar tradução manual,Planta,,Médio,1/2,,,,,REVISAR
+whc-swarm-of-corrupted-rats,Welcome to the Hellfire Club,Swarm of Corrupted Rats,Enxame de Ratos Corrompidos,Sugestão D&D PT-BR,Monstruosidade,Enxame,Médio,1,,,,,REVISAR
+whc-vine-blight-tangler,Welcome to the Hellfire Club,Vine Blight Tangler,Praga de Vinhas Enredadora,Revisar tradução manual,Planta,,Médio,1/2,,,,,REVISAR
 whc-violet-fungus,Welcome to the Hellfire Club,Violet Fungus,Fungo Violeta,Oficial D&D PT-BR,Planta,,Médio,1/4,,,,,SIM
 wow-abomination,World of Warcraft (2026),Abomination,Abominação,Oficial WoW PT-BR,Constructo,,Enorme,12,,,,,SIM
 wow-akumai,World of Warcraft (2026),Aku'mai,Aku'mai,Manter ou revisar,Aberração,,Enorme,8,,,,,REVISAR
 wow-alleria-windrunner,World of Warcraft (2026),Alleria Windrunner,Alleria Correventos,Oficial WoW PT-BR,Humanoide,Elf,Médio,21,,,,,SIM
-wow-alzzin-the-wildshaper,World of Warcraft (2026),Alzzin the Wildshaper,Alzzin the Wildshaper,Revisar tradução manual,Corruptor,Satyr,Médio,13,,,,,REVISAR
+wow-alzzin-the-wildshaper,World of Warcraft (2026),Alzzin the Wildshaper,"Alzzin, o Moldasselvagem",Revisar tradução manual,Corruptor,Satyr,Médio,13,,,,,REVISAR
 wow-ancient-of-war,World of Warcraft (2026),Ancient of War,Anciente da Guerra,Oficial WoW PT-BR,Planta,,Enorme,14,,,,,SIM
 wow-anduin-wrynn,World of Warcraft (2026),Anduin Wrynn,Anduin Wrynn,Oficial WoW PT-BR (mantido),Humanoide,"Cleric, Human",Médio,20,,,,,SIM
 wow-anubarak,World of Warcraft (2026),Anub'arak,Anub'arak,Oficial WoW PT-BR (mantido),Morto-vivo,,Enorme,22,,,,,SIM
 wow-arcanist-doan,World of Warcraft (2026),Arcanist Doan,Arcanista Doan,Oficial WoW PT-BR,Humanoide,"Human, Wizard",Médio,10,,,,,SIM
-wow-baron-ashbury,World of Warcraft (2026),Baron Ashbury,Baron Ashbury,Revisar tradução manual,Morto-vivo,,Médio,4,,,,,REVISAR
-wow-baron-silverlaine,World of Warcraft (2026),Baron Silverlaine,Baron Silverlaine,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
-wow-black-dragonflight-dragon,World of Warcraft (2026),Black Dragonflight Dragon,Black Revoada Dragon,Sugestão WoW PT-BR,Dragão,,Imenso,22,,,,,REVISAR
-wow-black-dragonflight-drake,World of Warcraft (2026),Black Dragonflight Drake,Black Revoada Draco,Sugestão WoW PT-BR,Dragão,,Grande,16,,,,,REVISAR
-wow-black-dragonflight-whelp,World of Warcraft (2026),Black Dragonflight Whelp,Black Revoada Filhote,Sugestão WoW PT-BR,Dragão,,Médio,9,,,,,REVISAR
-wow-bloodmage-thalnos,World of Warcraft (2026),Bloodmage Thalnos,Bloodmage Thalnos,Revisar tradução manual,Morto-vivo,,Médio,9,,,,,REVISAR
-wow-blue-dragonflight-dragon,World of Warcraft (2026),Blue Dragonflight Dragon,Blue Revoada Dragon,Sugestão WoW PT-BR,Dragão,,Imenso,20,,,,,REVISAR
-wow-blue-dragonflight-drake,World of Warcraft (2026),Blue Dragonflight Drake,Blue Revoada Draco,Sugestão WoW PT-BR,Dragão,,Grande,13,,,,,REVISAR
-wow-blue-dragonflight-whelp,World of Warcraft (2026),Blue Dragonflight Whelp,Blue Revoada Filhote,Sugestão WoW PT-BR,Dragão,,Médio,7,,,,,REVISAR
-wow-bronze-dragonflight-dragon,World of Warcraft (2026),Bronze Dragonflight Dragon,Bronze Revoada Dragon,Sugestão WoW PT-BR,Dragão,,Imenso,23,,,,,REVISAR
-wow-bronze-dragonflight-drake,World of Warcraft (2026),Bronze Dragonflight Drake,Bronze Revoada Draco,Sugestão WoW PT-BR,Dragão,,Grande,17,,,,,REVISAR
-wow-bronze-dragonflight-whelp,World of Warcraft (2026),Bronze Dragonflight Whelp,Bronze Revoada Filhote,Sugestão WoW PT-BR,Dragão,,Médio,10,,,,,REVISAR
-wow-captain-greenskin,World of Warcraft (2026),Captain Greenskin,Capitão Greenskin,Sugestão WoW PT-BR,Humanoide,Goblinoid,Pequeno,5,,,,,REVISAR
-wow-chorush-the-observer,World of Warcraft (2026),Cho'Rush the Observer,Cho'Rush the Observer,Manter ou revisar,Gigante,Ogre,Grande,9,,,,,REVISAR
-wow-commander-springvale,World of Warcraft (2026),Commander Springvale,Commander Springvale,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
-wow-doomguard,World of Warcraft (2026),Doomguard,Doomguard,Manter ou revisar,Corruptor,Demon,Grande,11,,,,,REVISAR
+wow-baron-ashbury,World of Warcraft (2026),Baron Ashbury,Barão Ashbury,Revisar tradução manual,Morto-vivo,,Médio,4,,,,,REVISAR
+wow-baron-silverlaine,World of Warcraft (2026),Baron Silverlaine,Barão Silverlaine,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
+wow-black-dragonflight-dragon,World of Warcraft (2026),Black Dragonflight Dragon,Dragão da Revoada Negra,Oficial D&D/WoW PT-BR,Dragão,,Imenso,22,,,,,REVISAR
+wow-black-dragonflight-drake,World of Warcraft (2026),Black Dragonflight Drake,Draco da Revoada Negra,Oficial D&D/WoW PT-BR,Dragão,,Grande,16,,,,,REVISAR
+wow-black-dragonflight-whelp,World of Warcraft (2026),Black Dragonflight Whelp,Filhote da Revoada Negra,Oficial D&D/WoW PT-BR,Dragão,,Médio,9,,,,,REVISAR
+wow-bloodmage-thalnos,World of Warcraft (2026),Bloodmage Thalnos,Mago Sangrento Thalnos,Revisar tradução manual,Morto-vivo,,Médio,9,,,,,REVISAR
+wow-blue-dragonflight-dragon,World of Warcraft (2026),Blue Dragonflight Dragon,Dragão da Revoada Azul,Oficial D&D/WoW PT-BR,Dragão,,Imenso,20,,,,,REVISAR
+wow-blue-dragonflight-drake,World of Warcraft (2026),Blue Dragonflight Drake,Draco da Revoada Azul,Oficial D&D/WoW PT-BR,Dragão,,Grande,13,,,,,REVISAR
+wow-blue-dragonflight-whelp,World of Warcraft (2026),Blue Dragonflight Whelp,Filhote da Revoada Azul,Oficial D&D/WoW PT-BR,Dragão,,Médio,7,,,,,REVISAR
+wow-bronze-dragonflight-dragon,World of Warcraft (2026),Bronze Dragonflight Dragon,Dragão da Revoada Bronze,Oficial D&D/WoW PT-BR,Dragão,,Imenso,23,,,,,REVISAR
+wow-bronze-dragonflight-drake,World of Warcraft (2026),Bronze Dragonflight Drake,Draco da Revoada Bronze,Oficial D&D/WoW PT-BR,Dragão,,Grande,17,,,,,REVISAR
+wow-bronze-dragonflight-whelp,World of Warcraft (2026),Bronze Dragonflight Whelp,Filhote da Revoada Bronze,Oficial D&D/WoW PT-BR,Dragão,,Médio,10,,,,,REVISAR
+wow-captain-greenskin,World of Warcraft (2026),Captain Greenskin,Capitão Pele-Verde,Sugestão WoW PT-BR,Humanoide,Goblinoid,Pequeno,5,,,,,REVISAR
+wow-chorush-the-observer,World of Warcraft (2026),Cho'Rush the Observer,"Cho'Rush, o Observador",Manter ou revisar,Gigante,Ogre,Grande,9,,,,,REVISAR
+wow-commander-springvale,World of Warcraft (2026),Commander Springvale,Comandante Springvale,Revisar tradução manual,Morto-vivo,,Médio,5,,,,,REVISAR
+wow-doomguard,World of Warcraft (2026),Doomguard,Guarda da Perdição,Oficial D&D/WoW PT-BR,Corruptor,Demon,Grande,11,,,,,REVISAR
 wow-edwin-vancleef,World of Warcraft (2026),Edwin VanCleef,Edwin VanCleef,Revisar tradução manual,Humanoide,Human,Médio,5,,,,,REVISAR
-wow-fel-imp,World of Warcraft (2026),Fel Imp,Vil Imp,Sugestão WoW PT-BR,Corruptor,Demon,Miúdo,1,,,,,REVISAR
-wow-felguard,World of Warcraft (2026),Felguard,Felguard,Manter ou revisar,Corruptor,Demon,Médio,4,,,,,REVISAR
-wow-felhound,World of Warcraft (2026),Felhound,Felhound,Manter ou revisar,Corruptor,Demon,Médio,5,,,,,REVISAR
-wow-felsworn-satyr,World of Warcraft (2026),Felsworn Satyr,Felsworn Satyr,Revisar tradução manual,Corruptor,,Médio,4,,,,,REVISAR
-wow-foreman-rhahkzor,World of Warcraft (2026),Foreman Rhahk'Zor,Foreman Rhahk'Zor,Manter ou revisar,Gigante,Ogre,Grande,3,,,,,REVISAR
-wow-furbolg-totemic,World of Warcraft (2026),Furbolg Totemic,Furbolg Totemic,Revisar tradução manual,Humanoide,,Médio,4,,,,,REVISAR
+wow-fel-imp,World of Warcraft (2026),Fel Imp,Diabrete Vil,Sugestão WoW PT-BR,Corruptor,Demon,Miúdo,1,,,,,REVISAR
+wow-felguard,World of Warcraft (2026),Felguard,Guarda Vil,Oficial D&D/WoW PT-BR,Corruptor,Demon,Médio,4,,,,,REVISAR
+wow-felhound,World of Warcraft (2026),Felhound,Cão Vil,Oficial D&D/WoW PT-BR,Corruptor,Demon,Médio,5,,,,,REVISAR
+wow-felsworn-satyr,World of Warcraft (2026),Felsworn Satyr,Sátiro Juravil,Revisar tradução manual,Corruptor,,Médio,4,,,,,REVISAR
+wow-foreman-rhahkzor,World of Warcraft (2026),Foreman Rhahk'Zor,Capataz Rhahk'Zor,Manter ou revisar,Gigante,Ogre,Grande,3,,,,,REVISAR
+wow-furbolg-totemic,World of Warcraft (2026),Furbolg Totemic,Totêmico Furbolg,Revisar tradução manual,Humanoide,,Médio,4,,,,,REVISAR
 wow-furbolg-ursa,World of Warcraft (2026),Furbolg Ursa,Furbolg Ursa,Revisar tradução manual,Gigante,,Grande,5,,,,,REVISAR
 wow-gelihast,World of Warcraft (2026),Gelihast,Gelihast,Manter ou revisar,Humanoide,Murloc,Médio,5,,,,,REVISAR
 wow-ghamoo-ra,World of Warcraft (2026),Ghamoo-Ra,Ghamoo-Ra,Manter ou revisar,Besta,,Enorme,7,,,,,REVISAR
 wow-gilnid,World of Warcraft (2026),Gilnid,Gilnid,Manter ou revisar,Humanoide,Goblinoid,Médio,4,,,,,REVISAR
-wow-green-dragonflight-dragon,World of Warcraft (2026),Green Dragonflight Dragon,Green Revoada Dragon,Sugestão WoW PT-BR,Dragão,,Imenso,19,,,,,REVISAR
-wow-green-dragonflight-drake,World of Warcraft (2026),Green Dragonflight Drake,Green Revoada Draco,Sugestão WoW PT-BR,Dragão,,Grande,12,,,,,REVISAR
-wow-green-dragonflight-whelp,World of Warcraft (2026),Green Dragonflight Whelp,Green Revoada Filhote,Sugestão WoW PT-BR,Dragão,,Médio,6,,,,,REVISAR
+wow-green-dragonflight-dragon,World of Warcraft (2026),Green Dragonflight Dragon,Dragão da Revoada Verde,Oficial D&D/WoW PT-BR,Dragão,,Imenso,19,,,,,REVISAR
+wow-green-dragonflight-drake,World of Warcraft (2026),Green Dragonflight Drake,Draco da Revoada Verde,Oficial D&D/WoW PT-BR,Dragão,,Grande,12,,,,,REVISAR
+wow-green-dragonflight-whelp,World of Warcraft (2026),Green Dragonflight Whelp,Filhote da Revoada Verde,Oficial D&D/WoW PT-BR,Dragão,,Médio,6,,,,,REVISAR
 wow-hadronox,World of Warcraft (2026),Hadronox,Hadronox,Manter ou revisar,Monstruosidade,,Imenso,18,,,,,REVISAR
-wow-houndmaster-loksey,World of Warcraft (2026),Houndmaster Loksey,Houndmaster Loksey,Revisar tradução manual,Humanoide,Human,Médio,9,,,,,REVISAR
+wow-houndmaster-loksey,World of Warcraft (2026),Houndmaster Loksey,Mestre de Matilha Loksey,Revisar tradução manual,Humanoide,Human,Médio,9,,,,,REVISAR
 wow-illidan-stormrage,World of Warcraft (2026),Illidan Stormrage,Illidan Tempesfúria,Oficial WoW PT-BR,Corruptor,,Grande,24,,,,,SIM
 wow-illyanna-ravenoak,World of Warcraft (2026),Illyanna Ravenoak,Illyanna Ravenoak,Revisar tradução manual,Morto-vivo,,Médio,11,,,,,REVISAR
 wow-immolthar,World of Warcraft (2026),Immol'thar,Immol'thar,Manter ou revisar,Corruptor,Demon,Imenso,16,,,,,REVISAR
 wow-infernal,World of Warcraft (2026),Infernal,Infernal,Oficial WoW PT-BR (mantido),Constructo,,Enorme,12,,,,,SIM
-wow-jaina-proudmoore,World of Warcraft (2026),Jaina Proudmoore,Jaina Proudmore,Oficial WoW PT-BR,Humanoide,"Human, Wizard",Médio,22,,,,,SIM
+wow-jaina-proudmoore,World of Warcraft (2026),Jaina Proudmoore,Jaina Proudmoore,Oficial WoW PT-BR,Humanoide,"Human, Wizard",Médio,22,,,,,SIM
 wow-king-gordok,World of Warcraft (2026),King Gordok,Rei Gordok,Sugestão WoW PT-BR,Gigante,Ogre,Grande,15,,,,,REVISAR
-wow-krikthir-the-gatewatcher,World of Warcraft (2026),Krik'thir the Gatewatcher,Krik'thir the Gatewatcher,Manter ou revisar,Morto-vivo,,Enorme,17,,,,,REVISAR
+wow-krikthir-the-gatewatcher,World of Warcraft (2026),Krik'thir the Gatewatcher,"Krik'thir, o Vigia do Portão",Manter ou revisar,Morto-vivo,,Enorme,17,,,,,REVISAR
 wow-lady-sarevess,World of Warcraft (2026),Lady Sarevess,Lady Sarevess,Revisar tradução manual,Aberração,Naga,Médio,8,,,,,REVISAR
 wow-lich-king-arthas,World of Warcraft (2026),Lich King Arthas,"Arthas, o Lich Rei",Oficial WoW PT-BR,Morto-vivo,,Grande,25,,,,,SIM
-wow-lord-godfrey,World of Warcraft (2026),Lord Godfrey,Senhor Godfrey,Sugestão WoW PT-BR,Morto-vivo,,Médio,6,,,,,REVISAR
-wow-lord-walden,World of Warcraft (2026),Lord Walden,Senhor Walden,Sugestão WoW PT-BR,Morto-vivo,,Médio,6,,,,,REVISAR
-wow-mechanostrider,World of Warcraft (2026),Mechanostrider,Mechanostrider,Manter ou revisar,Constructo,,Grande,1/2,,,,,REVISAR
-wow-moonkin,World of Warcraft (2026),Moonkin,Moonkin,Manter ou revisar,Fada,,Grande,11,,,,,REVISAR
-wow-murloc-forager,World of Warcraft (2026),Murloc Forager,Murloc Forager,Revisar tradução manual,Humanoide,,Médio,1,,,,,REVISAR
-wow-murloc-oracle,World of Warcraft (2026),Murloc Oracle,Murloc Oracle,Revisar tradução manual,Humanoide,,Médio,3,,,,,REVISAR
-wow-nraqi-faceless-general,World of Warcraft (2026),N'raqi Faceless General,N'raqi Faceless General,Manter ou revisar,Aberração,,Enorme,21,,,,,REVISAR
-wow-nraqi-faceless-one,World of Warcraft (2026),N'raqi Faceless One,N'raqi Faceless One,Manter ou revisar,Aberração,,Grande,15,,,,,REVISAR
-wow-naga-myrmidon,World of Warcraft (2026),Naga Myrmidon,Naga Myrmidon,Revisar tradução manual,Aberração,,Grande,5,,,,,REVISAR
-wow-naga-sea-witch,World of Warcraft (2026),Naga Sea Witch,Naga Sea Witch,Revisar tradução manual,Aberração,,Médio,7,,,,,REVISAR
-wow-naga-siren,World of Warcraft (2026),Naga Siren,Naga Siren,Revisar tradução manual,Aberração,,Médio,9,,,,,REVISAR
-wow-nerubian-crypt-fiend,World of Warcraft (2026),Nerubian Crypt Fiend,Nerubian Crypt Fiend,Revisar tradução manual,Morto-vivo,,Grande,13,,,,,REVISAR
-wow-nerubian-venomancer,World of Warcraft (2026),Nerubian Venomancer,Nerubian Venomancer,Revisar tradução manual,Aberração,,Grande,14,,,,,REVISAR
-wow-nerubian-warrior,World of Warcraft (2026),Nerubian Warrior,Nerubian Guerreiro,Sugestão WoW PT-BR,Aberração,,Grande,11,,,,,REVISAR
-wow-pandarian-dragon-turtle,World of Warcraft (2026),Pandarian Dragon Turtle,Pandarian Dragon Turtle,Revisar tradução manual,Besta,,Grande,1/2,,,,,REVISAR
-wow-pit-lord,World of Warcraft (2026),Pit Lord,Pit Senhor,Sugestão WoW PT-BR,Corruptor,Demon,Enorme,20,,,,,REVISAR
-wow-prince-tortheldrin,World of Warcraft (2026),Prince Tortheldrin,Prince Tortheldrin,Revisar tradução manual,Humanoide,Elf,Médio,15,,,,,REVISAR
-wow-pustulant-monstrosity,World of Warcraft (2026),Pustulant Monstrosity,Pustulant Monstrosity,Revisar tradução manual,Morto-vivo,,Grande,2,,,,,REVISAR
-wow-quilboar-thornweaver,World of Warcraft (2026),Quilboar Thornweaver,Quilboar Thornweaver,Revisar tradução manual,Humanoide,,Médio,7,,,,,REVISAR
+wow-lord-godfrey,World of Warcraft (2026),Lord Godfrey,Lorde Godfrey,Sugestão WoW PT-BR,Morto-vivo,,Médio,6,,,,,REVISAR
+wow-lord-walden,World of Warcraft (2026),Lord Walden,Lorde Walden,Sugestão WoW PT-BR,Morto-vivo,,Médio,6,,,,,REVISAR
+wow-mechanostrider,World of Warcraft (2026),Mechanostrider,Mecanostruz,Manter ou revisar,Constructo,,Grande,1/2,,,,,REVISAR
+wow-moonkin,World of Warcraft (2026),Moonkin,Luniscante,Manter ou revisar,Fada,,Grande,11,,,,,REVISAR
+wow-murloc-forager,World of Warcraft (2026),Murloc Forager,Coletor Murloc,Revisar tradução manual,Humanoide,,Médio,1,,,,,REVISAR
+wow-murloc-oracle,World of Warcraft (2026),Murloc Oracle,Oráculo Murloc,Revisar tradução manual,Humanoide,,Médio,3,,,,,REVISAR
+wow-nraqi-faceless-general,World of Warcraft (2026),N'raqi Faceless General,General Sem-Rosto N'raqi,Manter ou revisar,Aberração,,Enorme,21,,,,,REVISAR
+wow-nraqi-faceless-one,World of Warcraft (2026),N'raqi Faceless One,Sem-Rosto N'raqi,Manter ou revisar,Aberração,,Grande,15,,,,,REVISAR
+wow-naga-myrmidon,World of Warcraft (2026),Naga Myrmidon,Mirmidão Naga,Revisar tradução manual,Aberração,,Grande,5,,,,,REVISAR
+wow-naga-sea-witch,World of Warcraft (2026),Naga Sea Witch,Bruxa do Mar Naga,Revisar tradução manual,Aberração,,Médio,7,,,,,REVISAR
+wow-naga-siren,World of Warcraft (2026),Naga Siren,Sereia Naga,Revisar tradução manual,Aberração,,Médio,9,,,,,REVISAR
+wow-nerubian-crypt-fiend,World of Warcraft (2026),Nerubian Crypt Fiend,Demônio da Cripta Nerubiano,Revisar tradução manual,Morto-vivo,,Grande,13,,,,,REVISAR
+wow-nerubian-venomancer,World of Warcraft (2026),Nerubian Venomancer,Venomante Nerubiano,Revisar tradução manual,Aberração,,Grande,14,,,,,REVISAR
+wow-nerubian-warrior,World of Warcraft (2026),Nerubian Warrior,Guerreiro Nerubiano,Sugestão WoW PT-BR,Aberração,,Grande,11,,,,,REVISAR
+wow-pandarian-dragon-turtle,World of Warcraft (2026),Pandarian Dragon Turtle,Tartaruga-Dragão Pandaren,Revisar tradução manual,Besta,,Grande,1/2,,,,,REVISAR
+wow-pit-lord,World of Warcraft (2026),Pit Lord,Senhor do Abismo,Oficial D&D/WoW PT-BR,Corruptor,Demon,Enorme,20,,,,,REVISAR
+wow-prince-tortheldrin,World of Warcraft (2026),Prince Tortheldrin,Príncipe Tortheldrin,Revisar tradução manual,Humanoide,Elf,Médio,15,,,,,REVISAR
+wow-pustulant-monstrosity,World of Warcraft (2026),Pustulant Monstrosity,Monstruosidade Pustulenta,Revisar tradução manual,Morto-vivo,,Grande,2,,,,,REVISAR
+wow-quilboar-thornweaver,World of Warcraft (2026),Quilboar Thornweaver,Tecespinhos Javato,Revisar tradução manual,Humanoide,,Médio,7,,,,,REVISAR
 wow-ragnaros,World of Warcraft (2026),Ragnaros,Ragnaros,Oficial WoW PT-BR (mantido),Elemental,,Imenso,23,,,,,SIM
-wow-red-dragonflight-dragon,World of Warcraft (2026),Red Dragonflight Dragon,Red Revoada Dragon,Sugestão WoW PT-BR,Dragão,,Imenso,21,,,,,REVISAR
-wow-red-dragonflight-drake,World of Warcraft (2026),Red Dragonflight Drake,Red Revoada Draco,Sugestão WoW PT-BR,Dragão,,Grande,15,,,,,REVISAR
-wow-red-dragonflight-whelp,World of Warcraft (2026),Red Dragonflight Whelp,Red Revoada Filhote,Sugestão WoW PT-BR,Dragão,,Médio,8,,,,,REVISAR
-wow-scarlet-champion-herod,World of Warcraft (2026),Scarlet Champion Herod,Scarlet Champion Herod,Revisar tradução manual,Humanoide,Human,Médio,18,,,,,REVISAR
-wow-scarlet-commander-mograine,World of Warcraft (2026),Scarlet Commander Mograine,Scarlet Commander Mograine,Revisar tradução manual,Humanoide,Human,Médio,13,,,,,REVISAR
-wow-shadowstalker-satyr,World of Warcraft (2026),Shadowstalker Satyr,Shadowstalker Satyr,Revisar tradução manual,Corruptor,,Médio,2,,,,,REVISAR
+wow-red-dragonflight-dragon,World of Warcraft (2026),Red Dragonflight Dragon,Dragão da Revoada Vermelha,Oficial D&D/WoW PT-BR,Dragão,,Imenso,21,,,,,REVISAR
+wow-red-dragonflight-drake,World of Warcraft (2026),Red Dragonflight Drake,Draco da Revoada Vermelha,Oficial D&D/WoW PT-BR,Dragão,,Grande,15,,,,,REVISAR
+wow-red-dragonflight-whelp,World of Warcraft (2026),Red Dragonflight Whelp,Filhote da Revoada Vermelha,Oficial D&D/WoW PT-BR,Dragão,,Médio,8,,,,,REVISAR
+wow-scarlet-champion-herod,World of Warcraft (2026),Scarlet Champion Herod,Campeão Escarlate Herod,Revisar tradução manual,Humanoide,Human,Médio,18,,,,,REVISAR
+wow-scarlet-commander-mograine,World of Warcraft (2026),Scarlet Commander Mograine,Comandante Escarlate Mograine,Revisar tradução manual,Humanoide,Human,Médio,13,,,,,REVISAR
+wow-shadowstalker-satyr,World of Warcraft (2026),Shadowstalker Satyr,Sátiro Espreitador das Sombras,Revisar tradução manual,Corruptor,,Médio,2,,,,,REVISAR
 wow-shivarra,World of Warcraft (2026),Shivarra,Shivarra,Manter ou revisar,Corruptor,Demon,Grande,16,,,,,REVISAR
-wow-sneeds-shredder,World of Warcraft (2026),Sneed's Shredder,Sneed's Shredder,Manter ou revisar,Constructo,,Grande,4,,,,,REVISAR
-wow-springvales-specter,World of Warcraft (2026),Springvale's Specter,Springvale's Specter,Manter ou revisar,Morto-vivo,,Médio,1,,,,,REVISAR
+wow-sneeds-shredder,World of Warcraft (2026),Sneed's Shredder,Retalhador de Sneed,Manter ou revisar,Constructo,,Grande,4,,,,,REVISAR
+wow-springvales-specter,World of Warcraft (2026),Springvale's Specter,Espectro de Springvale,Manter ou revisar,Morto-vivo,,Médio,1,,,,,REVISAR
 wow-sylvanas-windrunner,World of Warcraft (2026),Sylvanas Windrunner,Sylvana Correventos,Oficial WoW PT-BR,Morto-vivo,,Médio,23,,,,,SIM
 wow-thrall,World of Warcraft (2026),Thrall,Thrall,Oficial WoW PT-BR (mantido),Humanoide,"Barbarian, Orc",Médio,22,,,,,SIM
-wow-twilight-lord-kelris,World of Warcraft (2026),Twilight Lord Kelris,Twilight Senhor Kelris,Sugestão WoW PT-BR,Humanoide,Orc,Médio,7,,,,,REVISAR
-wow-voidcaller,World of Warcraft (2026),Voidcaller,Voidcaller,Manter ou revisar,Corruptor,,Médio,3,,,,,REVISAR
+wow-twilight-lord-kelris,World of Warcraft (2026),Twilight Lord Kelris,Senhor do Crepúsculo Kelris,Sugestão WoW PT-BR,Humanoide,Orc,Médio,7,,,,,REVISAR
+wow-voidcaller,World of Warcraft (2026),Voidcaller,Chamador do Caos,Manter ou revisar,Corruptor,,Médio,3,,,,,REVISAR
 wow-voidwalker,World of Warcraft (2026),Voidwalker,Emissário do Caos,Oficial WoW PT-BR (verificar),Corruptor,,Médio,1,,,,,SIM
 wow-whitemane,World of Warcraft (2026),Whitemane,Whitemane,Manter ou revisar,Humanoide,Human,Médio,13,,,,,REVISAR

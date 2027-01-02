@@ -18,7 +18,7 @@
       "initiativeBonus": 0,
       "hp": 45,
       "hitDice": "6d10 + 12",
-      "speed": "30 ft., Burrow 10 ft.",
+      "speed": "9 m, Escavação 3 m",
       "abilities": {
         "str": 17,
         "dex": 11,
@@ -40,7 +40,7 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Tremorsense 60 ft., Passive Perception 11",
+      "senses": "Visão no Escuro 18 m, Sentido Sísmico 18 m, Percepção Passiva 11",
       "languages": "",
       "cr": "2",
       "xp": 450,
@@ -48,18 +48,18 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Tunneler",
-          "description": "The ankheg can burrow through solid rock at half its Burrow Speed and leaves a 10-foot-diameter tunnel in its wake."
+          "name": "Escavador",
+          "description": "O ankheg pode escavar através de sólido rock com metade de seu Burrow Deslocamento e deixa a 3 m-diameter túnel em seu wake."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the ankheg), reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 3 (1d6) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13)."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5 (com Vantagem se o alvo fica Agarrado por o ankheg), alcance 1,5 m. Acerto: 10 (2d6 + 3) de dano cortante mais 3 (1d6) de dano ácido. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 13 para escapar)."
         },
         {
-          "name": "Acid Spray (Recharge 6)",
-          "description": "Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 14 (4d6) Acid damage. Success: Half damage."
+          "name": "Jato de Ácido (Recarga 6)",
+          "description": "Salvaguarda de Destreza CD 12, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 14 (4d6) de dano ácido. Sucesso: Metade fazer dano."
         }
       ],
       "bonusActions": [],
@@ -73,10 +73,10 @@
     },
     {
       "id": "whc-barbed-devil",
-      "name": "Barbed Devil",
+      "name": "Diabo Farpado",
       "size": "Médio",
       "type": "Corruptor",
-      "subtype": "Devil",
+      "subtype": "Diabo",
       "alignment": "Leal e Mau",
       "habitat": "",
       "treasure": "",
@@ -86,7 +86,7 @@
       "initiativeBonus": 3,
       "hp": 110,
       "hitDice": "13d8 + 52",
-      "speed": "30 ft., Climb 30 ft.",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 16,
         "dex": 17,
@@ -103,47 +103,47 @@
         "wis": 5,
         "cha": 5
       },
-      "skills": "Deception +5, Insight +5, Perception +8",
+      "skills": "Enganação +5, Intuição +5, Percepção +8",
       "vulnerabilities": "",
-      "resistances": "Cold",
-      "damageImmunities": "Fire, Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 18",
-      "languages": "Infernal; telepathy 120 ft.",
+      "resistances": "Gélido",
+      "damageImmunities": "Ígneo, Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica), Percepção Passiva 18",
+      "languages": "Infernal; Telepatia 36 m",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Barbed Hide",
-          "description": "At the start of each of its turns, the devil deals 5 (1d10) Piercing damage to any creature it is grappling or any creature grappling it."
+          "name": "Couro Farpado",
+          "description": "At o início de cada de seu turnos, o diabinho/diabo causa 5 (1d10) de dano perfurante para qualquer criatura estiver agarrando ou qualquer criatura agarrando ele."
         },
         {
-          "name": "Diabolical Restoration",
-          "description": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+          "name": "Restauração Diabólica",
+          "description": "Se o diabinho/diabo morra fora o Nove Hells, seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells."
         },
         {
-          "name": "Magic Resistance",
-          "description": "The devil has Advantage on saving throws against spells and other magical effects."
+          "name": "Resistência à Magia",
+          "description": "O devil tem Vantagem em salvaguardas contra magias e outros efeitos mágicos."
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The devil makes one Claws attack and one Tail attack, or it makes two Hurl Flame attacks."
+          "name": "Ataques Múltiplos",
+          "description": "O devil realiza um ataque de Garras e um ataque de Cauda, ou ele realiza dois ataques de Hurl Chama."
         },
         {
-          "name": "Claws",
-          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13) from both claws."
+          "name": "Garras",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 10 (2d6 + 3) de dano perfurante. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 13 para escapar) de ambos garras."
         },
         {
-          "name": "Tail",
-          "description": "Melee Attack Roll: +6, reach 10 ft. Hit: 14 (2d10 + 3) Slashing damage."
+          "name": "Cauda",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 3 m. Acerto: 14 (2d10 + 3) de dano cortante."
         },
         {
-          "name": "Hurl Flame",
-          "description": "Ranged Attack Roll: +5, range 150 ft. Hit: 17 (5d6) Fire damage. If the target is a flammable object that isn't being worn or carried, it starts burning."
+          "name": "Lançar Chama",
+          "description": "Jogada de Ataque à Distância: +5, alcance 45 m. Acerto: 17 (5d6) de dano ígneo. Se o alvo é a inflamável objeto que não está sendo vestido ou carregado, ele inicia queimando."
         }
       ],
       "bonusActions": [],
@@ -152,15 +152,17 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Barbed Devil"
+      ],
       "imageAsset": "mm24-barbed-devil"
     },
     {
       "id": "whc-bearded-devil",
-      "name": "Bearded Devil",
+      "name": "Diabo Barbado",
       "size": "Médio",
       "type": "Corruptor",
-      "subtype": "Devil",
+      "subtype": "Diabo",
       "alignment": "Leal e Mau",
       "habitat": "",
       "treasure": "",
@@ -170,7 +172,7 @@
       "initiativeBonus": 2,
       "hp": 58,
       "hitDice": "9d8 + 18",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 16,
         "dex": 15,
@@ -189,33 +191,33 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Cold",
-      "damageImmunities": "Fire, Poison",
-      "conditionImmunities": "Frightened, Poisoned",
-      "senses": "Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 10",
-      "languages": "Infernal; telepathy 120 ft.",
+      "resistances": "Gélido",
+      "damageImmunities": "Ígneo, Veneno",
+      "conditionImmunities": "Amedrontado, Envenenado",
+      "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica), Percepção Passiva 10",
+      "languages": "Infernal; Telepatia 36 m",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The devil has Advantage on saving throws against spells and other magical effects."
+          "name": "Resistência à Magia",
+          "description": "O devil tem Vantagem em salvaguardas contra magias e outros efeitos mágicos."
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The devil makes one Beard attack and one Infernal Glaive attack."
+          "name": "Ataques Múltiplos",
+          "description": "O devil realiza um ataque de Beard e um ataque de Infernal Glaive."
         },
         {
           "name": "Beard",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the target has the Poisoned condition until the start of the devil's next turn. Until this poison ends, the target can't regain Hit Points."
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano perfurante, e o alvo fica com a condição Envenenado até o início do próximo turno dele. Até este veneno termina, o alvo não pode recuperar Pontos de Vida."
         },
         {
           "name": "Infernal Glaive",
-          "description": "Melee Attack Roll: +5, reach 10 ft. Hit: 8 (1d10 + 3) Slashing damage. If the target is a creature and doesn't already have an infernal wound, it is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target receives an infernal wound. While wounded, the target loses 5 (1d10) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 12 Wisdom (Medicine) check."
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 3 m. Acerto: 8 (1d10 + 3) de dano cortante. Se o alvo por uma criatura e não já têm an infernal wound, estiver submetido para o seguintes efeito. Salvaguarda de Constituição CD 12. Falha: O alvo receives an infernal wound. Enquanto wounded, o alvo perde 5 (1d10) Pontos de Vida nenhum início de cada um de seus turnos. O wound cperde após 1 minuto, após a magia restaura Pontos de Vida para o alvo, ou após o alvo ou a criatura a até 1,5 m de ele usa uma ação para stanch o wound, doing então por succeeding na CD 12 teste de Sabedoria (Medicina)."
         }
       ],
       "bonusActions": [],
@@ -224,12 +226,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Bearded Devil"
+      ],
       "imageAsset": "mm24-bearded-devil"
     },
     {
       "id": "whc-cultist-of-demogorgon",
-      "name": "Cultist of Demogorgon",
+      "name": "Cultista de Demogorgon",
       "size": "Pequeno ou Médio",
       "type": "Humanoide",
       "subtype": "",
@@ -242,7 +246,7 @@
       "initiativeBonus": 2,
       "hp": 9,
       "hitDice": "2d8",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 11,
         "dex": 14,
@@ -259,13 +263,13 @@
         "wis": 2,
         "cha": null
       },
-      "skills": "Deception +2, Religion +2",
+      "skills": "Enganação +2, Religião +2",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 10",
-      "languages": "Common",
+      "senses": "Percepção Passiva 10",
+      "languages": "Comum",
       "cr": "1/8",
       "xp": 25,
       "lairXp": null,
@@ -274,7 +278,7 @@
       "actions": [
         {
           "name": "Ritual Sickle",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 1d4 + 2 Slashing damage plus 1 Necrotic damage."
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 1d4 + 2 de dano cortante mais 1 de dano necrótico."
         }
       ],
       "bonusActions": [],
@@ -283,11 +287,13 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Cultist of Demogorgon"
+      ]
     },
     {
       "id": "whc-commoner",
-      "name": "Commoner",
+      "name": "Plebeu",
       "size": "Pequeno ou Médio",
       "type": "Humanoide",
       "subtype": "",
@@ -300,7 +306,7 @@
       "initiativeBonus": 0,
       "hp": 4,
       "hitDice": "1d8",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -322,8 +328,8 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 10",
-      "languages": "Common",
+      "senses": "Percepção Passiva 10",
+      "languages": "Comum",
       "cr": "0",
       "xp": 10,
       "lairXp": null,
@@ -331,13 +337,13 @@
       "traits": [
         {
           "name": "Training",
-          "description": "The commoner has proficiency in one skill of the DM's choice and has Advantage whenever it makes an ability check using that skill."
+          "description": "O commoner tem proficiency em um skill de Mestre à sua escolha e tem Vantagem sempre que ele realiza an teste de atributo usando que skill."
         }
       ],
       "actions": [
         {
-          "name": "Club",
-          "description": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage."
+          "name": "Clava",
+          "description": "Jogada de Ataque Corpo a Corpo: +2, alcance 1,5 m. Acerto: 2 (1d4) de dano contundente."
         }
       ],
       "bonusActions": [],
@@ -346,12 +352,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Commoner"
+      ],
       "imageAsset": "mm24-commoner"
     },
     {
       "id": "whc-corrupted-rat",
-      "name": "Corrupted Rat",
+      "name": "Rato Corrompido",
       "size": "Miúdo",
       "type": "Monstruosidade",
       "subtype": "",
@@ -364,7 +372,7 @@
       "initiativeBonus": 0,
       "hp": 1,
       "hitDice": "1d4 - 1",
-      "speed": "20 ft., Climb 20 ft.",
+      "speed": "6 m, Escalada 6 m",
       "abilities": {
         "str": 2,
         "dex": 11,
@@ -381,12 +389,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +2, Stealth +2",
+      "skills": "Percepção +2, Furtividade +2",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 30 ft., Passive Perception 11",
+      "senses": "Visão no Escuro 9 m, Percepção Passiva 11",
       "languages": "",
       "cr": "0",
       "xp": 10,
@@ -394,18 +402,18 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Agile",
-          "description": "The rat doesn't provoke Opportunity Attacks when it moves out of an enemy's reach."
+          "name": "Ágil",
+          "description": "O rat não provoke Ataque de Oportunidade quando se mover para fora fazer alcance de um inimigo."
         },
         {
-          "name": "Death Burst",
-          "description": "The rat explodes when it dies. Constitution Saving Throw: DC 9, each creature in a 5-foot Emanation originating from the rat. Failure: 1 Acid damage."
+          "name": "Explosão Mortal",
+          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 9, cada criatura em uma Emanação de 1,5 m originando-se de rat. Falha: 1 de dano ácido."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +2, alcance 1,5 m. Acerto: 1 de dano perfurante."
         }
       ],
       "bonusActions": [],
@@ -414,7 +422,9 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Corrupted Rat"
+      ]
     },
     {
       "id": "whc-dardew",
@@ -431,7 +441,7 @@
       "initiativeBonus": 4,
       "hp": 105,
       "hitDice": "14d8 + 42",
-      "speed": "30 ft., Fly 60 ft.",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 18,
         "dex": 18,
@@ -448,13 +458,13 @@
         "wis": null,
         "cha": 6
       },
-      "skills": "Deception +6, Perception +4, Performance +9",
+      "skills": "Enganação +6, Percepção +4, Atuação +9",
       "vulnerabilities": "",
-      "resistances": "Cold, Fire, Lightning, Poison",
-      "damageImmunities": "Poisoned",
+      "resistances": "Gélido, Ígneo, Elétrico, Veneno",
+      "damageImmunities": "Envenenado",
       "conditionImmunities": "",
-      "senses": "Darkvision 120 ft., Passive Perception 14",
-      "languages": "Abyssal, Common, Infernal",
+      "senses": "Visão no Escuro 36 m, Percepção Passiva 14",
+      "languages": "Abissal, Comum, Infernal",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -462,22 +472,22 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "Dardew makes two attacks, using Fiery Claw or Power Chord in any combination."
+          "name": "Ataques Múltiplos",
+          "description": "Dardew realiza dois ataques, usando Fiery Garra ou Poder Chord em qualquer combinação."
         },
         {
-          "name": "Fiery Claw",
-          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 8 (1d8 + 4) Slashing damage plus 7 (2d6) Fire damage."
+          "name": "Garra de Fiery",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 8 (1d8 + 4) de dano cortante mais 7 (2d6) de dano ígneo."
         },
         {
-          "name": "Power Chord",
-          "description": "Constitution Saving Throw: DC 14, one creature Dardew can see within 120 ft. Failure: 13 (3d6 + 3) Thunder damage."
+          "name": "Acorde Poderoso",
+          "description": "Salvaguarda de Constituição CD 14, uma criatura Dardew que possa ver a até 36 m Falha: 13 (3d6 + 3) de dano trovejante."
         }
       ],
       "bonusActions": [
         {
-          "name": "Silver Tongue",
-          "description": "Charisma Saving Throw: DC 14, one creature Dardew can see within 60 feet. Failure: The creature has the Charmed condition until the start of Dardew's next turn."
+          "name": "Língua de Prata",
+          "description": "Salvaguarda de Carisma CD 14, uma criatura Dardew que possa ver a até 18 m. Falha: A criatura fica com a condição Enfeitiçado até que o início de Dardew's próximo turno."
         }
       ],
       "reactions": [],
@@ -492,7 +502,7 @@
       "name": "Demobat",
       "size": "Miúdo",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -502,7 +512,7 @@
       "initiativeBonus": 3,
       "hp": 21,
       "hitDice": "6d4 + 6",
-      "speed": "10 ft., Fly 40 ft.",
+      "speed": "3 m, Voo 12 m",
       "abilities": {
         "str": 4,
         "dex": 16,
@@ -521,10 +531,10 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Cold, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Blindsight 60 ft., Passive Perception 10",
+      "resistances": "Gélido, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Percepção às Cegas 18 m, Percepção Passiva 10",
       "languages": "",
       "cr": "1/2",
       "xp": 100,
@@ -533,12 +543,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by a Demobat), reach 5 ft. Hit: 10 (2d6 + 3) Piercing damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5 (com Vantagem se o alvo fica Agarrado por a Demobat), alcance 1,5 m. Acerto: 10 (2d6 + 3) de dano perfurante."
         },
         {
-          "name": "Tentacles",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage. If the target is a Medium or smaller creature, the target has the Grappled condition (escape DC 13) from all four tentacles."
+          "name": "Tentáculos",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano cortante. Se o alvo é a Média ou criatura menor, o alvo fica com a condição Agarrado (CD 13 para escapar) de todos quatro tentáculos."
         }
       ],
       "bonusActions": [],
@@ -554,7 +564,7 @@
       "name": "Demodog",
       "size": "Pequeno",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -564,7 +574,7 @@
       "initiativeBonus": 2,
       "hp": 27,
       "hitDice": "6d6 + 6",
-      "speed": "50 ft.",
+      "speed": "15 m",
       "abilities": {
         "str": 16,
         "dex": 15,
@@ -581,12 +591,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Stealth +4",
+      "skills": "Furtividade +4",
       "vulnerabilities": "",
-      "resistances": "Cold, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Blindsight 60 ft., Passive Perception 11",
+      "resistances": "Gélido, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Percepção às Cegas 18 m, Percepção Passiva 11",
       "languages": "",
       "cr": "1",
       "xp": 200,
@@ -594,14 +604,14 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Pack Tactics",
-          "description": "The demodog has Advantage on an attack roll against a creature if at least one of the demodog's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+          "name": "Tática de Matilha",
+          "description": "O demodog tem Vantagem em uma jogada de ataque contra uma criatura se pelo menos um dos aliados do demodog estiver a até 1,5 m da criatura e o aliado não estiver com a condição Incapacitado."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 (1d10 + 3) de dano perfurante. Se o alvo é a Média ou criatura menor, ele fica com a condição Caído."
         }
       ],
       "bonusActions": [],
@@ -617,7 +627,7 @@
       "name": "Demodragon",
       "size": "Enorme",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Sem Tendência",
       "habitat": "",
       "treasure": "",
@@ -627,7 +637,7 @@
       "initiativeBonus": 3,
       "hp": 102,
       "hitDice": "12d12 + 24",
-      "speed": "40 ft., Fly 60 ft.",
+      "speed": "12 m, Voo 18 m",
       "abilities": {
         "str": 19,
         "dex": 10,
@@ -646,10 +656,10 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Acid, Cold, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Charmed, Frightened, Poisoned",
-      "senses": "Blindsight 120 ft., Passive Perception 11",
+      "resistances": "Ácido, Gélido, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Envenenado",
+      "senses": "Percepção às Cegas 36 m, Percepção Passiva 11",
       "languages": "",
       "cr": "5",
       "xp": 1800,
@@ -658,25 +668,25 @@
       "traits": [
         {
           "name": "Baleful Presence",
-          "description": "Sources of light in a 120-foot Emanation originating from the demodragon flicker wildly. Nonmagical sources of Bright Light in that area instead shed Dim Light."
+          "description": "Sources de luz em uma Emanação de 36 m originando-se de demodragon flicker wildly. Nonmágico sources de Luz Plena em que área em vez disso shed Penumbra."
         },
         {
-          "name": "Regeneration",
-          "description": "The demodragon regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point"
+          "name": "Regeneração",
+          "description": "O demodragon recupera 10 Pontos de Vida nenhum início de cada um de seus turnos se ele tem pelo menos 1 Acerto Ponto"
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The demodragon makes two Bite attacks."
+          "name": "Ataques Múltiplos",
+          "description": "O demodragon realiza dois ataques de Mordida."
         },
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage plus 4 (1d8) Acid damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 3 m. Acerto: 11 (2d6 + 4) de dano perfurante mais 4 (1d8) de dano ácido."
         },
         {
-          "name": "Acid Breath (Recharge 5–6)",
-          "description": "Dexterity Saving Throw: DC 13, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 22 (4d10) Acid damage. Success: Half damage."
+          "name": "Sopro Ácido (Recarga 5–6)",
+          "description": "Salvaguarda de Destreza CD 13, cada criatura em uma Linha de 9 m de comprimento e 1,5 m de largura. Falha: 22 (4d10) de dano ácido. Sucesso: Metade fazer dano."
         }
       ],
       "bonusActions": [],
@@ -689,10 +699,10 @@
     },
     {
       "id": "whc-demogorgon-spawn",
-      "name": "Demogorgon Spawn",
+      "name": "Cria de Demogorgon",
       "size": "Médio",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -702,7 +712,7 @@
       "initiativeBonus": 2,
       "hp": 44,
       "hitDice": "8d8 + 8",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 17,
         "dex": 15,
@@ -719,12 +729,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +3, Stealth +4",
+      "skills": "Percepção +3, Furtividade +4",
       "vulnerabilities": "",
-      "resistances": "Cold, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Charmed, Frightened, Poisoned",
-      "senses": "Blindsight 60 ft., Passive Perception 13",
+      "resistances": "Gélido, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Envenenado",
+      "senses": "Percepção às Cegas 18 m, Percepção Passiva 13",
       "languages": "",
       "cr": "2",
       "xp": 450,
@@ -733,29 +743,29 @@
       "traits": [
         {
           "name": "Baleful Presence",
-          "description": "Sources of light in a 60-foot Emanation originating from the spawn flicker wildly. Nonmagical sources of Bright Light in that area instead shed Dim Light."
+          "description": "Sources de luz em uma Emanação de 18 m originando-se de spawn flicker wildly. Nonmágico sources de Luz Plena em que área em vez disso shed Penumbra."
         },
         {
-          "name": "Regeneration",
-          "description": "The spawn regains 5 Hit Points at the start of each of its turns if it has at least 1 Hit Point."
+          "name": "Regeneração",
+          "description": "O spawn recupera 5 Pontos de Vida nenhum início de cada um de seus turnos se ele tem pelo menos 1 Acerto Ponto."
         },
         {
-          "name": "Running Leap",
-          "description": "With a 10-foot running start, the spawn can Long Jump up to 30 feet."
+          "name": "Salto com Corrida",
+          "description": "Com a 3 m running início, o spawn pode Long Salto até 9 m."
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The spawn makes two Claw attacks."
+          "name": "Ataques Múltiplos",
+          "description": "O spawn realiza dois ataques de Garra."
         },
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +5, reach 10 ft. Hit: 6 (1d6 + 3) Slashing damage."
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 3 m. Acerto: 6 (1d6 + 3) de dano cortante."
         },
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13). While Grappled, the target has the Blinded condition."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 5 (1d4 + 3) de dano perfurante. Se o alvo é a Média ou criatura menor, ele fica com a condição Agarrado (CD 13 para escapar). Enquanto Agarrado, o alvo fica com a condição Cego."
         }
       ],
       "bonusActions": [],
@@ -764,14 +774,16 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Demogorgon Spawn"
+      ]
     },
     {
       "id": "whc-dretch",
       "name": "Dretch",
       "size": "Pequeno",
       "type": "Corruptor",
-      "subtype": "Demon",
+      "subtype": "Demônio",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -781,7 +793,7 @@
       "initiativeBonus": 0,
       "hp": 18,
       "hitDice": "4d6 + 4",
-      "speed": "20 ft.",
+      "speed": "6 m",
       "abilities": {
         "str": 12,
         "dex": 11,
@@ -800,11 +812,11 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Cold, Fire, Lightning",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Darkvision 60 ft., Passive Perception 9",
-      "languages": "Abyssal; telepathy 60 ft. (works only with creatures that understand Abyssal)",
+      "resistances": "Gélido, Ígneo, Elétrico",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 9",
+      "languages": "Abissal; Telepatia 18 m (funciona apenas com criaturas que entendam Abissal)",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
@@ -812,12 +824,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Rend",
-          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Slashing damage."
+          "name": "Laceração",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 4 (1d6 + 1) de dano cortante."
         },
         {
-          "name": "Fetid Cloud (1/Day)",
-          "description": "Constitution Saving Throw: DC 11, each creature in a 10-foot Emanation originating from the dretch. Failure: The target has the Poisoned condition until the end of its next turn. While Poisoned, the creature can take either an action or a Bonus Action on its turn, not both, and it can't take Reactions."
+          "name": "Fetid Cloud (1/Dia)",
+          "description": "Salvaguarda de Constituição CD 11, cada criatura em uma Emanação de 3 m originando-se de dretch. Falha: O alvo fica com a condição Envenenado até o final de seu próximo turno. Enquanto Envenenado, a criatura pode realizar seja uma ação ou uma Ação Bônus em seu turno, não ambos, e não pode realizar Reações."
         }
       ],
       "bonusActions": [],
@@ -833,7 +845,7 @@
       "name": "Flizzlebin",
       "size": "Pequeno",
       "type": "Humanoide",
-      "subtype": "Gnome",
+      "subtype": "Gnomo",
       "alignment": "Caótico e Bom",
       "habitat": "",
       "treasure": "",
@@ -843,7 +855,7 @@
       "initiativeBonus": 2,
       "hp": 38,
       "hitDice": "7d6 + 14",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 8,
         "dex": 14,
@@ -860,42 +872,42 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Arcana +5, Stealth +4",
+      "skills": "Arcanismo +5, Furtividade +4",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 10",
-      "languages": "Common, Dwarvish, Gnomish",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 10",
+      "languages": "Comum, Anão, Gnômico",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "Flizzlebin has Advantage on saving throws against spells and other magical effects."
+          "name": "Resistência à Magia",
+          "description": "Flizzlebin tem Vantagem em salvaguardas contra magias e outros efeitos mágicos."
         },
         {
           "name": "Ventriloquist",
-          "description": "Flizzlebin can project his voice from anywhere within 1 mile of himself."
+          "description": "Flizzlebin pode project seu voz de qualquer lugar a até 1 km de si mesmo."
         }
       ],
       "actions": [
         {
           "name": "Dazzling Confetti",
-          "description": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 10 (2d6 + 3) Radiant damage."
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +5, alcance 1,5 m ou alcance 18 m. Acerto: 10 (2d6 + 3) de dano radiante."
         },
         {
-          "name": "Vanishing Trick (3/Day)",
-          "description": "Flizzlebin has the Invisible condition for 10 minutes. This effect ends early immediately after Flizzlebin makes an attack roll, deals damage, or has the Incapacitated condition, or if his hat is removed."
+          "name": "Vanishing Trick (3/Dia)",
+          "description": "Flizzlebin fica com a condição Invisível por 10 minutos. Este efeito encerra early imediatamente após Flizzlebin realiza an jogada de ataque, causa dano, ou fica com a condição Incapacitado, ou se seu hat é removido."
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
           "name": "Distracting Glitter",
-          "description": "Trigger: Flizzlebin is hit by an attack roll. Response: Flizzlebin adds 2 to his AC against that attack, possibly causing it to miss."
+          "description": "Gatilho: Flizzlebin é atingido(a) por uma jogada de ataque. Resposta: Flizzlebem adiciona 2 para seu CA contra aquele ataque, podendo fazer com que erre."
         }
       ],
       "legendaryUses": 0,
@@ -906,7 +918,7 @@
     },
     {
       "id": "whc-giant-corrupted-rat",
-      "name": "Giant Corrupted Rat",
+      "name": "Rato Corrompido Gigante",
       "size": "Pequeno",
       "type": "Monstruosidade",
       "subtype": "",
@@ -919,7 +931,7 @@
       "initiativeBonus": 3,
       "hp": 18,
       "hitDice": "4d6",
-      "speed": "30 ft., Climb 30 ft.",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 7,
         "dex": 16,
@@ -936,12 +948,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +12, Stealth +5",
+      "skills": "Percepção +12, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 12",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 12",
       "languages": "",
       "cr": "1/2",
       "xp": 100,
@@ -949,14 +961,14 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Death Burst",
-          "description": "The rat explodes when it dies. Constitution Saving Throw DC 11, each creature in a 5-foot Emanation originating from the rat. Failure: 5 (2d4) Acid damage. Success: Half damage."
+          "name": "Explosão Mortal",
+          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 11, cada criatura em uma Emanação de 1,5 m originando-se de rat. Falha: 5 (2d4) de dano ácido. Sucesso: Metade fazer dano."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5, Reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage plus 5 (2d4) Acid damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 6 (1d6 + 3) de dano perfurante mais 5 (2d4) de dano ácido."
         }
       ],
       "bonusActions": [],
@@ -965,11 +977,13 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Giant Corrupted Rat"
+      ]
     },
     {
       "id": "whc-giant-spider",
-      "name": "Giant Spider",
+      "name": "Aranha Gigante",
       "size": "Grande",
       "type": "Besta",
       "subtype": "",
@@ -982,7 +996,7 @@
       "initiativeBonus": 3,
       "hp": 26,
       "hitDice": "4d10 + 4",
-      "speed": "30 ft., Climb 30 ft.",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 14,
         "dex": 16,
@@ -999,12 +1013,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +4, Stealth +7",
+      "skills": "Percepção +4, Furtividade +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 14",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 14",
       "languages": "",
       "cr": "1",
       "xp": 200,
@@ -1012,22 +1026,22 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Spider Climb",
-          "description": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+          "name": "Escalada de Aranha",
+          "description": "A aranha pode escalar superfícies difíceis, inclusive tetos, sem precisar fazer um teste de atributo."
         },
         {
-          "name": "Web Walker",
-          "description": "The spider ignores movement restrictions caused by webs, and it knows the location of any other creature in contact with the same web."
+          "name": "Andarilho da Teia",
+          "description": "A aranha ignora restrições de movimento causadas por teias, e ele conhece o localização de qualquer outro criatura em contact com o mesmo web."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 7 (2d6) Poison damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano perfurante mais 7 (2d6) de dano de veneno."
         },
         {
-          "name": "Web (Recharge 5–6)",
-          "description": "Dexterity Saving Throw: DC 13, one creature the spider can see within 60 feet. Failure: The target has the Restrained condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Poison and Psychic damage)."
+          "name": "Teia (Recarga 5–6)",
+          "description": "Salvaguarda de Destreza CD 13, uma criatura a aranha que possa ver a até 18 m. Falha: O alvo fica com a condição Contido até que o web é destruído (CA 10; PV 5; Vulnerabilidade para de dano ígneo; Imunidade para veneno e de dano psíquico)."
         }
       ],
       "bonusActions": [],
@@ -1036,12 +1050,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Giant Spider"
+      ],
       "imageAsset": "mm24-giant-spider"
     },
     {
       "id": "whc-gnoll-warrior",
-      "name": "Gnoll Warrior",
+      "name": "Gnoll Guerreiro",
       "size": "Médio",
       "type": "Corruptor",
       "subtype": "",
@@ -1054,7 +1070,7 @@
       "initiativeBonus": 1,
       "hp": 27,
       "hitDice": "6d8",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 14,
         "dex": 12,
@@ -1076,7 +1092,7 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 10",
       "languages": "Gnoll",
       "cr": "1/2",
       "xp": 100,
@@ -1085,18 +1101,18 @@
       "traits": [],
       "actions": [
         {
-          "name": "Rend",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage."
+          "name": "Laceração",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 5 (1d6 + 2) de dano perfurante."
         },
         {
-          "name": "Bone Bow",
-          "description": "Ranged Attack Roll: +3, range 150/600 ft. Hit: 6 (1d10 + 1) Piercing damage."
+          "name": "Arco de Osso",
+          "description": "Jogada de Ataque à Distância: +3, alcance 45/180 m. Acerto: 6 (1d10 + 1) de dano perfurante."
         }
       ],
       "bonusActions": [
         {
-          "name": "Rampage (1/Day)",
-          "description": "Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack."
+          "name": "Fúria Desenfreada (1/Dia)",
+          "description": "Immediately após causando dano para uma criatura que é já Ensanguentado, o gnoll se mover até metade seu Deslocamento, e ele realiza um ataque de Rend."
         }
       ],
       "reactions": [],
@@ -1104,15 +1120,17 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Gnoll Warrior"
+      ],
       "imageAsset": "mm24-gnoll-warrior"
     },
     {
       "id": "whc-goblin-warrior",
-      "name": "Goblin Warrior",
+      "name": "Guerreiro Goblin",
       "size": "Pequeno",
       "type": "Fada",
-      "subtype": "Goblinoid",
+      "subtype": "Goblinoide",
       "alignment": "Caótico e Neutro",
       "habitat": "",
       "treasure": "",
@@ -1122,7 +1140,7 @@
       "initiativeBonus": 2,
       "hp": 10,
       "hitDice": "3d6",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 8,
         "dex": 15,
@@ -1139,13 +1157,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Stealth +6",
+      "skills": "Furtividade +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 9",
-      "languages": "Common, Goblin",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 9",
+      "languages": "Comum, Goblin",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
@@ -1153,18 +1171,18 @@
       "traits": [],
       "actions": [
         {
-          "name": "Scimitar",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had"
+          "name": "Cimitarra",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 5 (1d6 + 2) de dano cortante, mais 2 (1d4) de dano cortante se o jogada de ataque tinha"
         },
         {
           "name": "Advantage",
-          "description": "Shortbow. Ranged Attack Roll: +4, range 80/320 ft. Hit: 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage."
+          "description": "Shortbow. Jogada de Ataque à Distância: +4, alcance 24/96 m. Acerto: 5 (1d6 + 2) de dano perfurante, mais 2 (1d4) de dano perfurante se o jogada de ataque tinha Vantagem."
         }
       ],
       "bonusActions": [
         {
-          "name": "Nimble Escape",
-          "description": "The goblin takes the Disengage or Hide action."
+          "name": "Fuga Ágil",
+          "description": "O goblin executa a ação Desengajar ou Esconder-se."
         }
       ],
       "reactions": [],
@@ -1172,12 +1190,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Goblin Warrior"
+      ],
       "imageAsset": "mm24-goblin-warrior"
     },
     {
       "id": "whc-guard",
-      "name": "Guard",
+      "name": "Guarda",
       "size": "Pequeno ou Médio",
       "type": "Humanoide",
       "subtype": "",
@@ -1190,7 +1210,7 @@
       "initiativeBonus": 1,
       "hp": 11,
       "hitDice": "2d8 + 2",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 13,
         "dex": 12,
@@ -1207,13 +1227,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +2",
+      "skills": "Percepção +2",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 12",
-      "languages": "Common",
+      "senses": "Percepção Passiva 12",
+      "languages": "Comum",
       "cr": "1/8",
       "xp": 25,
       "lairXp": null,
@@ -1221,8 +1241,8 @@
       "traits": [],
       "actions": [
         {
-          "name": "Spear",
-          "description": "Melee or Ranged Attack Roll: +3, reach 5 ft. or range 20/60 ft. Hit: 4 (1d6 + 1) Piercing damage."
+          "name": "Lança",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +3, alcance 1,5 m ou alcance 6/18 m. Acerto: 4 (1d6 + 1) de dano perfurante."
         }
       ],
       "bonusActions": [],
@@ -1231,12 +1251,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Guard"
+      ],
       "imageAsset": "mm24-guard"
     },
     {
       "id": "whc-hell-hound",
-      "name": "Hell Hound",
+      "name": "Cão Infernal",
       "size": "Médio",
       "type": "Corruptor",
       "subtype": "",
@@ -1249,7 +1271,7 @@
       "initiativeBonus": 1,
       "hp": 58,
       "hitDice": "9d8 + 18",
-      "speed": "50 ft.",
+      "speed": "15 m",
       "abilities": {
         "str": 17,
         "dex": 12,
@@ -1266,35 +1288,35 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +5",
+      "skills": "Percepção +5",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Fire",
+      "damageImmunities": "Ígneo",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft., Passive Perception 15",
-      "languages": "Understands Infernal but can't speak",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 15",
+      "languages": "entende Infernal mas não fala",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Pack Tactics",
-          "description": "The hound has Advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+          "name": "Tática de Matilha",
+          "description": "O hound tem Vantagem em uma jogada de ataque contra uma criatura se pelo menos um dos aliados do hound estiver a até 1,5 m da criatura e o aliado não estiver com a condição Incapacitado."
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The hound makes two Bite attacks."
+          "name": "Ataques Múltiplos",
+          "description": "O hound realiza dois ataques de Mordida."
         },
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage plus 3 (1d6) Fire damage."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 7 (1d8 + 3) de dano perfurante mais 3 (1d6) de dano ígneo."
         },
         {
-          "name": "Fire Breath (Recharge 5–6)",
-          "description": "Dexterity Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 17 (5d6) Fire damage. Success: Half damage."
+          "name": "Sopro de Fogo (Recarga 5–6)",
+          "description": "Salvaguarda de Destreza CD 12, cada criatura em um Cone de 4,5 m. Falha: 17 (5d6) de dano ígneo. Sucesso: Metade fazer dano."
         }
       ],
       "bonusActions": [],
@@ -1303,15 +1325,17 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Hell Hound"
+      ],
       "imageAsset": "mm24-hell-hound"
     },
     {
       "id": "whc-imp-trickster",
-      "name": "Imp Trickster",
+      "name": "Diabrete Trapaceiro",
       "size": "Miúdo",
       "type": "Corruptor",
-      "subtype": "Devil",
+      "subtype": "Diabo",
       "alignment": "Leal e Mau",
       "habitat": "",
       "treasure": "",
@@ -1321,7 +1345,7 @@
       "initiativeBonus": 3,
       "hp": 21,
       "hitDice": "6d4",
-      "speed": "20 ft., Climb 20 ft., Fly 40 ft.",
+      "speed": "6 m, Escalada 6 m, Voo 12 m",
       "abilities": {
         "str": 6,
         "dex": 17,
@@ -1338,31 +1362,31 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Deception +4, Insight +3, Stealth +5",
+      "skills": "Enganação +4, Intuição +3, Furtividade +5",
       "vulnerabilities": "",
-      "resistances": "Cold",
-      "damageImmunities": "Fire, Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Darkvision 120 ft., Passive Perception 11",
-      "languages": "Common, Infernal",
+      "resistances": "Gélido",
+      "damageImmunities": "Ígneo, Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Visão no Escuro 36 m, Percepção Passiva 11",
+      "languages": "Comum, Infernal",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The imp has Advantage on saving throws against spells and other magical effects."
+          "name": "Resistência à Magia",
+          "description": "O imp tem Vantagem em salvaguardas contra magias e outros efeitos mágicos."
         }
       ],
       "actions": [
         {
-          "name": "Sting",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 1d6 + 3 Piercing damage plus 2d6 Poison damage."
+          "name": "Ferrão",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 1d6 + 3 de dano perfurante mais 2d6 dano de veneno."
         },
         {
-          "name": "Invisibility",
-          "description": "The imp has the Invisible condition for 1 minute. This effect ends early immediately after the imp makes an attack roll or deals damage, or if the imp has the Incapacitated condition. Shape-Shift. The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its game statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isn't transformed."
+          "name": "Invisibilidade",
+          "description": "O imp fica com a condição Invisível por 1 minuto. Este efeito encerra early imediatamente após o imp realiza an jogada de ataque ou causa dano, ou se o imp fica com a condição Incapacitado. Shape-Shift. O imp muda de forma para resemble a rat (Deslocamento 6 m), a raven (6 m, Voo 18 m), ou a spider (6 m, Climb 6 m), ou retorna à sua forma verdadeira. Suas estatísticas de jogo são como mesmas em cada forma, except por seu Deslocamento. Qualquer equipamento que esteja vestindo ou carregando não é transformado."
         }
       ],
       "bonusActions": [],
@@ -1371,14 +1395,16 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Imp Trickster"
+      ]
     },
     {
       "id": "whc-korex",
       "name": "Korex",
       "size": "Médio",
       "type": "Humanoide",
-      "subtype": "Elf",
+      "subtype": "Elfo",
       "alignment": "Caótico e Mau",
       "habitat": "",
       "treasure": "",
@@ -1388,7 +1414,7 @@
       "initiativeBonus": 3,
       "hp": 52,
       "hitDice": "8d8",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 13,
         "dex": 16,
@@ -1405,13 +1431,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +3, Performance +4, Stealth +5",
+      "skills": "Percepção +3, Atuação +4, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Poisoned",
-      "senses": "Darkvision 120 ft., Passive Perception 13",
-      "languages": "Common, Elvish",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Envenenado",
+      "senses": "Visão no Escuro 36 m, Percepção Passiva 13",
+      "languages": "Comum, Élfico",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -1419,23 +1445,23 @@
       "traits": [
         {
           "name": "Sewer Speech",
-          "description": "Korex can comprehend and verbally communicate with Monstrosities."
+          "description": "Korex pode comprehend e verbally communicate com Monstrosities."
         }
       ],
       "actions": [
         {
           "name": "Rancid Knife",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (2d4 + 3) Piercing damage plus 7 (2d6) Poison damage, and the target has the Poisoned condition until the start of Korex's next turn."
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 (2d4 + 3) de dano perfurante mais 7 (2d6) de dano de veneno, e o alvo fica com a condição Envenenado até que o início de Korex's próximo turno."
         },
         {
           "name": "Entrancing Pipes",
-          "description": "Wisdom Saving Throw: DC 12, one creature Korex can see within 120 feet. Failure: 14 (4d6) Psychic damage, and the target has the Charmed condition until the start of Korex's next turn. Success: Half damage only."
+          "description": "Salvaguarda de Sabedoria CD 12, uma criatura Korex que possa ver a até 36 m. Falha: 14 (4d6) de dano psíquico, e o alvo fica com a condição Enfeitiçado até que o início de Korex's próximo turno. Sucesso: Metade fazer dano apenas."
         }
       ],
       "bonusActions": [
         {
           "name": "Skitter",
-          "description": "Korex takes the Dash or Disengage action."
+          "description": "Korex executa a ação Dash ou Disengage ação."
         }
       ],
       "reactions": [],
@@ -1460,7 +1486,7 @@
       "initiativeBonus": 6,
       "hp": 127,
       "hitDice": "17d8 + 51",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "dex": 17,
@@ -1477,13 +1503,13 @@
         "wis": 4,
         "cha": null
       },
-      "skills": "Deception +5, Perception +4, Stealth +6",
+      "skills": "Enganação +5, Percepção +4, Furtividade +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 150 ft., Passive Perception 14",
-      "languages": "Common plus one other language",
+      "senses": "Visão no Escuro 45 m, Percepção Passiva 14",
+      "languages": "Comum mais um outro idioma",
       "cr": "6",
       "xp": 2300,
       "lairXp": null,
@@ -1491,26 +1517,26 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The medusa makes two Claw attacks and one Snake Hair attack, or it makes three Poison Ray attacks."
+          "name": "Ataques Múltiplos",
+          "description": "A medusa realiza dois ataques de Garra ataques e um Snake Hair ataque, ou ele realiza três ataques de veneno Raio."
         },
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage."
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 10 (2d6 + 3) de dano cortante."
         },
         {
           "name": "Snake Hair",
-          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage plus 14 (4d6) Poison damage."
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 5 (1d4 + 3) de dano perfurante mais 14 (4d6) de dano de veneno."
         },
         {
-          "name": "Poison Ray",
-          "description": "Ranged Attack Roll: +5, range 150 ft. Hit: 11 (2d8 + 2) Poison damage."
+          "name": "Raio Venenoso",
+          "description": "Jogada de Ataque à Distância: +5, alcance 45 m. Acerto: 11 (2d8 + 2) de dano de veneno."
         }
       ],
       "bonusActions": [
         {
-          "name": "Petrifying Gaze (Recharge 5–6)",
-          "description": "Constitution Saving Throw: DC 13, each creature in a 30-foot Cone. If the medusa sees its reflection in the Cone, the medusa must make this save. First Failure: The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. Second Failure: The target has the Petrified condition instead of the Restrained condition."
+          "name": "Olhar Petrificante (Recarga 5–6)",
+          "description": "Salvaguarda de Constituição CD 13, cada criatura em um Cone de 9 m. Se o medusa vê seu reflexo no Cone, o medusa deve fazer esta salvaguarda. Primeira Falha: O alvo fica com a condição Contido e repete o salvaguarda no final de seu próximo turno se estiver ainda Contido, encerrando o efeito em si mesmo em caso de sucesso. Segunda Falha: O alvo fica com a condição Petrificado em vez disso de Contido condição."
         }
       ],
       "reactions": [],
@@ -1523,7 +1549,7 @@
     },
     {
       "id": "whc-myconid-adult",
-      "name": "Myconid Adult",
+      "name": "Miconídeo Adulto",
       "size": "Médio",
       "type": "Planta",
       "subtype": "",
@@ -1536,7 +1562,7 @@
       "initiativeBonus": 0,
       "hp": 16,
       "hitDice": "3d8 + 3",
-      "speed": "20 ft.",
+      "speed": "6 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -1558,30 +1584,30 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 120 ft., Passive Perception 11",
-      "languages": "Telepathy 240 ft.",
+      "senses": "Visão no Escuro 36 m, Percepção Passiva 11",
+      "languages": "Telepatia 72 m",
       "cr": "1/2",
       "xp": 100,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Sun Sickness",
-          "description": "While in sunlight, the myconid has Disadvantage on D20 Tests. The myconid dies if it spends more than 1 hour in sunlight."
+          "name": "Enjoo Solar",
+          "description": "Enquanto estiver sob luz solar, o myconid tem Desvantagem em D20 Tests. O myconid morra se ele spencerra mais que 1 hora em sunlight."
         }
       ],
       "actions": [
         {
-          "name": "Slam",
-          "description": "Melee Attack Roll: +2, reach 5 ft. Hit: 4 (1d8) Bludgeoning damage plus 3 (1d6) Poison damage."
+          "name": "Pancada",
+          "description": "Jogada de Ataque Corpo a Corpo: +2, alcance 1,5 m. Acerto: 4 (1d8) de dano contundente mais 3 (1d6) de dano de veneno."
         },
         {
-          "name": "Pacifying Spores (1/Day)",
-          "description": "Constitution Saving Throw: DC 11, one creature the myconid can see within 10 feet. Failure: The target has the Stunned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+          "name": "Pacifying Spores (1/Dia)",
+          "description": "Salvaguarda de Constituição CD 11, uma criatura o myconid que possa ver a até 3 m. Falha: O alvo fica com a condição Atordoado e repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após 1 minuto, ele passa automaticamente."
         },
         {
-          "name": "Rapport Spores",
-          "description": "The myconid expels spores in a 30-foot Emanation originating from itself. Creatures in that area with an Intelligence score of 2 or higher that aren't Constructs, Elementals, or Undead gain telepathy with a range of 30 feet for 1 hour."
+          "name": "Esporos de Sintonia",
+          "description": "O myconid expels spores em uma Emanação de 9 m originando-se dela mesma. Criaturas em que área com um Intelligence score de 2 ou superior que não estão Constructs, Elementals, ou Morto-vivo gain telepathy com um alcance de 9 m por 1 hora."
         }
       ],
       "bonusActions": [],
@@ -1590,12 +1616,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Myconid Adult"
+      ],
       "imageAsset": "mm24-myconid-adult"
     },
     {
       "id": "whc-needle-blight",
-      "name": "Needle Blight",
+      "name": "Praga das Agulhas",
       "size": "Médio",
       "type": "Planta",
       "subtype": "",
@@ -1608,7 +1636,7 @@
       "initiativeBonus": 1,
       "hp": 16,
       "hitDice": "3d8 + 3",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 12,
         "dex": 12,
@@ -1628,10 +1656,10 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Deafened",
+      "damageImmunities": "Surdo",
       "conditionImmunities": "",
-      "senses": "Blindsight 60 ft., Passive Perception 9",
-      "languages": "Understands Common but can't speak",
+      "senses": "Percepção às Cegas 18 m, Percepção Passiva 9",
+      "languages": "entende Comum mas não fala",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
@@ -1639,12 +1667,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Claw",
-          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Slashing damage."
+          "name": "Garra",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 6 (2d4 + 1) de dano cortante."
         },
         {
           "name": "Needles",
-          "description": "Ranged Attack Roll: +3, range 30/60 ft. Hit: 6 (2d4 + 1) Piercing damage."
+          "description": "Jogada de Ataque à Distância: +3, alcance 9/18 m. Acerto: 6 (2d4 + 1) de dano perfurante."
         }
       ],
       "bonusActions": [],
@@ -1653,7 +1681,9 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Needle Blight"
+      ],
       "imageAsset": "mm24-needle-blight"
     },
     {
@@ -1671,7 +1701,7 @@
       "initiativeBonus": 2,
       "hp": 13,
       "hitDice": "3d6",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 14,
         "dex": 14,
@@ -1688,13 +1718,13 @@
         "wis": 3,
         "cha": null
       },
-      "skills": "Nature +2, Perception +3, Survival +3",
+      "skills": "Natureza +2, Percepção +3, Sobrevivência +3",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 13",
-      "languages": "Common, Halfling",
+      "senses": "Percepção Passiva 13",
+      "languages": "Comum, Halfling",
       "cr": "1/2",
       "xp": 100,
       "lairXp": null,
@@ -1702,12 +1732,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "Rilly June makes two Hayfork attacks."
+          "name": "Ataques Múltiplos",
+          "description": "Rilly June realiza dois ataques de Hayfork."
         },
         {
           "name": "Hayfork",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage. G'wan, Git! (1/Day). Wisdom Saving Throw: DC 11, one creature Rilly June can see within 60 feet. Failure: 10 (3d6) Psychic damage, and the target has the Frightened condition until the end of its next turn. Success: Half damage only."
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 6 (1d8 + 2) de dano perfurante. G'wan, Git! (1/Dia). Salvaguarda de Sabedoria CD 11, uma criatura Rilly June que possa ver a até 18 m. Falha: 10 (3d6) de dano psíquico, e o alvo fica com a condição Amedrontado até o final de seu próximo turno. Sucesso: Metade fazer dano apenas."
         }
       ],
       "bonusActions": [],
@@ -1720,7 +1750,7 @@
     },
     {
       "id": "whc-scarecrow",
-      "name": "Scarecrow",
+      "name": "Espantalho",
       "size": "Médio",
       "type": "Constructo",
       "subtype": "",
@@ -1733,7 +1763,7 @@
       "initiativeBonus": 3,
       "hp": 27,
       "hitDice": "6d8",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 11,
         "dex": 13,
@@ -1751,12 +1781,12 @@
         "cha": null
       },
       "skills": "",
-      "vulnerabilities": "Fire",
+      "vulnerabilities": "Ígneo",
       "resistances": "",
-      "damageImmunities": "Poison",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Unconscious",
-      "senses": "Darkvision 60 ft., Passive Perception 10",
-      "languages": "Common plus one other language",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Paralisado, Petrificado, Envenenado, Inconsciente",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 10",
+      "languages": "Comum mais um outro idioma",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
@@ -1764,12 +1794,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Fearsome Claw",
-          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Slashing damage, and the target has the Frightened condition until the end of the scarecrow's next turn."
+          "name": "Garra de Fearsome",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 6 (2d4 + 1) de dano cortante, e o alvo fica com a condição Amedrontado até o final de scarecrow's próximo turno."
         },
         {
-          "name": "Terrifying Glare",
-          "description": "Wisdom Saving Throw: DC 11, one creature the scarecrow can see within 30 feet. Failure: The target has the Frightened condition until the end of the scarecrow's next turn. While Frightened, the target has the Paralyzed condition."
+          "name": "Olhar Aterrorizante",
+          "description": "Salvaguarda de Sabedoria CD 11, uma criatura o scarecrow que possa ver a até 9 m. Falha: O alvo fica com a condição Amedrontado até o final de scarecrow's próximo turno. Enquanto Amedrontado, o alvo fica com a condição Paralisado."
         }
       ],
       "bonusActions": [],
@@ -1778,12 +1808,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Scarecrow"
+      ],
       "imageAsset": "mm24-scarecrow"
     },
     {
       "id": "whc-shadow",
-      "name": "Shadow",
+      "name": "Sombra",
       "size": "Médio",
       "type": "Morto-vivo",
       "subtype": "",
@@ -1796,7 +1828,7 @@
       "initiativeBonus": 2,
       "hp": 27,
       "hitDice": "5d8 + 5",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 6,
         "dex": 14,
@@ -1813,12 +1845,12 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Stealth +6",
-      "vulnerabilities": "Radiant",
-      "resistances": "Acid, Cold, Fire, Lightning, Thunder",
-      "damageImmunities": "Necrotic, Poison",
-      "conditionImmunities": "Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious",
-      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "skills": "Furtividade +6",
+      "vulnerabilities": "Radiante",
+      "resistances": "Ácido, Gélido, Ígneo, Elétrico, Trovejante",
+      "damageImmunities": "Necrótico, Veneno",
+      "conditionImmunities": "Exaustão, Amedrontado, Agarrado, Paralisado, Petrificado, Envenenado, Caído, Contido, Inconsciente",
+      "senses": "Visão no Escuro 18 m, Percepção Passiva 10",
       "languages": "",
       "cr": "1/2",
       "xp": 100,
@@ -1826,24 +1858,24 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Amorphous",
-          "description": "The shadow can move through a space as narrow as 1 inch without expending extra movement to do so."
+          "name": "Amorfo",
+          "description": "O sombra pode se mover através de um espaço como estreito como 1 inch sem gastar movimento extra para fazer então."
         },
         {
           "name": "Sunlight Weakness",
-          "description": "While in sunlight, the shadow has Disadvantage on D20 Tests."
+          "description": "Enquanto estiver sob luz solar, o sombra tem Desvantagem em D20 Tests."
         }
       ],
       "actions": [
         {
-          "name": "Draining Swipe",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Necrotic damage, and the target's Strength score decreases by 1d4. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a Shadow rises from the corpse 1d4 hours later."
+          "name": "Golpe Drenante",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 5 (1d6 + 2) de dano necrótico, e o alvo's Strength score decreases por 1d4. O alvo morra se este reduz que score para 0. Se a Humanoide é slain por este ataque, a Sombra rises do cadáver 1d4 horas depois."
         }
       ],
       "bonusActions": [
         {
-          "name": "Shadow Stealth",
-          "description": "While in Dim Light or Darkness, the shadow takes the Hide action."
+          "name": "Furtividade nas Sombras",
+          "description": "Enquanto em Penumbra ou Escuridão, o sombra executa a ação Esconder-se."
         }
       ],
       "reactions": [],
@@ -1851,12 +1883,14 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Shadow"
+      ],
       "imageAsset": "mm24-shadow"
     },
     {
       "id": "whc-shrieker-fungus",
-      "name": "Shrieker Fungus",
+      "name": "Fungo Gritador",
       "size": "Médio",
       "type": "Planta",
       "subtype": "",
@@ -1869,7 +1903,7 @@
       "initiativeBonus": -5,
       "hp": 13,
       "hitDice": "3d8",
-      "speed": "5 ft.",
+      "speed": "1,5 m",
       "abilities": {
         "str": 1,
         "dex": 1,
@@ -1889,9 +1923,9 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Blinded, Charmed, Deafened, Frightened",
+      "damageImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
       "conditionImmunities": "",
-      "senses": "Blindsight 30 ft., Passive Perception 6",
+      "senses": "Percepção às Cegas 9 m, Percepção Passiva 6",
       "languages": "",
       "cr": "0",
       "xp": 10,
@@ -1902,20 +1936,22 @@
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Shriek",
-          "description": "Trigger: A creature or a source of Bright Light moves within 30 feet of the shrieker. Response: The shrieker emits a shriek audible within 300 feet of itself for 1 minute or until the shrieker dies."
+          "name": "Grito",
+          "description": "Gatilho: A criatura ou a source de Luz Plena se mover a até 9 m de shrieker. Resposta: O shrieker emite a shriek audible a até 90 m de si mesmo por 1 minuto ou até que o shrieker morra."
         }
       ],
       "legendaryUses": 0,
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Shrieker Fungus"
+      ],
       "imageAsset": "mm24-shrieker-fungus"
     },
     {
       "id": "whc-swarm-of-corrupted-rats",
-      "name": "Swarm of Corrupted Rats",
+      "name": "Enxame de Ratos Corrompidos",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "Enxame",
@@ -1928,7 +1964,7 @@
       "initiativeBonus": 2,
       "hp": 27,
       "hitDice": "6d8",
-      "speed": "30 ft., Climb 30 ft.",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 9,
         "dex": 14,
@@ -1947,10 +1983,10 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Bludgeoning, Piercing, Slashing",
-      "damageImmunities": "Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned",
+      "resistances": "Contundente, Perfurante, Cortante",
+      "damageImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado, Petrificado, Caído, Contido, Atordoado",
       "conditionImmunities": "",
-      "senses": "Darkvision 30 ft., Passive Perception 10",
+      "senses": "Visão no Escuro 9 m, Percepção Passiva 10",
       "languages": "",
       "cr": "1",
       "xp": 200,
@@ -1958,18 +1994,18 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Death Burst",
-          "description": "The rat explodes when it dies. Constitution Saving Throw: DC 10, each creature in a 10-foot Emanation originating from the rat. Failure: 2d4 Acid Damage. Success: Half damage."
+          "name": "Explosão Mortal",
+          "description": "O rat explodes quando ele morra. Salvaguarda de Constituição CD 10, cada criatura em uma Emanação de 3 m originando-se de rat. Falha: 2d4 dano ácido. Sucesso: Metade fazer dano."
         },
         {
-          "name": "Swarm",
-          "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can't regain Hit Points."
+          "name": "Enxame",
+          "description": "O enxame pode ocupar o espaço de outra criatura e vice-versa, e o enxame pode se mover através de qualquer opening grande enough por a Miúdo rat. O enxame não pode recuperar Pontos de Vida."
         }
       ],
       "actions": [
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +4, Reach 5 ft. Hit: 6 (2d4 + 2) Piercing damage or 1d4 + 2 Piercing damage if the swarm is Bloodied."
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 6 (2d4 + 2) de dano perfurante ou 1d4 + 2 de dano perfurante se o enxame é Ensanguentado."
         }
       ],
       "bonusActions": [],
@@ -1978,11 +2014,13 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Swarm of Corrupted Rats"
+      ]
     },
     {
       "id": "whc-vine-blight-tangler",
-      "name": "Vine Blight Tangler",
+      "name": "Praga de Vinhas Enredadora",
       "size": "Médio",
       "type": "Planta",
       "subtype": "",
@@ -1995,7 +2033,7 @@
       "initiativeBonus": -1,
       "hp": 19,
       "hitDice": "3d8",
-      "speed": "20 ft.",
+      "speed": "6 m",
       "abilities": {
         "str": 15,
         "dex": 8,
@@ -2012,13 +2050,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Stealth +1",
+      "skills": "Furtividade +1",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Deafened",
+      "damageImmunities": "Surdo",
       "conditionImmunities": "",
-      "senses": "Blindsight 60 ft., Passive Perception 10",
-      "languages": "Common",
+      "senses": "Percepção às Cegas 18 m, Percepção Passiva 10",
+      "languages": "Comum",
       "cr": "1/2",
       "xp": 100,
       "lairXp": null,
@@ -2026,12 +2064,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Constricting Vine",
-          "description": "Melee Attack Roll: +4, reach 10 ft. Hit: 1d10 + 2 Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 12) from one of three vines."
+          "name": "Vinha Constritora",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 3 m. Acerto: 1d10 + 2 de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 12 para escapar) de um de três vines."
         },
         {
-          "name": "Entangling Vines (Recharge 5–6)",
-          "description": "Grasping vines momentarily appear on each enemy in a 10-foot-radius Sphere centered on a point of the blight's choice within 60 feet of it. Each target must succeed on a DC 12 Strength saving throw or have the Restrained condition until the start of the blight's next turn."
+          "name": "Entangling Vines (Recarga 5–6)",
+          "description": "Grasping vines momentarily appear em cada inimigo em uma de 3 m de raio Esfera centered na ponto de blight à sua escolha a até 18 m de ele. Cada alvo deve ter sucesso em uma Salvaguarda de Força CD 12 ou têm o Contido condição até o início do próximo turno dele."
         }
       ],
       "bonusActions": [],
@@ -2040,11 +2078,13 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": []
+      "tags": [
+        "Vine Blight Tangler"
+      ]
     },
     {
       "id": "whc-violet-fungus",
-      "name": "Violet Fungus",
+      "name": "Fungo Violeta",
       "size": "Médio",
       "type": "Planta",
       "subtype": "",
@@ -2057,7 +2097,7 @@
       "initiativeBonus": -5,
       "hp": 18,
       "hitDice": "4d8",
-      "speed": "5 ft.",
+      "speed": "1,5 m",
       "abilities": {
         "str": 3,
         "dex": 1,
@@ -2077,9 +2117,9 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Blinded, Charmed, Deafened, Frightened",
+      "damageImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
       "conditionImmunities": "",
-      "senses": "Blindsight 30 ft., Passive Perception 6",
+      "senses": "Percepção às Cegas 9 m, Percepção Passiva 6",
       "languages": "",
       "cr": "1/4",
       "xp": 50,
@@ -2088,12 +2128,12 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The fungus makes two Rotting Touch attacks."
+          "name": "Ataques Múltiplos",
+          "description": "O fungus realiza dois ataques de Rotting Touch."
         },
         {
-          "name": "Rotting Touch",
-          "description": "Melee Attack Roll: +2, reach 10 ft. Hit: 4 (1d8) Necrotic damage."
+          "name": "Toque Apodrecedor",
+          "description": "Jogada de Ataque Corpo a Corpo: +2, alcance 3 m. Acerto: 4 (1d8) de dano necrótico."
         }
       ],
       "bonusActions": [],
@@ -2102,7 +2142,9 @@
       "legendaryNote": "",
       "legendaryActions": [],
       "lore": "",
-      "tags": [],
+      "tags": [
+        "Violet Fungus"
+      ],
       "imageAsset": "mm24-violet-fungus"
     }
   ]

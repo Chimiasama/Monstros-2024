@@ -2,6 +2,7 @@
 
 > **Escopo:** Mapeamento completo dos **853 monstros** (13 livros) e de todos os **termos mecânicos e de interface** para Português do Brasil (`pt-BR`), seguindo as convenções oficiais de **Dungeons & Dragons 5ª/5.5ª Edição** (Wizards/Galápagos Brasil) e, como exceção explícita de cenário, **World of Warcraft Brasil** (Blizzard pt-BR).  
 > **Planilha individual completa:** `docs/glossario_traducao_ptbr.csv` (853 linhas com nome EN, sugestão PT-BR, origem da regra, status de revisão, habitat/tesouro PT-BR).  
+> **Conteúdo interno (ações, traços, sentidos, OCR e fichas deslocadas):** `docs/roadmap_traducao_conteudo_ptbr.md`.  
 > **Observação:** Este documento é apenas o **mapeamento e plano de implantação** — nenhum dado do app foi alterado ainda.
 
 ---

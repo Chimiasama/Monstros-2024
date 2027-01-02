@@ -5,7 +5,7 @@
   "monsters": [
     {
       "id": "nf-eldritch-eddy",
-      "name": "Eldritch Eddy",
+      "name": "Redemoinho Sobrenatural",
       "size": "Grande",
       "type": "Constructo",
       "subtype": "",
@@ -18,7 +18,7 @@
       "initiativeBonus": 1,
       "hp": 144,
       "hitDice": "17d10 + 51",
-      "speed": "10 ft.; Fly 40 ft. (hover)",
+      "speed": "3 m; Voo 12 m (pairar)",
       "abilities": {
         "str": 10,
         "dex": 12,
@@ -37,44 +37,44 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Force",
-      "damageImmunities": "Fire, Lightning",
-      "conditionImmunities": "Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
-      "senses": "Blindsight 60 ft.; Passive Perception 9",
-      "languages": "Understands Common plus one other languagebut can’t speak",
+      "resistances": "Energia",
+      "damageImmunities": "Ígneo, Elétrico",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado, Paralisado, Petrificado, Envenenado",
+      "senses": "Percepção às Cegas 18 m; Percepção Passiva 9",
+      "languages": "entende Comum mais um outro idiomamas não fala",
       "cr": "6",
       "xp": 2300,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The eddy has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O redemoinho tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The eddy makes two attacks, using Searing Swipe orArcane Bolt in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O redemoinho realiza dois ataques, usando Searing Swipe ou Arcano Virote em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Searing Swipe",
-          "description": "Melee Attack Roll: +6, reach 10 ft. Hit: 13 (3d6 + 3)Fire or Lightning damage (eddy’s choice).",
+          "name": "Golpe Abrasador",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 3 m. Acerto: 13 (3d6 + 3)ígneo ou de dano elétrico (eddy à sua escolha).",
           "recharge": ""
         },
         {
-          "name": "Arcane Bolt",
-          "description": "Ranged Attack Roll: +6, range 120 ft. Hit: 14 (2d10 +3) Force damage.",
+          "name": "Virote Arcano",
+          "description": "Jogada de Ataque à Distância: +6, alcance 36 m. Acerto: 14 (2d10 +3) de dano de energia.",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Eldritch Overload",
-          "description": "Trigger: The eddy takes damage. Response—Strength Saving Throw: DC 14, each creature of the eddy’s choicein a 5-foot Emanation originating from the eddy. Failure: 7 (2d6)Force damage, and the target has the Prone condition. Magen Versatile Servants Formed from Magic",
+          "name": "Sobrecarga Mística",
+          "description": "Gatilho: O redemoinho sofre dano. Resposta —Salvaguarda de Força CD 14, cada criatura de eddy à sua escolhaem uma Emanação de 1,5 m originando-se de eddy. Falha: 7 (2d6) de dano de energia, e o alvo fica com a condição Caído.",
           "recharge": ""
         }
       ],
@@ -84,12 +84,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 6"
+        "ND 6",
+        "Eldritch Eddy"
       ]
     },
     {
       "id": "nf-caldron-magen",
-      "name": "Caldron Magen",
+      "name": "Magen de Caldeirão",
       "size": "Médio",
       "type": "Constructo",
       "subtype": "",
@@ -102,7 +103,7 @@
       "initiativeBonus": 3,
       "hp": 67,
       "hitDice": "9d8 + 27",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 18,
         "dex": 13,
@@ -119,43 +120,43 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +4",
+      "skills": "Percepção +4",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Acid, Poison",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
-      "senses": "Passive Perception 14",
-      "languages": "Understands Common plus two other languages butcan’t speak",
+      "damageImmunities": "Ácido, Veneno",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Paralisado, Petrificado, Envenenado",
+      "senses": "Percepção Passiva 14",
+      "languages": "entende Comum mais dois outros idiomas mas não fala",
       "cr": "4",
       "xp": 1100,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Disintegration",
-          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "name": "Desintegração",
+          "description": "Se o magen morrer, ele se desintegra em pó, deixando para trás tudo o que vestia ou carregava.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O magen tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The magen makes two attacks, using Extended Fistor Acid Spittle in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O magen realiza dois ataques, usando Extended Fist ou ácido Spittle em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Extended Fist",
-          "description": "Melee Attack Roll: +6, reach 15 ft. Hit: 8 (1d8 + 4)Bludgeoning damage plus 5 (1d10) Acid damage. If the target is aMedium or smaller creature, it has the Grappled condition (escapeDC 14) from one of two fi sts.",
+          "name": "Punho Estendido",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 4,5 m. Acerto: 8 (1d8 + 4) de dano contundente mais 5 (1d10) de dano ácido. Se o alvo é a Medium ou smaller criatura, ele fica com a condição Agarrado (CD para escapar 14) por um dos dois punhos.",
           "recharge": ""
         },
         {
-          "name": "Acid Spittle",
-          "description": "Ranged Attack Roll: +6, range 60 ft. Hit: 13 (2d8 + 4)Acid damage.",
+          "name": "Cuspe Ácido",
+          "description": "Jogada de Ataque à Distância: +6, alcance 18 m. Acerto: 13 (2d8 + 4) de dano ácido.",
           "recharge": ""
         }
       ],
@@ -167,12 +168,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 4"
+        "ND 4",
+        "Caldron Magen"
       ]
     },
     {
       "id": "nf-terran-magen",
-      "name": "Terran Magen",
+      "name": "Magen Terreno",
       "size": "Médio",
       "type": "Constructo",
       "subtype": "",
@@ -185,7 +187,7 @@
       "initiativeBonus": 3,
       "hp": 121,
       "hitDice": "22d8 + 22",
-      "speed": "30 ft., Fly 20 ft. (hover)",
+      "speed": "9 m, Voo 6 m (pairar)",
       "abilities": {
         "str": 16,
         "dex": 10,
@@ -202,48 +204,48 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Perception +7",
+      "skills": "Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Poison, Thunder",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
-      "senses": "Passive Perception 17",
-      "languages": "Understands Common plus two other languagesbut can’t speak",
+      "damageImmunities": "Veneno, Trovejante",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Paralisado, Petrificado, Envenenado",
+      "senses": "Percepção Passiva 17",
+      "languages": "entende Comum mais dois outros idiomasmas não fala",
       "cr": "8",
       "xp": 3900,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Disintegration",
-          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "name": "Desintegração",
+          "description": "Se o magen morrer, ele se desintegra em pó, deixando para trás tudo o que vestia ou carregava.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O magen tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The magen makes two attacks, using Hammer Fist orThunderous Boom in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O magen realiza dois ataques, usando Hammer Fist ou Thunderous Boom em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Hammer Fist",
-          "description": "Melee Attack Roll: +6, reach 5 ft. Hit: 16 (3d8 + 3)Bludgeoning damage plus 13 (3d8) Force damage.",
+          "name": "Punho Martelo",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 16 (3d8 + 3) de dano contundente mais 13 (3d8) de dano de energia.",
           "recharge": ""
         },
         {
-          "name": "Thunderous Boom",
-          "description": "Ranged Attack Roll: +7, range 60 ft. Hit: 28 (8d6) Thunder damage.",
+          "name": "Estrondo Trovejante",
+          "description": "Jogada de Ataque à Distância: +7, alcance 18 m. Acerto: 28 (8d6) de dano trovejante.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The magen casts one of the following spells, requiring no Material components and using Wisdom as the spellcastingability (spell save DC 15): At Will: Mage Hand, Mending, Prestidigitation 1/Day Each: Disintegrate, Move Earth, Stone Shape",
+          "name": "Conjuração",
+          "description": "O magen conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Mãos Mágicas, Consertar, Prestidigitação 1/Dia cada: Desintegrar, Mover Terra, Moldar Rochas",
           "recharge": ""
         }
       ],
@@ -255,12 +257,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 8"
+        "ND 8",
+        "Terran Magen"
       ]
     },
     {
       "id": "nf-virvos-magen",
-      "name": "Virvos Magen",
+      "name": "Magen de Virvos",
       "size": "Médio",
       "type": "Constructo",
       "subtype": "",
@@ -273,7 +276,7 @@
       "initiativeBonus": 3,
       "hp": 110,
       "hitDice": "17d8 + 34",
-      "speed": "30 ft., Fly 20 ft. (hover)",
+      "speed": "9 m, Voo 6 m (pairar)",
       "abilities": {
         "str": 12,
         "dex": 10,
@@ -290,43 +293,43 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +6",
+      "skills": "Percepção +6",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Poison, Psychic",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned",
-      "senses": "Passive Perception 16",
-      "languages": "Understands Common plus two other languagesbut can’t speak",
+      "damageImmunities": "Veneno, Psíquico",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Exaustão, Amedrontado, Paralisado, Petrificado, Envenenado",
+      "senses": "Percepção Passiva 16",
+      "languages": "entende Comum mais dois outros idiomasmas não fala",
       "cr": "6",
       "xp": 2300,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Disintegration",
-          "description": "If the magen dies, it disintegrates into dust, leavingbehind anything it was wearing or carrying.",
+          "name": "Desintegração",
+          "description": "Se o magen morrer, ele se desintegra em pó, deixando para trás tudo o que vestia ou carregava.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The magen has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O magen tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The magen makes two Psychic Blast attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O magen realiza dois ataques de psíquico Rajada.",
           "recharge": ""
         },
         {
-          "name": "Psychic Blast",
-          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. orrange 60 ft. Hit: 21 (6d6) Psychic damage.",
+          "name": "Rajada Psíquica",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +6, alcance 1,5 m orrange 18 m Acerto: 21 (6d6) de dano psíquico.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The magen casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14): At Will: Dancing Lights, Minor Illusion 1/Day Each: Hypnotic Pattern, Major Image Phaerimm Alien, Magic-Obsessed Manipulators",
+          "name": "Conjuração",
+          "description": "O magen conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 14 para evitar): À Vontade: Globos de Luz, Menor Illusion 1/Dia cada: Padrão Hipnótico, Maior Image",
           "recharge": ""
         }
       ],
@@ -338,12 +341,13 @@
       "lore": "",
       "tags": [
         "Constructo",
-        "ND 6"
+        "ND 6",
+        "Virvos Magen"
       ]
     },
     {
       "id": "nf-phaerimm-hatchling",
-      "name": "Phaerimm Hatchling",
+      "name": "Filhote Phaerimm",
       "size": "Pequeno",
       "type": "Aberração",
       "subtype": "",
@@ -356,7 +360,7 @@
       "initiativeBonus": 1,
       "hp": 13,
       "hitDice": "3d6 + 3",
-      "speed": "10 ft., Fly 30 ft. (hover)",
+      "speed": "3 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 11,
         "dex": 12,
@@ -373,38 +377,38 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Perception +5",
+      "skills": "Percepção +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed",
-      "senses": "Truesight 60 ft.; Passive Perception 15",
-      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 30 ft.",
+      "conditionImmunities": "Enfeitiçado",
+      "senses": "Visão Verdadeira 18 m; Percepção Passiva 15",
+      "languages": "entende Comum e Dialeto Obscuro mas não fala; Telepatia 9 m",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The phaerimm has Advantage on savingthrows against spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O phaerimm tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The phaerimm makes two Stinger attacks.",
+          "name": "Ataques Múltiplos",
+          "description": "O phaerimm realiza dois ataques de Stinger.",
           "recharge": ""
         },
         {
-          "name": "Stinger",
-          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Piercingdamage.",
+          "name": "Ferrão",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 3 (1d4 + 1) de dano perfurante.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 12): At Will: Detect Thoughts, Mage Hand",
+          "name": "Conjuração",
+          "description": "O phaerimm conjura uma das seguintes magias, sem precisar de componentes de magia, usando Carisma como atributo de conjuração (CD 12 para evitar): À Vontade: Detectar Pensamentos, Mãos Mágicas",
           "recharge": ""
         }
       ],
@@ -416,13 +420,14 @@
       "lore": "",
       "tags": [
         "Aberração",
-        "ND 1/4"
+        "ND 1/4",
+        "Phaerimm Hatchling"
       ],
       "imageAsset": "fraf-phaerimm-hatchling"
     },
     {
       "id": "nf-phaerimm-scout",
-      "name": "Phaerimm Scout",
+      "name": "Batedor Phaerimm",
       "size": "Médio",
       "type": "Aberração",
       "subtype": "",
@@ -435,7 +440,7 @@
       "initiativeBonus": 3,
       "hp": 44,
       "hitDice": "8d8 + 8",
-      "speed": "10 ft., Fly 40 ft.",
+      "speed": "3 m, Voo 12 m",
       "abilities": {
         "str": 12,
         "dex": 13,
@@ -452,51 +457,51 @@
         "wis": null,
         "cha": 5
       },
-      "skills": "Perception +5",
+      "skills": "Percepção +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed",
-      "senses": "Truesight 60 ft.; Passive Perception 15",
-      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "conditionImmunities": "Enfeitiçado",
+      "senses": "Visão Verdadeira 18 m; Percepção Passiva 15",
+      "languages": "entende Comum e Dialeto Obscuro mas não fala; Telepatia 36 m",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The phaerimm has Advantage on savingthrows against spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O phaerimm tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The phaerimm makes two attacks, using Stinger orMindwarp Ray in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O phaerimm realiza dois ataques, usando Stinger ou Mindwarp Raio em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Stinger",
-          "description": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercingdamage plus 9 (2d8) Poison damage.",
+          "name": "Ferrão",
+          "description": "Jogada de Ataque Corpo a Corpo: +3, alcance 1,5 m. Acerto: 4 (1d6 + 1) de dano perfurante mais 9 (2d8) de dano de veneno.",
           "recharge": ""
         },
         {
-          "name": "Mindwarp Ray",
-          "description": "Ranged Attack Roll: +5, range 120 ft. Hit: 6 (1d6 +3) Psychic damage, and the target has the Charmed condition untilthe start of the phaerimm’s next turn.",
+          "name": "Raio Distorce-Mente",
+          "description": "Jogada de Ataque à Distância: +5, alcance 36 m. Acerto: 6 (1d6 +3) de dano psíquico, e o alvo fica com a condição Enfeitiçado até o início fazer próximo turno de phaerimm’s próximo turno.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 13): At Will: Detect Magic, Detect Thoughts, Mage Hand 1/Day: Clairvoyance",
+          "name": "Conjuração",
+          "description": "O phaerimm conjura uma das seguintes magias, sem precisar de componentes de magia, usando Carisma como atributo de conjuração (CD 13 para evitar): À Vontade: Detectar Magia, Detectar Pensamentos, Mãos Mágicas 1/Dia: Clarividência",
           "recharge": ""
         }
       ],
       "bonusActions": [],
       "reactions": [
         {
-          "name": "Uncanny Dodge",
-          "description": "Trigger: The phaerimm is hit by an attack roll. Response: The phaerimm halves the damage (round down) it takesfrom that attack.",
+          "name": "Esquiva Sobrenatural",
+          "description": "Gatilho: O phaerimm é atingido(a) por uma jogada de ataque. Resposta: O phaerimm reduz à metade (arredondado para baixo) o dano sofrido por aquele ataque.",
           "recharge": ""
         }
       ],
@@ -506,12 +511,13 @@
       "lore": "",
       "tags": [
         "Aberração",
-        "ND 2"
+        "ND 2",
+        "Phaerimm Scout"
       ]
     },
     {
       "id": "nf-phaerimm-agent",
-      "name": "Phaerimm Agent",
+      "name": "Agente Phaerimm",
       "size": "Grande",
       "type": "Aberração",
       "subtype": "",
@@ -524,7 +530,7 @@
       "initiativeBonus": 4,
       "hp": 123,
       "hitDice": "19d10 + 19",
-      "speed": "10 ft., Fly 40 ft. (hover)",
+      "speed": "3 m, Voo 12 m (pairar)",
       "abilities": {
         "str": 12,
         "dex": 18,
@@ -541,58 +547,58 @@
         "wis": 6,
         "cha": 7
       },
-      "skills": "Arcana +9, Insight +6, Perception +6",
+      "skills": "Arcanismo +9, Intuição +6, Percepção +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed",
-      "senses": "Truesight 120 ft.; Passive Perception 16",
-      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "conditionImmunities": "Enfeitiçado",
+      "senses": "Visão Verdadeira 36 m; Percepção Passiva 16",
+      "languages": "entende Comum e Dialeto Obscuro mas não fala; Telepatia 36 m",
       "cr": "8",
       "xp": 3900,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The phaerimm has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O phaerimm tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The phaerimm makes three attacks, using Dread Stingeror Mindwarp Ray in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O phaerimm realiza três ataques, usando Dread Stinger ou Mindwarp Raio em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Dread Stinger",
-          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4)Piercing damage plus 13 (2d12) Poison damage.",
+          "name": "Ferrão Aterrorizante",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 7 (1d6 + 4) de dano perfurante mais 13 (2d12) de dano de veneno.",
           "recharge": ""
         },
         {
-          "name": "Mindwarp Ray",
-          "description": "Ranged Attack Roll: +7, range 120 ft. Hit: 13 (2d8 + 4)Psychic damage, and the target has the Charmed condition until thestart of the phaerimm’s next turn.",
+          "name": "Raio Distorce-Mente",
+          "description": "Jogada de Ataque à Distância: +7, alcance 36 m. Acerto: 13 (2d8 + 4) de dano psíquico, e o alvo fica com a condição Enfeitiçado até thestart de phaerimm’s próximo turno.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15): At Will: Detect Magic, Detect Thoughts, Mage Hand 1/Day Each: Clairvoyance, Major Image, Synaptic Static",
+          "name": "Conjuração",
+          "description": "O phaerimm conjura uma das seguintes magias, sem precisar de componentes de magia, usando Carisma como atributo de conjuração (CD 15 para evitar): À Vontade: Detectar Magia, Detectar Pensamentos, Mãos Mágicas 1/Dia cada: Clarividência, Maior Image, Estática Sináptica",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Teleport",
-          "description": "The phaerimm teleports up to 30 feet to an unoccupiedspace it can see.",
+          "name": "Teleporte",
+          "description": "O phaerimm se teleporta até 9 m para um espaço desocupado que possa ver.",
           "recharge": ""
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The phaerimm casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability asSpellcasting.",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O phaerimm conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
@@ -601,13 +607,14 @@
       "lore": "",
       "tags": [
         "Aberração",
-        "ND 8"
+        "ND 8",
+        "Phaerimm Agent"
       ],
       "imageAsset": "fraf-phaerimm-agent"
     },
     {
       "id": "nf-phaerimm-elder",
-      "name": "Phaerimm Elder",
+      "name": "Ancião Phaerimm",
       "size": "Enorme",
       "type": "Aberração",
       "subtype": "",
@@ -620,7 +627,7 @@
       "initiativeBonus": 8,
       "hp": 218,
       "hitDice": "23d12 + 69",
-      "speed": "30 ft., Fly 60 ft. (hover)",
+      "speed": "9 m, Voo 18 m (pairar)",
       "abilities": {
         "str": 18,
         "dex": 16,
@@ -637,63 +644,63 @@
         "wis": 8,
         "cha": 9
       },
-      "skills": "Arcana +13, Insight +8, Perception +8",
+      "skills": "Arcanismo +13, Intuição +8, Percepção +8",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Charmed, Frightened",
-      "senses": "Truesight 120 ft.; Passive Perception 18",
-      "languages": "Understands Common and Deep Speech but can’tspeak; telepathy 120 ft.",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
+      "senses": "Visão Verdadeira 36 m; Percepção Passiva 18",
+      "languages": "entende Comum e Dialeto Obscuro mas não fala; Telepatia 36 m",
       "cr": "14",
       "xp": 11500,
       "lairXp": null,
       "proficiencyBonus": 5,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The phaerimm has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O phaerimm tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The phaerimm makes three Mind Lash attacks. It can replace one attack with either (A) a Vicious Stinger attack or (B) a use ofSpellcasting to cast Command (level 3 version).",
+          "name": "Ataques Múltiplos",
+          "description": "O phaerimm realiza três ataques de Mente Lash. Ele pode substituir um ataque por seja (A) a Vicious Stinger ataque ou (B) a use ofSpellcasting para conjurar Comando (versão de 3º círculo).",
           "recharge": ""
         },
         {
-          "name": "Mind Lash",
-          "description": "Melee or Ranged Attack Roll: +9, reach 10 ft. or range 120ft. Hit: 32 (6d8 + 4) Psychic damage.",
+          "name": "Chicote Mental",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +9, alcance 3 m ou alcance 36 m. Acerto: 32 (6d8 + 4) de dano psíquico.",
           "recharge": ""
         },
         {
-          "name": "Vicious Stinger",
-          "description": "Melee Attack Roll: +9, reach 5 ft. Hit: 11 (2d6 + 4)Piercing damage plus 26 (4d12) Poison damage, and the target’sSpeed is reduced to 0 feet until the start of the phaerimm’s next turn.",
+          "name": "Ferrão Cruel",
+          "description": "Jogada de Ataque Corpo a Corpo: +9, alcance 1,5 m. Acerto: 11 (2d6 + 4) de dano perfurante mais 26 (4d12) de dano de veneno, e o alvo’então Deslocamento é reduzido para 0 m até o início do próximo turno dele.",
           "recharge": ""
         },
         {
-          "name": "Siphon Magic",
-          "description": "The phaerimm focuses on a magicitem it can see within 10 feet. When it does, the phaerimm drains themagic item of any charges. Regardless of whether charges aredrained, the phaerimm can cast Clairvoyance, Geas, Major Image, and Mirage Arcane one additional time that day.",
-          "recharge": "Recharge 5-6"
+          "name": "Sifão de Magia",
+          "description": "O phaerimm concentra-se em um item mágico que possa ver a até 3 m. Quando ele faz, o phaerimm drena o item mágico de quaisquer cargas. Independentemente de charges aredrained, o phaerimm pode conjurar Clarividência, Missão, Maior Image, e Miragem Arcana uma vez adicional naquele dia.",
+          "recharge": "Recarga 5-6"
         },
         {
-          "name": "Spellcasting",
-          "description": "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 17): At Will: Command (level 3 version), Detect Magic, Detect Thoughts, Mage Hand 1/Day Each: Clairvoyance, Geas, Major Image, Mirage Arcane",
+          "name": "Conjuração",
+          "description": "O phaerimm conjura uma das seguintes magias, sem precisar de componentes de magia, usando Carisma como atributo de conjuração (CD 17 para evitar): À Vontade: Comando (versão de 3º círculo), Detectar Magia, Detectar Pensamentos, Mãos Mágicas 1/Dia cada: Clarividência, Missão, Maior Image, Miragem Arcana",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Teleport",
-          "description": "The phaerimm teleports up to 30 feet to an unoccupiedspace it can see.",
+          "name": "Teleporte",
+          "description": "O phaerimm se teleporta até 9 m para um espaço desocupado que possa ver.",
           "recharge": ""
         }
       ],
       "reactions": [
         {
-          "name": "Protective Magic",
-          "description": "The phaerimm casts Counterspell or Shield in response to the spell’s trigger, using the same spellcasting ability asSpellcasting. Credits Lead Designer: Amanda Hamon Designers: Ron Lundeen, David Somerville Rules Developer: Makenzie De Armas Editors: Adrian Ng Di Spaltro (lead), Ayla Bondora, AmandaFrechin, Sadie Lowry, James Wyatt Art Director: Josh Herman Graphic Designers: Trystan Falcone (lead), Matt Cole Cover Illustrator: Olivier Bernard Interior Illustrators: Luca Bancone, Adam Cook, Álvaro CalvoEscudero, Julian Kok, Alejandro Pacheco, Samuel Perin, JohnTedrick, Zuzanna Wuzyk Cartographer: Mike Schley Consultants: Sameer Joseph, Alyssa Visscher Producers: Rob Hawkey (lead), Dan Tovar (lead), Bill Benham, Siera Bruggeman, Vanessa Hoskins DUNGEONS & DRAGONS, D&D, Wizards of the Coast, thedragon ampersand, Forgotten Realms, Player’s Handbook, Monster Manual, Dungeon Master’s Guide, all other Wizards ofthe Coast product names, and their respective logos are trademarks of Wizards of the Coast in the USA andother countries. All characters and their distinctive likenessesare property of Wizards of the Coast. This material is protected under the copyright laws of the United States of America.Any reproduction or unauthorized use of the material or artwork contained herein is prohibited without the express written permission of Wizards of the Coast. ©2025 Wizards of the Coast LLC, PO Box 707, Renton, WA98057-0707, USA. Manufactured by: Hasbro SA, Rue Emile-Boéchat 31, 2800 Delémont. CH. 50 CREDITS",
-          "recharge": "3/Day"
+          "name": "Magia Protetora",
+          "description": "O phaerimm conjura Contramágica ou Escudo Arcano em resposta ao gatilho da magia, usando o mesmo atributo de conjuração de Conjuração.",
+          "recharge": "3/Dia"
         }
       ],
       "legendaryUses": 0,
@@ -702,7 +709,8 @@
       "lore": "",
       "tags": [
         "Aberração",
-        "ND 14"
+        "ND 14",
+        "Phaerimm Elder"
       ]
     }
   ]

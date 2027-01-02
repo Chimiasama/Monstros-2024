@@ -5,7 +5,7 @@
   "monsters": [
     {
       "id": "lfl-lorwyn-giant",
-      "name": "Lorwyn Giant",
+      "name": "Gigante de Lorwyn",
       "size": "Enorme",
       "type": "Gigante",
       "subtype": "",
@@ -18,7 +18,7 @@
       "initiativeBonus": 1,
       "hp": 115,
       "hitDice": "11d12 + 44",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 21,
         "dex": 13,
@@ -40,8 +40,8 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 10",
-      "languages": "Common, Giant",
+      "senses": "Percepção Passiva 10",
+      "languages": "Comum, Gigante",
       "cr": "6",
       "xp": 2300,
       "lairXp": null,
@@ -49,26 +49,26 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The giant makes two attacks, using Stone Sword orBoulder in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O gigante realiza dois ataques, usando Pedra Sword orBoulder em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Stone Sword",
-          "description": "Melee Attack Roll: +8, reach 15 ft. Hit: 21 (3d10 + 5)Slashing damage.",
+          "name": "Espada de Pedra",
+          "description": "Jogada de Ataque Corpo a Corpo: +8, alcance 4,5 m. Acerto: 21 (3d10 + 5) de dano cortante.",
           "recharge": ""
         },
         {
-          "name": "Boulder",
-          "description": "Ranged Attack Roll: +8, range 60/240 ft. Hit: 14 (2d8 + 5)Bludgeoning damage. If the target is a Large or smaller creature, ithas the Prone condition.",
+          "name": "Rocha",
+          "description": "Jogada de Ataque à Distância: +8, alcance 18/72 m. Acerto: 14 (2d8 + 5) de dano contundente. Se o alvo é a Grande ou criatura menor, ithas o Caído condição.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Name Sleep",
-          "description": "The giant falls into a deep, restorative slumber. The giant gains 20 Temporary Hit Points and has theUnconscious condition until it takes damage or the end of its nextturn. The giant has Advantage on ability checks and saving throwsfor 1 minute.",
-          "recharge": "Recharge 5-6"
+          "name": "Sono do Nome",
+          "description": "O gigante cai para a profundo, restorative slumber. O gigante ganha 20 Pontos de Vida Temporários e tem theUnconscious condição até ele sofre dano ou o fim de seu nextturn. O gigante tem Vantagem em teste de atributos e salvaguardas por 1 minuto.",
+          "recharge": "Recarga 5-6"
         }
       ],
       "reactions": [],
@@ -78,12 +78,13 @@
       "lore": "",
       "tags": [
         "Gigante",
-        "ND 6"
+        "ND 6",
+        "Lorwyn Giant"
       ]
     },
     {
       "id": "lfl-shadowmoor-giant",
-      "name": "Shadowmoor Giant",
+      "name": "Gigante de Shadowmoor",
       "size": "Enorme",
       "type": "Gigante",
       "subtype": "",
@@ -96,7 +97,7 @@
       "initiativeBonus": 2,
       "hp": 172,
       "hitDice": "15d12 + 75",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 22,
         "dex": 14,
@@ -118,8 +119,8 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 120 ft.; Passive Perception 14",
-      "languages": "Giant",
+      "senses": "Visão no Escuro 36 m; Percepção Passiva 14",
+      "languages": "Gigante",
       "cr": "8",
       "xp": 3900,
       "lairXp": null,
@@ -127,24 +128,24 @@
       "traits": [],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The giant makes three attacks, using Tree Club orBoulder in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O gigante realiza três ataques, usando Tree Club orBoulder em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Tree Club",
-          "description": "Melee Attack Roll: +9, reach 15 ft. Hit: 17 (2d10 + 6)Bludgeoning damage.",
+          "name": "Clava de Árvore",
+          "description": "Jogada de Ataque Corpo a Corpo: +9, alcance 4,5 m. Acerto: 17 (2d10 + 6) de dano contundente.",
           "recharge": ""
         },
         {
-          "name": "Boulder",
-          "description": "Ranged Attack Roll: +9, range 60/240 ft. Hit: 13 (2d6 + 6)Bludgeoning damage. If the target is a Large or smaller creature, ithas the Prone condition.",
+          "name": "Rocha",
+          "description": "Jogada de Ataque à Distância: +9, alcance 18/72 m. Acerto: 13 (2d6 + 6) de dano contundente. Se o alvo é a Grande ou criatura menor, ithas o Caído condição.",
           "recharge": ""
         },
         {
-          "name": "Wild Magic Cataclysm",
-          "description": "Dexterity Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on apoint within 120 feet. Failure: 28 (8d6) damage (roll 1d4 to determine damage type: 1—Acid; 2—Fire; 3— Lightning; 4—Thunder). Success: Half damage. Incarnations of Nature Primal Manifestations of Nature",
-          "recharge": "Recharge 5-6"
+          "name": "Cataclismo de Magia Selvagem",
+          "description": "Salvaguarda de Destreza CD 15, cada criatura em uma Esfera de 6 m de raio centered em apoint a até 36 m. Falha: 28 (8d6) de dano (jogada 1d4 para determine dano type: 1—ácido; 2—ígneo; 3— elétrico; 4—trovejante). Sucesso: Metade fazer dano. Incarnations de Nature Primal Manifestations de Nature",
+          "recharge": "Recarga 5-6"
         }
       ],
       "bonusActions": [],
@@ -155,12 +156,13 @@
       "lore": "",
       "tags": [
         "Gigante",
-        "ND 8"
+        "ND 8",
+        "Shadowmoor Giant"
       ]
     },
     {
       "id": "lfl-incarnation-of-transience",
-      "name": "Incarnation of Transience",
+      "name": "Encarnação da Transiência",
       "size": "Enorme",
       "type": "Fada",
       "subtype": "",
@@ -173,7 +175,7 @@
       "initiativeBonus": 8,
       "hp": 142,
       "hitDice": "15d12 + 45",
-      "speed": "40 ft., Swim 40 ft.",
+      "speed": "12 m, Natação 12 m",
       "abilities": {
         "str": 21,
         "dex": 20,
@@ -194,9 +196,9 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Grappled, Paralyzed, Petrified, Prone, Restrained",
-      "senses": "Darkvision 60 ft.; Passive Perception 12",
-      "languages": "Sylvan; telepathy 120 ft.",
+      "conditionImmunities": "Agarrado, Paralisado, Petrificado, Caído, Contido",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 12",
+      "languages": "Silvestre; Telepatia 36 m",
       "cr": "7",
       "xp": 2900,
       "lairXp": null,
@@ -204,41 +206,41 @@
       "traits": [
         {
           "name": "Ephemeral Movement",
-          "description": "The incarnation can move through other creatures and objects as if they were Difficult Terrain, and its movementdoesn’t provoke Opportunity Attacks. It takes 5 (1d10) Force damageif it ends its turn inside an object.",
+          "description": "O incarnation pode se mover através de outras criaturas e objetos como se fossem Terreno Difícil, e seu movementnão provoke Ataque de Oportunidade. Ele sofre 5 (1d10) Energia damageif ele termina seu turno dentro an objeto.",
           "recharge": ""
         },
         {
-          "name": "Magic Resistance",
-          "description": "The incarnation has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O incarnation tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The incarnation makes three attacks, using Bite orMiasmic Globule in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O incarnation realiza três ataques, usando Mordida orMiasmic Globule em qualquer combinação.",
           "recharge": ""
         },
         {
-          "name": "Bite",
-          "description": "Melee Attack Roll: +8, reach 5 ft. Hit: 14 (2d8 + 5) Piercingdamage.",
+          "name": "Mordida",
+          "description": "Jogada de Ataque Corpo a Corpo: +8, alcance 1,5 m. Acerto: 14 (2d8 + 5) de dano perfurante.",
           "recharge": ""
         },
         {
           "name": "Miasmic Globule",
-          "description": "Ranged Attack Roll: +8, range 60/120 ft. Hit: 15 (6d4) Acid damage, and the target’s Speed is reduced by 10 feet untilthe end of the incarnation’s next turn.",
+          "description": "Jogada de Ataque à Distância: +8, alcance 18/36 m. Acerto: 15 (6d4) de dano ácido, e o alvo’s Deslocamento é reduzido por 3 m até o final de incarnation’s próximo turno.",
           "recharge": ""
         },
         {
           "name": "Spectral Stampede",
-          "description": "The incarnation moves up to 80 feet in a straightline. Each creature whose space the incarnation enters is targetedonce by the following eff ect. Dexterity Saving Throw: DC 16. Failure: 18 (4d8) Force damage. If the target is the incarnation’s size or smaller, it has the Prone condition. Success: Half damage only.",
+          "description": "O incarnation se mover até 24 m em uma straightline. Cada criatura cujo espaço o incarnation entra é targetedonce por o seguintes efeito. Salvaguarda de Destreza CD 16. Falha: 18 (4d8) de dano de energia. Se o alvo é o incarnation’s tamanho ou smaller, ele fica com a condição Caído. Sucesso: Metade fazer dano apenas.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Shape-Shift",
-          "description": "The incarnation changes its size to Medium, Large, orHuge.",
+          "name": "Mudança de Forma",
+          "description": "O incarnation changes seu tamanho para Médio, Grande, orHuge.",
           "recharge": ""
         }
       ],
@@ -249,12 +251,13 @@
       "lore": "",
       "tags": [
         "Fada",
-        "ND 7"
+        "ND 7",
+        "Incarnation of Transience"
       ]
     },
     {
       "id": "lfl-incarnation-of-vibrance",
-      "name": "Incarnation of Vibrance",
+      "name": "Encarnação da Vibrância",
       "size": "Enorme",
       "type": "Fada",
       "subtype": "",
@@ -267,7 +270,7 @@
       "initiativeBonus": 7,
       "hp": 230,
       "hitDice": "20d12 + 100",
-      "speed": "40 ft.",
+      "speed": "12 m",
       "abilities": {
         "str": 20,
         "dex": 17,
@@ -286,53 +289,53 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Radiant",
+      "resistances": "Radiante",
       "damageImmunities": "",
-      "conditionImmunities": "Blinded, Charmed, Deafened, Frightened",
-      "senses": "Darkvision 60 ft.; Passive Perception 13",
-      "languages": "Sylvan; telepathy 120 ft.",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
+      "languages": "Silvestre; Telepatia 36 m",
       "cr": "10",
       "xp": 5900,
       "lairXp": null,
       "proficiencyBonus": 4,
       "traits": [
         {
-          "name": "Magic Resistance",
-          "description": "The incarnation has Advantage on saving throwsagainst spells and other magical eff ects.",
+          "name": "Resistência à Magia",
+          "description": "O incarnation tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The incarnation makes two Vine attacks and usesRadiant Blast. It can replace one vine attack with a use of Spellcastingto cast Blindness/Deafness if available.",
+          "name": "Ataques Múltiplos",
+          "description": "O incarnation realiza dois ataques de Vine ataques e usesRadiant Rajada. Ele pode replace um vine ataque com um uso de Spellcastingpara conjurar Cegueira/Surdez se disponível.",
           "recharge": ""
         },
         {
-          "name": "Vine",
-          "description": "Melee Attack Roll: +9, reach 20 ft. Hit: 18 (3d8 + 5) Bludgeoningdamage. If the target is the incarnation’s size or smaller, it has theGrappled condition (escape DC 15) from one of two vines.",
+          "name": "Vinha",
+          "description": "Jogada de Ataque Corpo a Corpo: +9, alcance 6 m. Acerto: 18 (3d8 + 5) de dano contundente. Se o alvo é o incarnation’s tamanho ou smaller, ele tem theGrappled condição (CD 15 para escapar) de um de dois vines.",
           "recharge": ""
         },
         {
-          "name": "Radiant Blast",
-          "description": "Constitution Saving Throw: DC 17, each creature ofthe incarnation’s choice in a 20-foot Emanation originating from the incarnation. Failure: The creature takes 14 (2d8 + 5) Radiant damage. Success: Half damage.",
+          "name": "Rajada Radiante",
+          "description": "Salvaguarda de Constituição CD 17, cada criatura ofthe incarnation à sua escolha em uma Emanação de 6 m originando-se de incarnation. Falha: A criatura sofre 14 (2d8 + 5) de dano radiante. Sucesso: Metade fazer dano.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcastingability: At Will: Daylight, Druidcraft, Plant Growth 1/Day: Blindness/Deafness",
+          "name": "Conjuração",
+          "description": "O incarnation conjura uma das seguintes magias, sem precisar de componentes de magia, usando Carisma como atributo de conjuração: À Vontade: Luz fazer Dia, Druidismo, Planta Growth 1/Dia: Cegueira/Surdez",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Shape-Shift",
-          "description": "The incarnation changes its size to Medium, Large, orHuge.",
+          "name": "Mudança de Forma",
+          "description": "O incarnation changes seu tamanho para Médio, Grande, orHuge.",
           "recharge": ""
         },
         {
-          "name": "Teleport",
-          "description": "The incarnation teleports up to 60 feet to an unoccupiedspace it can see. The incarnation can’t teleport while it has a creatureGrappled. AN INCARNATION OF VIBRANCE TRAVELS AN ECLIPSED REALM ARTIST: JAKUB KASPER Merrow Shrewd People of the Deep",
+          "name": "Teleporte",
+          "description": "O incarnation se teleporta até 18 m para um espaço desocupado que possa ver. O incarnation não pode teleport enquanto ele tem a creatureGrappled. AN",
           "recharge": ""
         }
       ],
@@ -343,12 +346,13 @@
       "lore": "",
       "tags": [
         "Fada",
-        "ND 10"
+        "ND 10",
+        "Incarnation of Vibrance"
       ]
     },
     {
       "id": "lfl-merrow-haranguer",
-      "name": "Merrow Haranguer",
+      "name": "Arengador Merrow",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -361,7 +365,7 @@
       "initiativeBonus": 4,
       "hp": 90,
       "hitDice": "12d8 + 36",
-      "speed": "5 ft., Swim 40 ft.",
+      "speed": "1,5 m, Natação 12 m",
       "abilities": {
         "str": 18,
         "dex": 18,
@@ -378,43 +382,43 @@
         "wis": null,
         "cha": 7
       },
-      "skills": "Performance +7, Persuasion +7",
+      "skills": "Atuação +7, Persuasão +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Passive Perception 12",
-      "languages": "Common, Primordial (Aquan)",
+      "senses": "Percepção Passiva 12",
+      "languages": "Comum, Primordial (Aquano)",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
       "proficiencyBonus": 3,
       "traits": [
         {
-          "name": "Amphibious",
-          "description": "The merrow can breathe air and water.",
+          "name": "Anfíbio",
+          "description": "O merrow pode respirar ar e água.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The merrow makes three attacks, using Coral Scepterand Poisoned Longbow in any combination.",
+          "name": "Ataques Múltiplos",
+          "description": "O merrow realiza três ataques, usando Coral Scepterand Envenenado Longbow em qualquer combinação.",
           "recharge": ""
         },
         {
           "name": "Coral Scepter",
-          "description": "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d10 + 4)Bludgeoning damage.",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 14 (2d10 + 4) de dano contundente.",
           "recharge": ""
         },
         {
-          "name": "Poisoned Longbow",
-          "description": "Ranged Attack Roll: +7, range 150/600 ft. Hit: 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage.",
+          "name": "Arco Longo Envenenado",
+          "description": "Jogada de Ataque à Distância: +7, alcance 45/180 m. Acerto: 8 (1d8 + 4) de dano perfurante mais 7 (2d6) de dano de veneno.",
           "recharge": ""
         },
         {
           "name": "Invective",
-          "description": "Wisdom Saving Throw: DC 15, up to three creatures themerrow can see within 60 feet. Failure: 14 (4d6) Psychic damage, and the creature has Disadvantage on its next attack roll before theend of the merrow’s next turn. Success: Half damage only. ARTIST: TIFFANY TURRILL Shadowmoor Merrow Merrow in Shadowmoor are avaricious tricksters and wilycon artists. They work together to pull off elaborate heistsand amass wealth. Shadowmoor merrow employ illusionmagic and the art of doublespeak to fool land dwellers outof their treasures—and their lives.",
+          "description": "Salvaguarda de Sabedoria CD 15, até três criaturas themerrow que possa ver a até 18 m. Falha: 14 (4d6) de dano psíquico, e a criatura tem Desvantagem em seu próximo jogada de ataque antes de theend de merrow’s próximo turno. Sucesso: Metade fazer dano apenas.",
           "recharge": ""
         }
       ],
@@ -426,12 +430,13 @@
       "lore": "",
       "tags": [
         "Monstruosidade",
-        "ND 5"
+        "ND 5",
+        "Merrow Haranguer"
       ]
     },
     {
       "id": "lfl-merrow-doublespeaker",
-      "name": "Merrow Doublespeaker",
+      "name": "Orador Duplo Merrow",
       "size": "Médio",
       "type": "Monstruosidade",
       "subtype": "",
@@ -444,7 +449,7 @@
       "initiativeBonus": 3,
       "hp": 67,
       "hitDice": "9d8 + 27",
-      "speed": "20 ft., Swim 40 ft.",
+      "speed": "6 m, Natação 12 m",
       "abilities": {
         "str": 18,
         "dex": 17,
@@ -461,43 +466,43 @@
         "wis": null,
         "cha": 5
       },
-      "skills": "Deception +5, Stealth +5",
+      "skills": "Enganação +5, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 120 ft.; Passive Perception 11",
-      "languages": "Common, Primordial (Aquan)",
+      "senses": "Visão no Escuro 36 m; Percepção Passiva 11",
+      "languages": "Comum, Primordial (Aquano)",
       "cr": "4",
       "xp": 1100,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Amphibious",
-          "description": "The merrow can breathe air and water.",
+          "name": "Anfíbio",
+          "description": "O merrow pode respirar ar e água.",
           "recharge": ""
         },
         {
-          "name": "Mimicry",
-          "description": "The merrow can mimic voices and animal sounds. Acreature that hears the mimicries can tell they are imitations with asuccessful DC 15 Wisdom (Insight) check.",
+          "name": "Mimetismo",
+          "description": "O merrow pode mimic voices e animal sons. Acreature que hears o mimicries pode tell eles são imitations com um sucesso CD 15 teste de Sabedoria (Intuição).",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The merrow makes three Spined Tail attacks. It canreplace one of these attacks with a use of Spellcasting to cast Command.",
+          "name": "Ataques Múltiplos",
+          "description": "O merrow realiza três ataques de Spined Cauda. Ele canreplace um de estes ataques com um uso de Conjuração para conjurar Comando.",
           "recharge": ""
         },
         {
-          "name": "Spined Tail",
-          "description": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range20/60 ft. Hit: 14 (3d6 + 4) Piercing damage.",
+          "name": "Cauda Espinhosa",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +6, alcance 1,5 m ou range20/18 m Acerto: 14 (3d6 + 4) de dano perfurante.",
           "recharge": ""
         },
         {
-          "name": "Spellcasting",
-          "description": "The merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13): At Will: Command, Mage Hand, Minor Illusion Noggles Donkey-Like Lovers of Chaos",
+          "name": "Conjuração",
+          "description": "O merrow conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 13 para evitar): À Vontade: Comando, Mãos Mágicas, Menor Illusion Noggles Donkey-Like Lovers de Chaos",
           "recharge": ""
         }
       ],
@@ -509,12 +514,13 @@
       "lore": "",
       "tags": [
         "Monstruosidade",
-        "ND 4"
+        "ND 4",
+        "Merrow Doublespeaker"
       ]
     },
     {
       "id": "lfl-noggle-ransacker",
-      "name": "Noggle Ransacker",
+      "name": "Pilhador Noggle",
       "size": "Pequeno",
       "type": "Fada",
       "subtype": "",
@@ -527,7 +533,7 @@
       "initiativeBonus": 2,
       "hp": 13,
       "hitDice": "3d6 + 3",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 14,
         "dex": 15,
@@ -544,35 +550,35 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Stealth +4",
+      "skills": "Furtividade +4",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft.; Passive Perception 10",
-      "languages": "Common, Sylvan",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
+      "languages": "Comum, Silvestre",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Siege Monster",
-          "description": "The noggle deals double damage to objects andstructures.",
+          "name": "Monstro de Cerco",
+          "description": "O noggle causa dobro dano para objetos andstructures.",
           "recharge": ""
         }
       ],
       "actions": [
         {
-          "name": "Sabotaging Swipe",
-          "description": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 +2) Slashing damage. If the target is wearing armor, it is subjected tothe following eff ect. Dexterity Saving Throw: DC 12. Failure: The armor takes a -1 penalty to the AC it off ers. The target can take anaction to remove the penalty from its armor.",
+          "name": "Golpe Sabotador",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: 6 (1d8 +2) de dano cortante. Se o alvo é vestindo armadura, estiver submetido tothe seguintes efeito. Salvaguarda de Destreza CD 12. Falha: O armadura sofre a -1 penalidade para o CA ele fora ers. O alvo pode realizar anaction para remove o penalidade de seu armadura.",
           "recharge": ""
         }
       ],
       "bonusActions": [
         {
-          "name": "Nimble Escape",
-          "description": "The noggle takes the Disengage or Hide action. ARTIST: DAREN BADER",
+          "name": "Fuga Ágil",
+          "description": "O noggle executa a ação Desengajar ou Esconder-se.",
           "recharge": ""
         }
       ],
@@ -583,12 +589,13 @@
       "lore": "",
       "tags": [
         "Fada",
-        "ND 1/4"
+        "ND 1/4",
+        "Noggle Ransacker"
       ]
     },
     {
       "id": "lfl-noggle-wild-mage",
-      "name": "Noggle Wild Mage",
+      "name": "Mago Selvagem Noggle",
       "size": "Pequeno",
       "type": "Fada",
       "subtype": "",
@@ -601,7 +608,7 @@
       "initiativeBonus": 3,
       "hp": 22,
       "hitDice": "4d6 + 8",
-      "speed": "30 ft.",
+      "speed": "9 m",
       "abilities": {
         "str": 11,
         "dex": 16,
@@ -623,30 +630,30 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Darkvision 60 ft.; Passive Perception 11",
-      "languages": "Common, Sylvan",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
+      "languages": "Comum, Silvestre",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Bloodied Wild Magic",
-          "description": "While Bloodied, the noggle has a Fly Speed of 30 feet, and whenever it deals damage, it can choose for that damage to be Force damage instead."
+          "name": "Magia Selvagem Ensanguentada",
+          "description": "Enquanto Ensanguentado, o noggle tem a Voo Deslocamento de 9 m, e sempre que ele causa dano, pode escolher por que dano para ser dano de energia em vez disso."
         }
       ],
       "actions": [
         {
-          "name": "Multiattack",
-          "description": "The noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination."
+          "name": "Ataques Múltiplos",
+          "description": "O noggle realiza dois ataques, usando Noggling Stick ou Befuddling Raio em qualquer combinação."
         },
         {
-          "name": "Noggling Stick",
-          "description": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
+          "name": "Bastão Noggle",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 5 (1d4 + 3) de dano contundente mais 2 (1d4) de dano psíquico."
         },
         {
-          "name": "Befuddling Ray",
-          "description": "Ranged Attack Roll: +5, range 60 ft. Hit: 6 (1d6 + 3) Psychic damage, and the target must subtract 1d4 from the next saving throw it makes before the end of the noggle's next turn."
+          "name": "Raio de Befuddling",
+          "description": "Jogada de Ataque à Distância: +5, alcance 18 m. Acerto: 6 (1d6 + 3) de dano psíquico, e o alvo deve subtract 1d4 do próximo Salvaguarda ele realiza antes do fim de noggle's próximo turno."
         }
       ],
       "bonusActions": [],
@@ -657,7 +664,8 @@
       "lore": "Criatura sem ND fixo.",
       "tags": [
         "Fada",
-        "ND 0"
+        "ND 0",
+        "Noggle Wild Mage"
       ]
     }
   ]
