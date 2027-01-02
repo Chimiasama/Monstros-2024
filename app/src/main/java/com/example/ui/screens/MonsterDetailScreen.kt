@@ -37,6 +37,7 @@ import androidx.compose.material.icons.outlined.MoreVert
 import androidx.compose.material.icons.outlined.PictureAsPdf
 import androidx.compose.material.icons.outlined.RestartAlt
 import androidx.compose.material.icons.outlined.Share
+import androidx.compose.material.icons.outlined.Shield
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DropdownMenu
@@ -101,6 +102,7 @@ fun MonsterDetailScreen(
     onCopyJson: (Monster) -> Unit,
     onExportJsonFile: (Monster) -> Unit,
     onExportPdf: (Monster) -> Unit,
+    onAddToEncounter: (Monster) -> Unit = {},
     showPlayerArtName: Boolean,
     onShowPlayerArtNameChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier
@@ -166,6 +168,15 @@ fun MonsterDetailScreen(
                                 expanded = showMenu,
                                 onDismissRequest = { showMenu = false }
                             ) {
+                                DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.action_add_to_encounter)) },
+                                    leadingIcon = { Icon(Icons.Outlined.Shield, null) },
+                                    onClick = {
+                                        showMenu = false
+                                        onAddToEncounter(monster)
+                                    },
+                                    modifier = Modifier.testTag("detail_add_to_encounter_item")
+                                )
                                 DropdownMenuItem(
                                     text = { Text(stringResource(R.string.action_export_pdf)) },
                                     leadingIcon = { Icon(Icons.Outlined.PictureAsPdf, null) },

@@ -19,9 +19,11 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.DataObject
+import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.outlined.AutoStories
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material.icons.outlined.DataObject
+import androidx.compose.material.icons.outlined.Shield
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -56,10 +58,13 @@ import com.example.R
 import com.example.data.model.Dnd55Rules
 import com.example.data.model.Monster
 import com.example.ui.components.ThemePickerSheet
+import com.example.ui.export.EncounterPdfContext
 import com.example.ui.export.PdfExportRequest
 import com.example.ui.export.PdfExportRunner
 import com.example.ui.export.PdfExportSheet
 import com.example.ui.screens.BestiaryListScreen
+import com.example.ui.screens.CombatTrackerScreen
+import com.example.ui.screens.EncountersScreen
 import com.example.ui.screens.FavoritesScreen
 import com.example.ui.screens.GalleryScreen
 import com.example.ui.screens.LibraryJsonScreen
@@ -68,11 +73,14 @@ import com.example.ui.screens.MonsterEditorScreen
 import com.example.ui.theme.BestiaryTheme
 import com.example.ui.theme.ThemeBackdrop
 import com.example.ui.viewmodel.BestiaryViewModel
+import com.example.ui.viewmodel.EncounterViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 const val ROUTE_BESTIARY = "bestiary"
+const val ROUTE_ENCOUNTERS = "encounters"
+const val ROUTE_COMBAT = "combat"
 const val ROUTE_FAVORITES = "favorites"
 const val ROUTE_LIBRARY = "library"
 const val ROUTE_GALLERY = "gallery"
@@ -96,6 +104,13 @@ private val TopDestinations = listOf(
         testTag = "nav_bestiary"
     ),
     TopDestination(
+        route = ROUTE_ENCOUNTERS,
+        labelRes = R.string.nav_encounters,
+        selectedIcon = Icons.Filled.Shield,
+        unselectedIcon = Icons.Outlined.Shield,
+        testTag = "nav_encounters"
+    ),
+    TopDestination(
         route = ROUTE_FAVORITES,
         labelRes = R.string.nav_favorites,
         selectedIcon = Icons.Filled.Bookmark,
@@ -111,8 +126,18 @@ private val TopDestinations = listOf(
     )
 )
 
+private data class PdfDialogTarget(
+    val title: String,
+    val baseName: String,
+    val monsters: List<Monster>,
+    val encounterContext: EncounterPdfContext? = null
+)
+
 @Composable
-fun BestiaryApp(viewModel: BestiaryViewModel) {
+fun BestiaryApp(
+    viewModel: BestiaryViewModel,
+    encounterViewModel: EncounterViewModel
+) {
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
     val themePalette by viewModel.themePalette.collectAsStateWithLifecycle()
     val pdfThemeId by viewModel.pdfThemeId.collectAsStateWithLifecycle()
@@ -129,6 +154,11 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
     val bundledFiles by viewModel.bundledFiles.collectAsStateWithLifecycle()
     val isBusy by viewModel.isBusy.collectAsStateWithLifecycle()
 
+    val encounterDraft by encounterViewModel.draft.collectAsStateWithLifecycle()
+    val savedEncounters by encounterViewModel.savedEncounters.collectAsStateWithLifecycle()
+    val generatorFilters by encounterViewModel.generatorFilters.collectAsStateWithLifecycle()
+    val combatState by encounterViewModel.combatState.collectAsStateWithLifecycle()
+
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -139,7 +169,7 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
     var pendingExportJson by remember { mutableStateOf<String?>(null) }
     var pendingPdfRequest by remember { mutableStateOf<PdfExportRequest?>(null) }
     var showThemePicker by remember { mutableStateOf(false) }
-    var pdfDialogTarget by remember { mutableStateOf<Triple<String, String, List<Monster>>?>(null) }
+    var pdfDialogTarget by remember { mutableStateOf<PdfDialogTarget?>(null) }
 
     val importFileLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
@@ -218,7 +248,18 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
         }
     }
 
-    val showTopLevelNav = currentRoute in setOf(ROUTE_BESTIARY, ROUTE_FAVORITES, ROUTE_LIBRARY)
+    LaunchedEffect(encounterViewModel) {
+        encounterViewModel.messages.collect { message ->
+            snackbarHostState.showSnackbar(message)
+        }
+    }
+
+    val showTopLevelNav = currentRoute in setOf(
+        ROUTE_BESTIARY,
+        ROUTE_ENCOUNTERS,
+        ROUTE_FAVORITES,
+        ROUTE_LIBRARY
+    )
 
     fun navigateTop(route: String) {
         navController.navigate(route) {
@@ -317,6 +358,84 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                             )
                         }
 
+                        composable(ROUTE_ENCOUNTERS) {
+                            EncountersScreen(
+                                allMonsters = allMonsters,
+                                availableSources = availableSources,
+                                draft = encounterDraft,
+                                savedEncounters = savedEncounters,
+                                generatorFilters = generatorFilters,
+                                isCombatActive = combatState.isActive,
+                                onSetTitle = encounterViewModel::setTitle,
+                                onSetNotes = encounterViewModel::setNotes,
+                                onSetInLair = encounterViewModel::setInLair,
+                                onSetUniformParty = encounterViewModel::setUniformParty,
+                                onToggleMixedParty = encounterViewModel::toggleMixedParty,
+                                onAddPartyMember = encounterViewModel::addPartyMember,
+                                onRemovePartyMember = encounterViewModel::removePartyMember,
+                                onSetPartyMemberLevel = encounterViewModel::setPartyMemberLevel,
+                                onAddMonster = encounterViewModel::addMonster,
+                                onUpdateQuantity = encounterViewModel::updateQuantity,
+                                onToggleLock = encounterViewModel::toggleLock,
+                                onRemoveMonster = encounterViewModel::removeMonster,
+                                onClearDraft = encounterViewModel::clearDraft,
+                                onSaveEncounter = encounterViewModel::saveCurrentEncounter,
+                                onLoadEncounter = encounterViewModel::loadEncounter,
+                                onDuplicateEncounter = encounterViewModel::duplicateEncounter,
+                                onDeleteEncounter = encounterViewModel::deleteEncounter,
+                                onTargetDifficulty = encounterViewModel::setTargetDifficulty,
+                                onFormat = encounterViewModel::setFormat,
+                                onTypeFilter = encounterViewModel::setTypeFilter,
+                                onSourceFilter = encounterViewModel::setSourceFilter,
+                                onHabitatFilter = encounterViewModel::setHabitatFilter,
+                                onFavoritesOnly = encounterViewModel::setFavoritesOnly,
+                                onAllowLargeHorde = encounterViewModel::setAllowLargeHorde,
+                                onGenerate = { encounterViewModel.generateEncounter(allMonsters) },
+                                onStartCombat = { saved ->
+                                    encounterViewModel.startCombat(allMonsters, saved)
+                                    if (encounterViewModel.combatState.value.isActive) {
+                                        navController.navigate(ROUTE_COMBAT)
+                                    }
+                                },
+                                onResumeCombat = {
+                                    if (combatState.isActive) {
+                                        navController.navigate(ROUTE_COMBAT)
+                                    }
+                                },
+                                onExportPdf = { title, monsters, encounterCtx ->
+                                    if (monsters.isNotEmpty()) {
+                                        pdfDialogTarget = PdfDialogTarget(
+                                            title = title,
+                                            baseName = Dnd55Rules.slugify(title),
+                                            monsters = monsters,
+                                            encounterContext = encounterCtx
+                                        )
+                                    }
+                                },
+                                onOpenMonsterDetail = { id -> navController.navigate("detail/$id") }
+                            )
+                        }
+
+                        composable(ROUTE_COMBAT) {
+                            CombatTrackerScreen(
+                                state = combatState,
+                                onBack = { navController.popBackStack() },
+                                onNextTurn = encounterViewModel::nextTurn,
+                                onPrevTurn = encounterViewModel::prevTurn,
+                                onRerollInitiatives = encounterViewModel::rerollInitiatives,
+                                onAdjustHp = encounterViewModel::adjustCombatantHp,
+                                onSetInitiative = encounterViewModel::setCombatantInitiative,
+                                onToggleCondition = encounterViewModel::toggleCondition,
+                                onAddHero = encounterViewModel::addHeroToCombat,
+                                onRemoveCombatant = encounterViewModel::removeCombatant,
+                                onEndCombat = {
+                                    encounterViewModel.endCombat()
+                                    navController.popBackStack()
+                                },
+                                onOpenMonsterSheet = { id -> navController.navigate("detail/$id") }
+                            )
+                        }
+
                         composable(ROUTE_GALLERY) {
                             GalleryScreen(
                                 allMonsters = allMonsters,
@@ -338,10 +457,10 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                 onGoToBestiary = { navigateTop(ROUTE_BESTIARY) },
                                 onExportSessionPdf = {
                                     if (favoriteMonsters.isNotEmpty()) {
-                                        pdfDialogTarget = Triple(
-                                            "Pacote da Sessão",
-                                            "sessao_favoritos",
-                                            favoriteMonsters
+                                        pdfDialogTarget = PdfDialogTarget(
+                                            title = "Pacote da Sessão",
+                                            baseName = "sessao_favoritos",
+                                            monsters = favoriteMonsters
                                         )
                                     }
                                 }
@@ -420,11 +539,14 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
                                     exportFileLauncher.launch(fileName)
                                 },
                                 onExportPdf = { target ->
-                                    pdfDialogTarget = Triple(
-                                        target.name,
-                                        Dnd55Rules.slugify(target.name),
-                                        listOf(target)
+                                    pdfDialogTarget = PdfDialogTarget(
+                                        title = target.name,
+                                        baseName = Dnd55Rules.slugify(target.name),
+                                        monsters = listOf(target)
                                     )
+                                },
+                                onAddToEncounter = { target ->
+                                    encounterViewModel.addMonster(target)
                                 },
                                 showPlayerArtName = showPlayerArtName,
                                 onShowPlayerArtNameChange = viewModel::setShowPlayerArtName
@@ -474,13 +596,14 @@ fun BestiaryApp(viewModel: BestiaryViewModel) {
             )
         }
 
-        pdfDialogTarget?.let { (dialogTitle, baseName, targets) ->
+        pdfDialogTarget?.let { target ->
             PdfExportSheet(
-                title = dialogTitle,
-                monsters = targets,
-                suggestedBaseName = baseName,
+                title = target.title,
+                monsters = target.monsters,
+                suggestedBaseName = target.baseName,
                 activeAppPaletteId = themePalette.id,
                 savedPdfThemeId = pdfThemeId,
+                encounterContext = target.encounterContext,
                 onSavePdfThemeId = viewModel::setPdfThemeId,
                 onSaveToDevice = { req ->
                     pendingPdfRequest = req

@@ -75,14 +75,29 @@ enum class PdfExportFormat(val label: String) {
     CARD_TARO("Cartão Tarô")
 }
 
+enum class PdfContentMode(val label: String, val subtitle: String) {
+    FULL_ILLUSTRATED(
+        label = "Completo com Artes",
+        subtitle = "Fichas sequenciais bonitas, com retrato e tema"
+    ),
+    COMPACT_COMBAT(
+        label = "Simplificado (Combate)",
+        subtitle = "Sem arte, fundo branco, econômico e com PV"
+    )
+}
+
 data class PdfExportRequest(
     val monsters: List<Monster>,
     val title: String,
     val suggestedFileName: String,
     val format: PdfExportFormat,
+    val contentMode: PdfContentMode = PdfContentMode.FULL_ILLUSTRATED,
     val palette: BestiaryThemePalette,
     val includeArt: Boolean,
-    val includeLore: Boolean
+    val includeLore: Boolean,
+    val includeEncounterCover: Boolean = true,
+    val includeHpBoxes: Boolean = true,
+    val encounterContext: EncounterPdfContext? = null
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -93,6 +108,7 @@ fun PdfExportSheet(
     suggestedBaseName: String,
     activeAppPaletteId: String,
     savedPdfThemeId: String?,
+    encounterContext: EncounterPdfContext? = null,
     onSavePdfThemeId: (String?) -> Unit,
     onSaveToDevice: (PdfExportRequest) -> Unit,
     onSharePdf: (PdfExportRequest) -> Unit,
@@ -100,8 +116,11 @@ fun PdfExportSheet(
     onDismiss: () -> Unit
 ) {
     var selectedFormat by remember { mutableStateOf(PdfExportFormat.A4_SHEET) }
+    var contentMode by remember { mutableStateOf(PdfContentMode.FULL_ILLUSTRATED) }
     var includeArt by remember { mutableStateOf(true) }
     var includeLore by remember { mutableStateOf(true) }
+    var includeEncounterCover by remember { mutableStateOf(true) }
+    var includeHpBoxes by remember { mutableStateOf(true) }
     var useCustomTheme by remember(savedPdfThemeId) { mutableStateOf(savedPdfThemeId != null) }
     var customThemeId by remember(savedPdfThemeId, activeAppPaletteId) {
         mutableStateOf(savedPdfThemeId ?: activeAppPaletteId)
@@ -111,21 +130,27 @@ fun PdfExportSheet(
     val effectivePalette = remember(useCustomTheme, customThemeId, activeAppPaletteId) {
         BestiaryPalettes.findById(if (useCustomTheme) customThemeId else activeAppPaletteId)
     }
+    val isCompactA4 = selectedFormat == PdfExportFormat.A4_SHEET && contentMode == PdfContentMode.COMPACT_COMBAT
 
     fun buildRequest(): PdfExportRequest {
-        val suffix = when (selectedFormat) {
-            PdfExportFormat.A4_SHEET -> "ficha_a4"
-            PdfExportFormat.CARD_MTG -> "cartoes_mtg"
-            PdfExportFormat.CARD_TARO -> "cartoes_taro"
+        val suffix = when {
+            isCompactA4 -> "combate_simplificado"
+            selectedFormat == PdfExportFormat.A4_SHEET -> "ficha_a4"
+            selectedFormat == PdfExportFormat.CARD_MTG -> "cartoes_mtg"
+            else -> "cartoes_taro"
         }
         return PdfExportRequest(
             monsters = monsters,
             title = title,
             suggestedFileName = "${suggestedBaseName}_${suffix}.pdf",
             format = selectedFormat,
+            contentMode = contentMode,
             palette = effectivePalette,
-            includeArt = includeArt,
-            includeLore = includeLore
+            includeArt = if (isCompactA4) false else includeArt,
+            includeLore = if (isCompactA4) false else includeLore,
+            includeEncounterCover = includeEncounterCover,
+            includeHpBoxes = includeHpBoxes,
+            encounterContext = encounterContext
         )
     }
 
@@ -189,100 +214,176 @@ fun PdfExportSheet(
                 }
             }
             Text(
-                text = when (selectedFormat) {
-                    PdfExportFormat.A4_SHEET -> "Bloco completo D&D 5.5 em folha A4 com margens seguras e continuação automática."
-                    PdfExportFormat.CARD_MTG -> CardFormat.MTG.detail + " • frente e verso espelhado com marcas de corte."
-                    PdfExportFormat.CARD_TARO -> CardFormat.TARO.detail + " • frente e verso espelhado com marcas de corte."
+                text = when {
+                    isCompactA4 -> "Versão econômica para impressão: vários monstros por folha A4, sem arte, sem notas e com caixinhas de PV opcionais."
+                    selectedFormat == PdfExportFormat.A4_SHEET -> "Bloco completo D&D 5.5 em folha A4 com margens seguras e continuação automática."
+                    selectedFormat == PdfExportFormat.CARD_MTG -> CardFormat.MTG.detail + " • frente e verso espelhado com marcas de corte."
+                    else -> CardFormat.TARO.detail + " • frente e verso espelhado com marcas de corte."
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
+            if (selectedFormat == PdfExportFormat.A4_SHEET) {
+                Text("Estilo das fichas", style = MaterialTheme.typography.titleSmall)
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    PdfContentMode.entries.forEach { mode ->
+                        val selected = contentMode == mode
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLow,
+                            border = BorderStroke(
+                                width = if (selected) 1.6.dp else 1.dp,
+                                color = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant
+                            ),
+                            modifier = Modifier
+                                .weight(1f)
+                                .clip(RoundedCornerShape(12.dp))
+                                .clickable { contentMode = mode }
+                                .testTag("pdf_mode_${mode.name}")
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    text = mode.label,
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                    color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface
+                                )
+                                Spacer(modifier = Modifier.height(2.dp))
+                                Text(
+                                    text = mode.subtitle,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.85f) else MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
             HorizontalDivider()
 
-            // Independent PDF Theme selector
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Column(modifier = Modifier.weight(1f)) {
-                    Text("Tema independente para o PDF", style = MaterialTheme.typography.titleSmall)
-                    Text(
-                        text = if (useCustomTheme) "Usar tema próprio na exportação" else "Seguir o tema atual do aplicativo",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-                Switch(
-                    checked = useCustomTheme,
-                    onCheckedChange = { enabled ->
-                        useCustomTheme = enabled
-                        onSavePdfThemeId(if (enabled) customThemeId else null)
-                    }
-                )
-            }
-
-            Surface(
-                shape = RoundedCornerShape(14.dp),
-                color = MaterialTheme.colorScheme.surfaceContainerLow,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(14.dp))
-                    .clickable(enabled = useCustomTheme) { showPdfThemePicker = true }
-                    .testTag("pdf_theme_selector_card")
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .size(28.dp)
-                            .clip(CircleShape)
-                            .background(effectivePalette.light.bg)
-                            .border(2.dp, effectivePalette.light.accent, CircleShape)
-                    )
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = effectivePalette.name + if (BestiaryThemeSkinRegistry.isIllustrated(effectivePalette.id)) " • Aquarela" else "",
-                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold)
-                        )
-                        Text(
-                            text = if (useCustomTheme) "Toque para escolher entre os 18 temas" else "Acompanhando o tema do app",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                    if (useCustomTheme) {
-                        Icon(
-                            imageVector = Icons.Outlined.Palette,
-                            contentDescription = "Escolher tema do PDF",
-                            tint = MaterialTheme.colorScheme.primary
-                        )
-                    }
-                }
-            }
-
-            // Optional content toggles
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text("Incluir retrato / arte", style = MaterialTheme.typography.bodyMedium)
-                Switch(checked = includeArt, onCheckedChange = { includeArt = it })
-            }
-            if (selectedFormat == PdfExportFormat.A4_SHEET) {
+            if (isCompactA4) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text("Incluir notas e ecologia", style = MaterialTheme.typography.bodyMedium)
-                    Switch(checked = includeLore, onCheckedChange = { includeLore = it })
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text("Caixinhas de PV para anotar a lápis", style = MaterialTheme.typography.bodyMedium)
+                        Text(
+                            text = if (encounterContext != null) "Uma caixa por unidade de cada monstro" else "Um campo de PV por criatura",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Switch(
+                        checked = includeHpBoxes,
+                        onCheckedChange = { includeHpBoxes = it },
+                        modifier = Modifier.testTag("pdf_hp_boxes_switch")
+                    )
+                }
+            } else {
+                // Independent PDF Theme selector
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text("Tema independente para o PDF", style = MaterialTheme.typography.titleSmall)
+                        Text(
+                            text = if (useCustomTheme) "Usar tema próprio na exportação" else "Seguir o tema atual do aplicativo",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Switch(
+                        checked = useCustomTheme,
+                        onCheckedChange = { enabled ->
+                            useCustomTheme = enabled
+                            onSavePdfThemeId(if (enabled) customThemeId else null)
+                        }
+                    )
+                }
+
+                Surface(
+                    shape = RoundedCornerShape(14.dp),
+                    color = MaterialTheme.colorScheme.surfaceContainerLow,
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .clickable(enabled = useCustomTheme) { showPdfThemePicker = true }
+                        .testTag("pdf_theme_selector_card")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(28.dp)
+                                .clip(CircleShape)
+                                .background(effectivePalette.light.bg)
+                                .border(2.dp, effectivePalette.light.accent, CircleShape)
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = effectivePalette.name + if (BestiaryThemeSkinRegistry.isIllustrated(effectivePalette.id)) " • Aquarela" else "",
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold)
+                            )
+                            Text(
+                                text = if (useCustomTheme) "Toque para escolher entre os 18 temas" else "Acompanhando o tema do app",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        if (useCustomTheme) {
+                            Icon(
+                                imageVector = Icons.Outlined.Palette,
+                                contentDescription = "Escolher tema do PDF",
+                                tint = MaterialTheme.colorScheme.primary
+                            )
+                        }
+                    }
+                }
+
+                // Optional content toggles
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text("Incluir retrato / arte", style = MaterialTheme.typography.bodyMedium)
+                    Switch(checked = includeArt, onCheckedChange = { includeArt = it })
+                }
+                if (selectedFormat == PdfExportFormat.A4_SHEET) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text("Incluir notas e ecologia", style = MaterialTheme.typography.bodyMedium)
+                        Switch(checked = includeLore, onCheckedChange = { includeLore = it })
+                    }
+                    if (encounterContext != null) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text("Capa com resumo do encontro", style = MaterialTheme.typography.bodyMedium)
+                            Switch(
+                                checked = includeEncounterCover,
+                                onCheckedChange = { includeEncounterCover = it },
+                                modifier = Modifier.testTag("pdf_encounter_cover_switch")
+                            )
+                        }
+                    }
                 }
             }
 
@@ -360,16 +461,28 @@ object PdfExportRunner {
 
     fun writeToStream(context: Context, request: PdfExportRequest, output: java.io.OutputStream) {
         when (request.format) {
-            PdfExportFormat.A4_SHEET -> EncounterPdfGenerator.generate(
-                context = context,
-                monsters = request.monsters,
-                palette = request.palette,
-                options = EncounterPdfOptions(
-                    includeArt = request.includeArt,
-                    includeLore = request.includeLore
-                ),
-                output = output
-            )
+            PdfExportFormat.A4_SHEET -> if (request.contentMode == PdfContentMode.COMPACT_COMBAT) {
+                CompactEncounterPdfGenerator.generate(
+                    context = context,
+                    monsters = request.monsters,
+                    encounterContext = request.encounterContext,
+                    includeHpBoxes = request.includeHpBoxes,
+                    output = output
+                )
+            } else {
+                EncounterPdfGenerator.generate(
+                    context = context,
+                    monsters = request.monsters,
+                    palette = request.palette,
+                    options = EncounterPdfOptions(
+                        includeArt = request.includeArt,
+                        includeLore = request.includeLore,
+                        encounterContext = request.encounterContext,
+                        includeEncounterCover = request.includeEncounterCover
+                    ),
+                    output = output
+                )
+            }
             PdfExportFormat.CARD_MTG -> MonsterCardPdfGenerator.generate(
                 context = context,
                 monsters = request.monsters,

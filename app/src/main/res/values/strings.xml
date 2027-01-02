@@ -34,4 +34,16 @@
     <string name="gallery_filter_with_art">Só com arte</string>
     <string name="gallery_filter_all">Todos os bichos</string>
     <string name="gallery_vector_badge">Vetor</string>
+    <string name="nav_encounters">Encontros</string>
+    <string name="encounters_title">Planejador de Encontros</string>
+    <string name="combat_title">Modo Combate</string>
+    <string name="action_add_to_encounter">Adicionar ao Encontro</string>
+    <string name="action_start_combat">Iniciar Combate</string>
+    <string name="action_generate_encounter">Gerar Encontro</string>
+    <string name="action_reroll_encounter">Rerolar</string>
+    <string name="action_save_encounter">Salvar Encontro</string>
+    <string name="empty_encounter_title">Encontro vazio</string>
+    <string name="empty_encounter_hint">Adicione monstros manualmente ou gere uma sugestão pronta seguindo as regras de D&amp;D 5.5 (SRD 5.2).</string>
+    <string name="empty_saved_encounters_title">Nenhum encontro salvo</string>
+    <string name="empty_saved_encounters_hint">Salve seus encontros para reutilizar na sessão, exportar em PDF ou abrir direto no Modo Combate.</string>
 </resources>

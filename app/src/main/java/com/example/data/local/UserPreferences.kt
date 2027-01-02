@@ -24,6 +24,8 @@ class UserPreferences(private val context: Context) {
     private val pdfThemeKey = stringPreferencesKey("pdf_theme_palette_id")
     private val compactKey = booleanPreferencesKey("compact_cards")
     private val showPlayerArtNameKey = booleanPreferencesKey("show_player_art_name")
+    private val activeEncounterKey = stringPreferencesKey("active_encounter_json")
+    private val savedEncountersKey = stringPreferencesKey("saved_encounters_json")
 
     val themeMode: Flow<ThemeMode> = context.dataStore.data.map { prefs ->
         val raw = prefs[themeKey] ?: ThemeMode.SYSTEM.name
@@ -46,6 +48,14 @@ class UserPreferences(private val context: Context) {
         prefs[showPlayerArtNameKey] ?: true
     }
 
+    val activeEncounterJson: Flow<String> = context.dataStore.data.map { prefs ->
+        prefs[activeEncounterKey].orEmpty()
+    }
+
+    val savedEncountersJson: Flow<String> = context.dataStore.data.map { prefs ->
+        prefs[savedEncountersKey].orEmpty()
+    }
+
     suspend fun setThemeMode(mode: ThemeMode) {
         context.dataStore.edit { it[themeKey] = mode.name }
     }
@@ -66,6 +76,14 @@ class UserPreferences(private val context: Context) {
 
     suspend fun setShowPlayerArtName(show: Boolean) {
         context.dataStore.edit { it[showPlayerArtNameKey] = show }
+    }
+
+    suspend fun setActiveEncounterJson(json: String) {
+        context.dataStore.edit { it[activeEncounterKey] = json }
+    }
+
+    suspend fun setSavedEncountersJson(json: String) {
+        context.dataStore.edit { it[savedEncountersKey] = json }
     }
 
     companion object {

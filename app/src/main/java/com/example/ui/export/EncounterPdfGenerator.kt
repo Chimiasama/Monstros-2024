@@ -23,7 +23,9 @@ import java.io.OutputStream
 data class EncounterPdfOptions(
     val includeArt: Boolean = true,
     val includeLore: Boolean = true,
-    val useDarkPaper: Boolean = false
+    val useDarkPaper: Boolean = false,
+    val encounterContext: EncounterPdfContext? = null,
+    val includeEncounterCover: Boolean = true
 )
 
 /**
@@ -63,7 +65,23 @@ object EncounterPdfGenerator {
         val pdf = PdfDocument()
         try {
             var pageNumber = 1
-            monsters.forEachIndexed { index, monster ->
+            val ctx = options.encounterContext
+            if (ctx != null && options.includeEncounterCover) {
+                val coverWriter = PageWriter(
+                    pdf = pdf,
+                    palette = palette,
+                    colors = colors,
+                    fonts = fonts,
+                    bgBitmap = bgBitmap,
+                    monsterName = ctx.title,
+                    monsterSource = "Resumo do Encontro • SRD 5.2",
+                    pageNumber = pageNumber
+                )
+                coverWriter.drawEncounterCover(ctx, monsters)
+                pageNumber = coverWriter.finish()
+            }
+            monsters.forEach { monster ->
+                val qty = ctx?.quantityFor(monster.id) ?: 1
                 val writer = PageWriter(
                     pdf = pdf,
                     palette = palette,
@@ -74,7 +92,7 @@ object EncounterPdfGenerator {
                     monsterSource = monster.source,
                     pageNumber = pageNumber
                 )
-                writer.drawMonster(context, monster, options)
+                writer.drawMonster(context, monster, options, quantity = qty)
                 pageNumber = writer.finish()
             }
             pdf.writeTo(output)
@@ -204,7 +222,90 @@ object EncounterPdfGenerator {
             return pageNumber
         }
 
-        fun drawMonster(context: Context, monster: Monster, options: EncounterPdfOptions) {
+        fun drawEncounterCover(ctx: EncounterPdfContext, monsters: List<Monster>) {
+            val ev = ctx.evaluation
+            val titleLayout = PdfThemeAssets.makeStaticLayout(ctx.title.ifBlank { "Encontro" }, titlePaint, CONTENT_WIDTH.toInt())
+            PdfThemeAssets.drawLayout(canvas, titleLayout, MARGIN_LEFT, y)
+            y += titleLayout.height + 4f
+
+            val subText = buildString {
+                append(ctx.partySummary())
+                append("  •  SRD 5.2")
+                if (ctx.inLair) append("  •  No Covil")
+            }
+            canvas.drawText(subText, MARGIN_LEFT, y + 8f, subtitlePaint)
+            y += 16f
+            drawAccentRule(y)
+            y += 14f
+
+            // Summary strip card
+            val stripH = 48f
+            val stripRect = RectF(MARGIN_LEFT, y, MARGIN_LEFT + CONTENT_WIDTH, y + stripH)
+            canvas.drawRoundRect(stripRect, 6f, 6f, cardFillPaint)
+            canvas.drawRoundRect(stripRect, 6f, 6f, strokePaint)
+            val thirdW = CONTENT_WIDTH / 3f
+            drawCoreStatCell(MARGIN_LEFT, y, thirdW, "DIFICULDADE", ev.difficulty.label.uppercase(), "SRD 5.2 (sem mult.)")
+            drawCoreStatCell(MARGIN_LEFT + thirdW, y, thirdW, "XP TOTAL", Dnd55Rules.formatXp(ev.totalXp), "${ev.totalMonsters} ${if (ev.totalMonsters == 1) "criatura" else "criaturas"}")
+            drawCoreStatCell(MARGIN_LEFT + thirdW * 2f, y, thirdW, "ORÇAMENTO ALTO", Dnd55Rules.formatXp(ev.budget.high), "Baixa ${Dnd55Rules.formatXp(ev.budget.low)} / Mod. ${Dnd55Rules.formatXp(ev.budget.moderate)}")
+            canvas.drawLine(MARGIN_LEFT + thirdW, y + 8f, MARGIN_LEFT + thirdW, y + stripH - 8f, thinRulePaint)
+            canvas.drawLine(MARGIN_LEFT + thirdW * 2f, y + 8f, MARGIN_LEFT + thirdW * 2f, y + stripH - 8f, thinRulePaint)
+            y += stripH + 14f
+
+            if (ev.warnings.isNotEmpty()) {
+                drawSectionHeader("Alertas do Encontro")
+                ev.warnings.forEach { w ->
+                    val wLayout = PdfThemeAssets.makeStaticLayout("• ${w.message}", bodyPaint, CONTENT_WIDTH.toInt())
+                    ensureSpace(wLayout.height + 4f)
+                    PdfThemeAssets.drawLayout(canvas, wLayout, MARGIN_LEFT, y)
+                    y += wLayout.height + 4f
+                }
+                y += 8f
+            }
+
+            drawSectionHeader("Criaturas do Encontro")
+            val headerY = y
+            val rowH = 22f
+            val hdrRect = RectF(MARGIN_LEFT, headerY, MARGIN_LEFT + CONTENT_WIDTH, headerY + 18f)
+            canvas.drawRoundRect(hdrRect, 4f, 4f, altFillPaint)
+            canvas.drawText("QTD", MARGIN_LEFT + 8f, headerY + 12f, labelPaint)
+            canvas.drawText("CRIATURA", MARGIN_LEFT + 44f, headerY + 12f, labelPaint)
+            canvas.drawText("ND", MARGIN_LEFT + 250f, headerY + 12f, labelPaint)
+            canvas.drawText("CA", MARGIN_LEFT + 292f, headerY + 12f, labelPaint)
+            canvas.drawText("INIC.", MARGIN_LEFT + 328f, headerY + 12f, labelPaint)
+            canvas.drawText("PV", MARGIN_LEFT + 368f, headerY + 12f, labelPaint)
+            canvas.drawText("XP", MARGIN_LEFT + 408f, headerY + 12f, labelPaint)
+            y += 20f
+
+            monsters.forEachIndexed { idx, m ->
+                ensureSpace(rowH + 4f)
+                if (idx % 2 == 1) {
+                    canvas.drawRect(MARGIN_LEFT, y, MARGIN_LEFT + CONTENT_WIDTH, y + rowH, altFillPaint)
+                }
+                val qty = ctx.quantityFor(m.id)
+                val unitXp = if (ctx.inLair && m.lairXp != null && m.lairXp > 0) m.lairXp else if (m.xp > 0) m.xp else Dnd55Rules.xpForCr(m.cr)
+                canvas.drawText("${qty}×", MARGIN_LEFT + 8f, y + 14f, monoPaint)
+                val safeName = if (m.name.length > 29) m.name.take(28) + "…" else m.name
+                canvas.drawText(safeName, MARGIN_LEFT + 44f, y + 14f, bodyPaint)
+                canvas.drawText(m.cr, MARGIN_LEFT + 250f, y + 14f, monoPaint)
+                canvas.drawText(m.ac.toString(), MARGIN_LEFT + 292f, y + 14f, monoPaint)
+                canvas.drawText(Dnd55Rules.formatSigned(m.initiativeBonus), MARGIN_LEFT + 328f, y + 14f, monoPaint)
+                canvas.drawText(m.hp.toString(), MARGIN_LEFT + 368f, y + 14f, monoPaint)
+                canvas.drawText(Dnd55Rules.formatXp(unitXp * qty), MARGIN_LEFT + 408f, y + 14f, monoPaint)
+                canvas.drawLine(MARGIN_LEFT, y + rowH, MARGIN_LEFT + CONTENT_WIDTH, y + rowH, thinRulePaint)
+                y += rowH
+            }
+
+            if (ctx.notes.isNotBlank()) {
+                y += 12f
+                drawSectionHeader("Notas do Mestre")
+                val nLayout = PdfThemeAssets.makeStaticLayout(ctx.notes, bodyPaint, CONTENT_WIDTH.toInt())
+                ensureSpace(nLayout.height + 6f)
+                PdfThemeAssets.drawLayout(canvas, nLayout, MARGIN_LEFT, y)
+                y += nLayout.height + 6f
+            }
+        }
+
+        fun drawMonster(context: Context, monster: Monster, options: EncounterPdfOptions, quantity: Int = 1) {
             val portrait = if (options.includeArt) {
                 PdfThemeAssets.decodeMonsterPortrait(context, monster, maxDim = 640)
             } else null
@@ -213,7 +314,8 @@ object EncounterPdfGenerator {
             val artSize = if (portrait != null) 78f else 0f
             val headerTextWidth = (CONTENT_WIDTH - (if (portrait != null) artSize + 12f else 0f)).toInt()
 
-            val titleLayout = PdfThemeAssets.makeStaticLayout(monster.name, titlePaint, headerTextWidth)
+            val titleDisplay = if (quantity > 1) "${quantity}× ${monster.name}" else monster.name
+            val titleLayout = PdfThemeAssets.makeStaticLayout(titleDisplay, titlePaint, headerTextWidth)
             val subLayout = PdfThemeAssets.makeStaticLayout(monster.typeHeader, subtitlePaint, headerTextWidth)
             val headerH = maxOf(titleLayout.height + subLayout.height + 10f, artSize)
 

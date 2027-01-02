@@ -8,6 +8,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.data.AppContainer
 import com.example.ui.BestiaryApp
 import com.example.ui.viewmodel.BestiaryViewModel
+import com.example.ui.viewmodel.EncounterViewModel
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -18,7 +19,13 @@ class MainActivity : ComponentActivity() {
             val viewModel: BestiaryViewModel = viewModel(
                 factory = BestiaryViewModel.Factory(container)
             )
-            BestiaryApp(viewModel = viewModel)
+            val encounterViewModel: EncounterViewModel = viewModel(
+                factory = EncounterViewModel.Factory(container)
+            )
+            BestiaryApp(
+                viewModel = viewModel,
+                encounterViewModel = encounterViewModel
+            )
         }
     }
 }
