@@ -97,7 +97,7 @@
       "initiativeBonus": 2,
       "hp": 11,
       "hitDice": "2d8 + 2",
-      "speed": "2o jt;,11,1' tt",
+      "speed": "6 m, Voo 15 m",
       "abilities": {
         "str": 10,
         "dex": 14,
@@ -270,7 +270,7 @@
         "wis": 6,
         "cha": null
       },
-      "skills": "História +12, Percepção +.l0",
+      "skills": "História +12, Percepção +10",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -288,8 +288,8 @@
           "recharge": ""
         },
         {
-          "name": "Eldritch Restoration",
-          "description": "lfdestroyed, o aboleth ganha a novo corpo em 5d10 dias, revivendo com todos seus Pontos de Vida no Far Realm ou outro localização escolhido por o Mestre. Resistência Lendária (3/Dia, ou 4/Dia em Lair): Se o aboleth falhar em uma salvaguarda, pode escolher ter sucesso em vez disso. MucusCloud.Enquanto underwater, o aboleth é cercado por mucus. Salvaguarda de Constituição: CD '14, cada criatura em uma S-pé Emanação originando-se de aboleth no final de aboleth's turno. Falha:O alvo é amaldiçoado. Até que a maldição termine, o alvo's pele torna-se slimy, o alvo pode respirar ar e água, e não pode recuperar Pontos de Vida a menos que estiver underwater. Enquanto o amaldiçoado criatura é fora a corpo de água, a criatura sofre 6 ('ldl2) de dano ácido no final de todo 10 minutos a menos que moisture é applied para seu pele antes de aqueles minutos têm passou.",
+          "name": "Restauração Sobrenatural",
+          "description": "lfdestroyed, o aboleth ganha a novo corpo em 5d10 dias, revivendo com todos seus Pontos de Vida no Far Realm ou outro localização escolhido por o Mestre. Resistência Lendária (3/Dia, ou 4/Dia em Lair): Se o aboleth falhar em uma salvaguarda, pode escolher ter sucesso em vez disso. MucusCloud.Enquanto Subaquático, o aboleth é cercado por mucus. Salvaguarda de Constituição: CD '14, cada criatura em uma S-pé Emanação originando-se de aboleth no final de aboleth's turno. Falha:O alvo é amaldiçoado. Até que a maldição termine, o alvo's pele torna-se slimy, o alvo pode respirar ar e água, e não pode recuperar Pontos de Vida a menos que estiver Subaquático. Enquanto o amaldiçoado criatura é fora a corpo de água, a criatura sofre 6 ('ldl2) de dano ácido no final de todo 10 minutos a menos que moisture é applied para seu pele antes de aqueles minutos têm passou.",
           "recharge": ""
         },
         {
@@ -468,7 +468,7 @@
         "wis": 6,
         "cha": null
       },
-      "skills": "Percepção +ll, Furtividade +7",
+      "skills": "Percepção +11, Furtividade +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido",
@@ -562,7 +562,7 @@
       "initiativeBonus": 10,
       "hp": 212,
       "hitDice": "17d12 + 102",
-      "speed": "4o jt;:tlJI\"- 'o",
+      "speed": "12 m, Escavação 9 m, Voo 24 m",
       "abilities": {
         "str": 25,
         "int": 16,
@@ -663,7 +663,7 @@
       "initiativeBonus": 10,
       "hp": 172,
       "hitDice": "15d12 + 75",
-      "speed": "4o jt;',ril\"- 'o",
+      "speed": "12 m, Escavação 9 m, Voo 24 m",
       "abilities": {
         "str": 23,
         "dex": 10,
@@ -680,7 +680,7 @@
         "wis": 6,
         "cha": null
       },
-      "skills": "História +7, Percepção +ll, Persuasão +8,",
+      "skills": "História +7, Percepção +11, Persuasão +8",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -783,7 +783,7 @@
       "initiativeBonus": 10,
       "hp": 212,
       "hitDice": "17d12 + 102",
-      "speed": "12 m.' t]l\"lo tr",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 25,
         "dex": 10,
@@ -800,7 +800,7 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Intuição +7, Percepção +.l2, Furtividade +5",
+      "skills": "Intuição +7, Percepção +12, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Elétrico",
@@ -841,7 +841,7 @@
         },
         {
           "name": "Buoying Currents",
-          "description": "Criaturas a até 1 km de lair que lack a Swim Deslocamento ignore o extra cost de movement enquanto nadando.",
+          "description": "Criaturas a até 1 km de lair que lack a Deslocamento de Natação ignore o extra cost de movement enquanto nadando.",
           "recharge": ""
         },
         {
@@ -899,7 +899,7 @@
       "initiativeBonus": 11,
       "hp": 177,
       "hitDice": "15d12 + 80",
-      "speed": "40 j,;.,[t oo n., t,r,t\":",
+      "speed": "12 m, Escalada 12 m, Voo 24 m",
       "abilities": {
         "cha": 13,
         "str": 23,
@@ -916,7 +916,7 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Enganação +9, Percepção +.l2, Furtividade +6",
+      "skills": "Enganação +9, Percepção +12, Furtividade +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido",
@@ -994,7 +994,7 @@
       "initiativeBonus": 14,
       "hp": 243,
       "hitDice": "18d12 + 126",
-      "speed": "12 m.'",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 27,
         "dex": 14,
@@ -1011,7 +1011,7 @@
         "wis": 8,
         "cha": null
       },
-      "skills": "Intuição +8, Percepção +.l4, Persuasão +l 3,",
+      "skills": "Intuição +8, Percepção +14, Persuasão +13",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -1125,7 +1125,7 @@
       "initiativeBonus": 11,
       "hp": 207,
       "hitDice": "",
-      "speed": "12 m, rly 24 m, Natação 12 m",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 23,
         "dex": 12,
@@ -1142,7 +1142,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +9, Percepção +.l2, Persuasão +9,",
+      "skills": "Enganação +9, Percepção +12, Persuasão +9",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
@@ -1263,7 +1263,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +.l3, Furtividade +5",
+      "skills": "Percepção +13, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -1346,7 +1346,7 @@
       "initiativeBonus": 10,
       "hp": 216,
       "hitDice": "16d12 + 112",
-      "speed": "12 m.' t]l\"lo tt",
+      "speed": "12 m, Voo 24 m",
       "abilities": {
         "str": 27,
         "con": 25,
@@ -1363,7 +1363,7 @@
         "wis": 6,
         "cha": null
       },
-      "skills": "História +8, Percepção +ll, Furtividade +5",
+      "skills": "História +8, Percepção +11, Furtividade +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Gélido",
@@ -1389,7 +1389,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l3, alcance 3 m. Acerto: 17 (2d8 + 8) de dano cortante mais (1d8) de dano gélido.",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 3 m. Acerto: 17 (2d8 + 8) de dano cortante mais (1d8) de dano gélido.",
           "recharge": ""
         },
         {
@@ -1599,7 +1599,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Elétrico, Perfurante, Cortante",
       "damageImmunities": "Veneno, Trovejante",
-      "conditionImmunities": "Exaustão, Agarrado,",
+      "conditionImmunities": "Exaustão, Agarrado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Primordial (Áureo)",
       "cr": "5",
@@ -1743,7 +1743,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +.l6, Furtividade +9",
+      "skills": "Percepção +16, Furtividade +9",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido",
@@ -1769,7 +1769,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l5, alcance 4,5 m. Acerto: 17 (2d8 + 8) de dano cortante mais 9 (2d8) de dano ácido.",
+          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 4,5 m. Acerto: 17 (2d8 + 8) de dano cortante mais 9 (2d8) de dano ácido.",
           "recharge": ""
         },
         {
@@ -1831,7 +1831,7 @@
       "initiativeBonus": 14,
       "hp": 481,
       "hitDice": "26d20 + 208",
-      "speed": "12 m.' t:JI\"- oo tr' t).lo,ll,",
+      "speed": "12 m, Escavação 12 m, Voo 24 m",
       "abilities": {
         "str": 29,
         "dex": 10,
@@ -1895,7 +1895,7 @@
         },
         {
           "name": "Golpe de Cauda",
-          "description": "O dragão realiza um ataque de Rend. +.l0 Caa,25 +7 Passive Percepção 27",
+          "description": "O dragão realiza um ataque de Rend. +10 Caa,25 +7 Passive Percepção 27",
           "recharge": ""
         }
       ],
@@ -1921,7 +1921,7 @@
       "initiativeBonus": 12,
       "hp": 332,
       "hitDice": "19d20 + 133",
-      "speed": "12 m, til:\"- oo t , t).3111:",
+      "speed": "12 m, Escavação 12 m, Voo 24 m",
       "abilities": {
         "str": 27,
         "dex": 10,
@@ -1938,7 +1938,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "História +9, Percepção +14, Persuasão +12,",
+      "skills": "História +9, Percepção +14, Persuasão +12",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -2026,7 +2026,7 @@
       "initiativeBonus": 14,
       "hp": 444,
       "hitDice": "",
-      "speed": "12 m.' t]l\"lo tt t*''J\"o,tl;\",",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 29,
         "dex": 10,
@@ -2078,8 +2078,8 @@
           "recharge": ""
         },
         {
-          "name": "Habital Forest",
-          "description": "Crassland, Planar (Feywild), Underdark; Treasure: Armaments, I ndividual Bugbears embody fear de wilds e o menace de natural places. Eles're notoriously stealthy, e foes que venture para seu territories frequentemente vanish sem a trace.",
+          "name": "Habitat: Floresta",
+          "description": "Campina, Planar (Faéria), Subterrâneo; Treasure: Armaments, Individual Bugbears embody fear de wilds e o menace de natural places. Eles're notoriously stealthy, e foes que venture para seu territories frequentemente vanish sem a trace.",
           "recharge": ""
         },
         {
@@ -2110,7 +2110,7 @@
         },
         {
           "name": "Dano Trovejante",
-          "description": "e o alvo fica com a condição Surdo até o final de seu próximo turno. ltlr ]8 +4 +4 Wrs 17 +3 +.l0 Caa25 +7 Passive Percepção 27",
+          "description": "e o alvo fica com a condição Surdo até o final de seu próximo turno. ltlr ]8 +4 +4 Wrs 17 +3 +10 Caa25 +7 Passive Percepção 27",
           "recharge": ""
         }
       ],
@@ -2136,7 +2136,7 @@
       "initiativeBonus": 15,
       "hp": 367,
       "hitDice": "",
-      "speed": "12 m,",
+      "speed": "12 m, Escavação 12 m, Voo 24 m",
       "abilities": {
         "str": 27,
         "con": 25,
@@ -2153,13 +2153,13 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +.l3, Percepção +17, Furtividade +8",
+      "skills": "Enganação +13, Percepção +17, Furtividade +8",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido",
       "conditionImmunities": "",
       "senses": "Percepção às Cegas 18 m, Visão no Escuro 36 m",
-      "languages": "Comum, Dracon ic",
+      "languages": "Comum, Dracônico",
       "cr": "21",
       "xp": 33000,
       "lairXp": null,
@@ -2179,7 +2179,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l5, alcance 4,5 m. Acerto: l9 (2d.l0 + 8) de dano cortante mais 9 (2d8) de dano ácido.",
+          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 4,5 m. Acerto: l9 (2d.l0 + 8) de dano cortante mais 9 (2d8) de dano ácido.",
           "recharge": ""
         },
         {
@@ -2268,7 +2268,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Intuição +10, Percepção +17, Persuasão +.l6,",
+      "skills": "Intuição +10, Percepção +17, Persuasão +16",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -2383,7 +2383,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +13, Percepção +.l7, Persuasão +.l3,",
+      "skills": "Enganação +13, Percepção +17, Persuasão +13",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
@@ -2409,7 +2409,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l5, alcance 4,5 m. Acerto: 17 (2d8 + 8) de dano cortante mais 10 (3d6) de dano de veneno.",
+          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 4,5 m. Acerto: 17 (2d8 + 8) de dano cortante mais 10 (3d6) de dano de veneno.",
           "recharge": ""
         },
         {
@@ -2566,7 +2566,7 @@
       "initiativeBonus": 0,
       "hp": 468,
       "hitDice": "",
-      "speed": "9 m",
+      "speed": "12 m, Voo 24 m",
       "abilities": {
         "dex": 10,
         "con": 29,
@@ -2583,7 +2583,7 @@
         "wis": 9,
         "cha": null
       },
-      "skills": "História +1I, Percepção +.l6, Furtividade +7",
+      "skills": "História +11, Percepção +16, Furtividade +7",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Gélido",
@@ -2671,7 +2671,7 @@
       "initiativeBonus": 12,
       "hp": 333,
       "hitDice": "18d20 + 144",
-      "speed": "12 m;;t:J:\"- oo n ' t;\":o,rt' Natação 40 rt",
+      "speed": "12 m, Escavação 12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 26,
         "dex": 10,
@@ -2688,7 +2688,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +.l3, Furtividade +6",
+      "skills": "Percepção +13, Furtividade +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Gélido",
@@ -2783,7 +2783,7 @@
         "wis": 12,
         "cha": null
       },
-      "skills": "Acrobacia +l 3, Atletismo +1 3, Percepção +18,",
+      "skills": "Acrobacia +13, Atletismo +13, Percepção +18",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Necrótico, Psíquico, Radiante",
       "damageImmunities": "",
@@ -2839,7 +2839,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l3, alcance 1,5 m. Acerto: 14 (2d6 + 7) de dano cortante mais 7 (2d6) de dano de energia. ANIMAL LORD I5 ANruanno On;ECTS Mundane Objetos Come para Vida",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 1,5 m. Acerto: 14 (2d6 + 7) de dano cortante mais 7 (2d6) de dano de energia. ANIMAL LORD I5 ANruanno On;ECTS Mundane Objetos Come para Vida",
           "recharge": ""
         }
       ],
@@ -3092,7 +3092,7 @@
       "initiativeBonus": 4,
       "hp": 27,
       "hitDice": "5d10",
-      "speed": "5 *;:i",
+      "speed": "1,5 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 17,
         "dex": 14,
@@ -3113,7 +3113,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado, Surdo,",
+      "conditionImmunities": "Enfeitiçado, Surdo",
       "senses": "Percepção às Cegas 18 m; Percepção Passiva 6",
       "languages": "Nenhum",
       "cr": "2",
@@ -3420,8 +3420,8 @@
           "recharge": ""
         },
         {
-          "name": "Cehenna",
-          "description": "seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente e revives com todos seus Pontos de Vida em Cehenna. Resistência à Magia.o arcanaloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
+          "name": "Gehenna",
+          "description": "seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente e revives com todos seus Pontos de Vida em Gehenna. Resistência à Magia.o arcanaloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         },
         {
@@ -3517,7 +3517,7 @@
         "wis": 11,
         "cha": 14
       },
-      "skills": "Enganação +14, Percepção +l l, Persuasão +21",
+      "skills": "Enganação +14, Percepção +11, Persuasão +21",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Psíquico",
       "damageImmunities": "",
@@ -3823,7 +3823,7 @@
         "wis": 9,
         "cha": null
       },
-      "skills": "Intuição +9, Medicina +9, Percepção +9,",
+      "skills": "Intuição +9, Medicina +9, Percepção +9",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -3918,7 +3918,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Acrobacia +7, Percepção +6, Furtividade +.l0",
+      "skills": "Acrobacia +7, Percepção +6, Furtividade +10",
       "vulnerabilities": "",
       "resistances": "Veneno",
       "damageImmunities": "",
@@ -4068,7 +4068,7 @@
       },
       "skills": "",
       "vulnerabilities": "Ígneo",
-      "resistances": "Contundente, Pierci ng",
+      "resistances": "Contundente, Perfurante",
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Percepção Passiva 10",
@@ -4218,7 +4218,7 @@
         },
         {
           "name": "Explosão de Chamas",
-          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +7, alcance 1,5 m ou alcance 36 m. Acerto: l5 (2d10 + 4) de dano ígneo. Conjuração.O azer conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Elementalismo, Mãos Mágicas 1/Dia: Bola de Fogo REecrrorus",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +7, alcance 1,5 m ou alcance 36 m. Acerto: l5 (2d10 + 4) de dano ígneo. Conjuração.O azer conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Elementalismo, Mãos Mágicas 1/Dia: Bola de Fogo REAÇÕES",
           "recharge": ""
         }
       ],
@@ -4271,7 +4271,7 @@
       "resistances": "",
       "damageImmunities": "Ígneo, Veneno",
       "conditionImmunities": "Envenenado",
-      "senses": "Percepção Passiva lI",
+      "senses": "Percepção Passiva 11",
       "languages": "Primordial (Ígneo)",
       "cr": "2",
       "xp": 450,
@@ -4463,7 +4463,7 @@
       },
       "skills": "Percepção +9",
       "vulnerabilities": "",
-      "resistances": "Gélido, Lightni n g",
+      "resistances": "Gélido, Elétrico",
       "damageImmunities": "Ígneo, Veneno",
       "conditionImmunities": "Enfeitiçado, Amedrontado, Envenenado",
       "senses": "Visão Verdadeira",
@@ -4702,7 +4702,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Acrobacia +9, Percepção +10, Furtividade +.l3",
+      "skills": "Acrobacia +9, Percepção +10, Furtividade +13",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -4960,7 +4960,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells. Resistência à Magia.O devil tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
@@ -5020,7 +5020,7 @@
       "initiativeBonus": 2,
       "hp": 85,
       "hitDice": "10d10 + 30",
-      "speed": "4o",
+      "speed": "12 m, Escalada 12 m",
       "abilities": {
         "str": 18,
         "int": 7,
@@ -5061,7 +5061,7 @@
         },
         {
           "name": "Habitau Mountain",
-          "description": "Underdark; Treasure: Qualquer Basilisks são ponderous predators com oito clawed pernas, crystalline spines, e mightyjaws. Rather que chasing prey, eles use seu sobrenatural gaze para turno criaturas para pedra e então consume estes victims em seu leisure. Enquanto basilisks são maioria comfortable em subterranean lairs, muitos são captured e kept por unscrupulous folk seeking guardians por seu treasures. O permanece de Petrificado criaturas litter a área onde a basilisk hunts. Estes pode ser mundano criaturas ou mais unusual beings que tinha dire encounters com um basilisk. Jogada em ou escolher a resultado do Petrificado Basilisk Victims table para inspire o statues que pode appear em uma basilisk's hunting solos. Lá é a 5O percent chance que qualquer de estes statues são missing limbs ou quebrado para pieces. PErnrrreo Basrlrsx Vrcrr us '1d8 A Basilisk Used lts Gaze para Petrify. I An adventurer com um ornate key hanging ao redor de seu neck. 2 Animals like bats, bears, deer, ou goats. 3 A climber clinging para a stalactite. 4 ltself usando a grande espelho ou shiny superfície. 5 A mimic disguised como a chest cheio de treasure. 6 A monster como an umber hulk ou a troglodyte. 7 Someone caught em uma comic pose ou realizando a",
+          "description": "Subterrâneo; Treasure: Qualquer Basilisks são ponderous predators com oito clawed pernas, crystalline spines, e mightyjaws. Rather que chasing prey, eles use seu sobrenatural gaze para turno criaturas para pedra e então consume estes victims em seu leisure. Enquanto basilisks são maioria comfortable em subterranean lairs, muitos são captured e kept por unscrupulous folk seeking guardians por seu treasures. O permanece de Petrificado criaturas litter a área onde a basilisk hunts. Estes pode ser mundano criaturas ou mais unusual beings que tinha dire encounters com um basilisk. Jogada em ou escolher a resultado do Petrificado Basilisk Victims table para inspire o statues que pode appear em uma basilisk's hunting solos. Lá é a 5O percent chance que qualquer de estes statues são missing limbs ou quebrado para pieces. PErnrrreo Basrlrsx Vrcrr us '1d8 A Basilisk Used lts Gaze para Petrify. I An adventurer com um ornate key hanging ao redor de seu neck. 2 Animals like bats, bears, deer, ou goats. 3 A climber clinging para a stalactite. 4 ltself usando a grande espelho ou shiny superfície. 5 A mimic disguised como a chest cheio de treasure. 6 A monster como an umber hulk ou a troglodyte. 7 Someone caught em uma comic pose ou realizando a",
           "recharge": ""
         }
       ],
@@ -5112,7 +5112,7 @@
       "type": "Monstruosidade",
       "subtype": "",
       "alignment": "Neutro",
-      "habitat": "Planar (N ine H ells)",
+      "habitat": "Planar (Nove Infernos)",
       "treasure": "Armamentos",
       "source": "Monster Manual 2024",
       "ac": 15,
@@ -5227,7 +5227,7 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O devil realiza um ataque de Beard e um ataque de I nfernal Claive.",
+          "description": "O devil realiza um ataque de Beard e um ataque de Infernal Claive.",
           "recharge": ""
         },
         {
@@ -5237,7 +5237,7 @@
         },
         {
           "name": "Dano Perfurante",
-          "description": "e o alvo fica com a condição Envenenado até o início do próximo turno dele. Até este veneno termina, o alvo não pode recuperar Pontos de Vida. lnfemol Glaive. Jogada de Ataque Corpo a Corpo: +5, alcance 3 m. Acerto: 8 (ld'|0 + 3) de dano cortante. Se o alvo por uma criatura e não já têm an infernal wound, estiver submetido para o seguintes efeito. Salvaguarda de Constituição: CD '12. Falha: O alvo receives an infernal wound. Enquanto wounded, o alvo perde 5 (ld'|0) Pontos de Vida nenhum início de cada um de seus turnos. O wound cperde após 1 minuto, após a magia restaura Pontos de Vida para o alvo, ou após o alvo ou a criatura a até 1,5 m de ele usa uma ação para stanch o wound, doing então por succeeding na CD 12 teste de Sabedoria (Medicina). I",
+          "description": "e o alvo fica com a condição Envenenado até o início do próximo turno dele. Até este veneno termina, o alvo não pode recuperar Pontos de Vida. lnfemol Glaive. Jogada de Ataque Corpo a Corpo: +5, alcance 3 m. Acerto: 8 (ld'|0 +3) de dano cortante. Se o alvo por uma criatura e não já têm an infernal wound, estiver submetido para o seguintes efeito. Salvaguarda de Constituição: CD '12. Falha: O alvo receives an infernal wound. Enquanto wounded, o alvo perde 5 (ld'|0) Pontos de Vida nenhum início de cada um de seus turnos. O wound cperde após 1 minuto, após a magia restaura Pontos de Vida para o alvo, ou após o alvo ou a criatura a até 1,5 m de ele usa uma ação para stanch o wound, doing então por succeeding na CD 12 teste de Sabedoria (Medicina). I",
           "recharge": ""
         }
       ],
@@ -5306,7 +5306,7 @@
         },
         {
           "name": "Mordida",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 3 m. Acerto: 19 (2d12 + 6) de dano perfurante mais 1l (2d.l0) de dano elétrico.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 3 m. Acerto: 19 (2d12 + 6) de dano perfurante mais 1l (2d.l0) de dano elétrico.",
           "recharge": ""
         },
         {
@@ -5478,7 +5478,7 @@
       "initiativeBonus": -1,
       "hp": 93,
       "hitDice": "11d10 + 33",
-      "speed": "5 *;;!",
+      "speed": "1,5 m, Voo 6 m (pairar)",
       "abilities": {
         "str": 14,
         "dex": 8,
@@ -5501,7 +5501,7 @@
       "damageImmunities": "Veneno",
       "conditionImmunities": "Exaustão, Envenenado, Caído",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
-      "languages": "entende Dialeto Obscuro e",
+      "languages": "Entende Dialeto Obscuro, mas não fala",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -5579,7 +5579,7 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção Passiva l0",
+      "senses": "Percepção Passiva 10",
       "languages": "Comum",
       "cr": "2",
       "xp": 450,
@@ -5694,7 +5694,7 @@
       "initiativeBonus": 4,
       "hp": 27,
       "hitDice": "5d8 + 5",
-      "speed": "30 iI 1l\"l\"r'",
+      "speed": "9 m, Voo 18 m, Natação 9 m",
       "abilities": {
         "str": 15,
         "int": 10,
@@ -5795,7 +5795,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido, Gélido, Elétrico, Cortante",
-      "conditionImmunities": "Enfeitiçado,",
+      "conditionImmunities": "Enfeitiçado",
       "senses": "Percepção às Cegas 15 m; Percepção Passiva 8",
       "languages": "Nenhum",
       "cr": "4",
@@ -5882,7 +5882,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 15",
-      "languages": "Blink Dog; entende Élfico e Silvestre",
+      "languages": "Cão Piscante; entende Élfico e Silvestre",
       "cr": "1/4",
       "xp": 50,
       "lairXp": null,
@@ -5949,7 +5949,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Ácido, Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado,",
+      "conditionImmunities": "Enfeitiçado",
       "senses": "Percepção às Cegas",
       "languages": "Nenhum",
       "cr": "23",
@@ -5976,7 +5976,7 @@
         },
         {
           "name": "Pseudópode",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l5, alcance 9 m. Acerto: 24 (3d.l0 + 8) de dano de energia.",
+          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 9 m. Acerto: 24 (3d.l0 + 8) de dano de energia.",
           "recharge": ""
         },
         {
@@ -6034,7 +6034,7 @@
       "initiativeBonus": 2,
       "hp": 65,
       "hitDice": "10d8 + 20",
-      "speed": "9 m, t:J:.- .'t n , ty#,:l;",
+      "speed": "9 m, Escavação 4,5 m, Voo 18 m",
       "abilities": {
         "str": 17,
         "dex": 10,
@@ -6130,7 +6130,7 @@
       "resistances": "Ácido, Gélido, Ígneo, Elétrico, Trovejante",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Visão no Escuro 15 m; Percepção Passiva l1",
+      "senses": "Visão no Escuro 15 m; Percepção Passiva 11",
       "languages": "Slaad; Telepatia 18 m",
       "cr": "7",
       "xp": 2900,
@@ -6296,7 +6296,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells. Resistência à Magia.O devil tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
@@ -6362,7 +6362,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Paralisado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Paralisado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 12",
       "languages": "Comum mais um outro idioma",
       "cr": "4",
@@ -6509,7 +6509,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +.l0",
+      "skills": "Percepção +10",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -7066,7 +7066,7 @@
       "initiativeBonus": 2,
       "hp": 1,
       "hitDice": "",
-      "speed": "3o *;tlll 'o",
+      "speed": "9 m, Natação 9 m",
       "abilities": {
         "str": 12,
         "dex": 14,
@@ -7164,7 +7164,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Envenenado",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 14",
-      "languages": "Abissal, Comum, I nfernal",
+      "languages": "Abissal, Comum, Infernal",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -7291,7 +7291,7 @@
       "initiativeBonus": 1,
       "hp": 45,
       "hitDice": "5d10 + 18",
-      "speed": "30 irtl[o 'o",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 14,
         "dex": 13,
@@ -7329,7 +7329,7 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O carrion crawler usa Paralyzing Tentáculos e realiza um ataque de Mordida.",
+          "description": "O carrion crawler usa Tentáculos Paralisantes e realiza um ataque de Mordida.",
           "recharge": ""
         },
         {
@@ -7547,7 +7547,7 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "B ludgeonin g, Gélido, Pierci n g, S lash i n g",
+      "resistances": "Contundente, Gélido, Perfurante, Cortante",
       "damageImmunities": "Ígneo, Veneno",
       "conditionImmunities": "Envenenado",
       "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica)",
@@ -7608,7 +7608,7 @@
       "initiativeBonus": 5,
       "hp": 78,
       "hitDice": "",
-      "speed": "2o jt;: t]l\"l' tt",
+      "speed": "6 m, Voo 18 m",
       "abilities": {
         "str": 15,
         "dex": 15,
@@ -7688,7 +7688,7 @@
       "initiativeBonus": 0,
       "hp": 114,
       "hitDice": "12d10 + 48",
-      "speed": "3o jt;; t]l\"l' t'",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 19,
         "dex": 11,
@@ -7829,12 +7829,12 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O chuul realiza dois ataques de Pincer e usa Paralyzing Tentáculos.",
+          "description": "O chuul realiza dois ataques de Pinça e usa Tentáculos Paralisantes.",
           "recharge": ""
         },
         {
           "name": "Pinça",
-          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 3 m. Acerto: 9 ('ldl0 + 4) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 14 para escapar) de um de dois pincers. Pa ralyzi ng Te nta cles. Co nstituti o n S avi ng T h row: D C I 3, uma criatura Agarrado por o chuul. Falha: O alvo fica com a condição Envenenado e repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após I minuto, ele passa automaticamente.",
+          "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 3 m. Acerto: 9 ('ldl0 + 4) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 14 para escapar) de um de duas pinças. Pa ralyzi ng Te nta cles. Co nstituti o n S avi ng T h row: D C I 3, uma criatura Agarrado por o chuul. Falha: O alvo fica com a condição Envenenado e repete o salvaguarda ao final de cada um de seus turnos, encerrando o efeito em si mesmo em caso de sucesso. Após I minuto, ele passa automaticamente.",
           "recharge": ""
         },
         {
@@ -7843,8 +7843,8 @@
           "recharge": ""
         },
         {
-          "name": "Habital Coastal",
-          "description": "Swamp, Underdark; Treasure: Relics Chuuls originated em forgotten ages quando aboleths e stranger beings ruled alien empires beneath o waves. O aboleths transformado numerous profundo-sea predators para servants que poderia venture beyond o seas para claim mais mágico e criaturas para exploit. Chuuls são o maioria enduring de estes bizarre servants.",
+          "name": "Habitat: Costeiro",
+          "description": "Swamp, Subterrâneo; Treasure: Relics Chuuls originated em forgotten ages quando aboleths e stranger beings ruled alien empires beneath o waves. O aboleths transformado numerous profundo-sea predators para servants que poderia venture beyond o seas para claim mais mágico e criaturas para exploit. Chuuls são o maioria enduring de estes bizarre servants.",
           "recharge": ""
         },
         {
@@ -7900,7 +7900,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Ácido, Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado,",
+      "conditionImmunities": "Enfeitiçado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
       "languages": "Comum mais um outro idioma",
       "cr": "9",
@@ -7953,7 +7953,7 @@
       "initiativeBonus": 5,
       "hp": 91,
       "hitDice": "14d10 + 14",
-      "speed": "lolt;t]l\"l\"t",
+      "speed": "3 m, Voo 12 m",
       "abilities": {
         "dex": 15,
         "con": 12,
@@ -8018,7 +8018,7 @@
         },
         {
           "name": "Moon",
-          "description": "Salvaguarda de Sabedoria CD 13, cada criatura em uma Emanação de 18 m originando-se de cloaker. Falha: O alvo fica com a condição Amedrontado até o final de cloaker's próximo turno. Sucesso: O alvo é imune a este cloaker's Moan por o próximo 24 horas. i,4OD SAVE +l Croarnn Haunter no Dark Habital U nderdark; Treasure: I mplements Cloakers são mysterious Underdark predators, named por adventurers por seu resemblance para hanging cloaks quando eles cling para muralhas. O que cloakers call si mesmos é unknown, se eles refer para si mesmos em todos. Though eles're undeniably intelligent, seu comportamento é frequentemente inscrutable. Cloakers às vezes gather em Underdark enclaves, mas eles rarely build settlements ou forma social estruturas. Most operate como solitary predators, lurking em dismal subterranean rcadaes ou abandoned dungeons-às vezes por months na time-como eles wait por prey para pass. Eles use seu mottled hides para blend em com seu arredores. Quando unsuspecting prey nears, cloakers unfurl e attempt para latch em e então smother seu victims em seu powerful asas.",
+          "description": "Salvaguarda de Sabedoria CD 13, cada criatura em uma Emanação de 18 m originando-se de cloaker. Falha: O alvo fica com a condição Amedrontado até o final de cloaker's próximo turno. Sucesso: O alvo é imune a este cloaker's Moan por o próximo 24 horas. i,4OD SAVE +l Croarnn Haunter no Dark Habital U nderdark; Treasure: I mplements Cloakers são mysterious Subterrâneo predators, named por adventurers por seu resemblance para hanging cloaks quando eles cling para muralhas. O que cloakers call si mesmos é unknown, se eles refer para si mesmos em todos. Though eles're undeniably intelligent, seu comportamento é frequentemente inscrutable. Cloakers às vezes gather em Subterrâneo enclaves, mas eles rarely build settlements ou forma social estruturas. Most operate como solitary predators, lurking em dismal subterranean rcadaes ou abandoned dungeons-às vezes por months na time-como eles wait por prey para pass. Eles use seu mottled hides para blend em com seu arredores. Quando unsuspecting prey nears, cloakers unfurl e attempt para latch em e então smother seu victims em seu powerful asas.",
           "recharge": ""
         }
       ],
@@ -8226,7 +8226,7 @@
       "vulnerabilities": "",
       "resistances": "Necrótico, Radiante",
       "damageImmunities": "Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão Verdadeira 90 m; Percepção Passiva 10",
       "languages": "entende Celestial e Comum mas não fala",
       "cr": "25",
@@ -8253,7 +8253,7 @@
         },
         {
           "name": "Pancada",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l8, alcance 6 m. Acerto: 32 (4d.l0 + 10) de dano contundente, e o colossus empurra o alvo até 6 m em linha reta para longe de si.",
+          "description": "Jogada de Ataque Corpo a Corpo: +18, alcance 6 m. Acerto: 32 (4d.l0 + 10) de dano contundente, e o colossus empurra o alvo até 6 m em linha reta para longe de si.",
           "recharge": ""
         },
         {
@@ -8464,7 +8464,7 @@
       "initiativeBonus": 3,
       "hp": 22,
       "hitDice": "4d8 + 4",
-      "speed": "3of;;tHt'o tt\"",
+      "speed": "9 m, Escalada 9 m, Voo 18 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -8538,7 +8538,7 @@
       "initiativeBonus": 5,
       "hp": 60,
       "hitDice": "8d8 + 24",
-      "speed": "3o jt;ll\"3t *",
+      "speed": "9 m, Voo 27 m",
       "abilities": {
         "str": 16,
         "con": 17,
@@ -9127,7 +9127,7 @@
         },
         {
           "name": "Malho de Terra",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: 20 (ad5 + 6) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Caído.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: 20 (ad5 + 6) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Caído.",
           "recharge": ""
         },
         {
@@ -9173,7 +9173,7 @@
       "initiativeBonus": 3,
       "hp": 22,
       "hitDice": "5d6 + 5",
-      "speed": "10 iI1ll\"r",
+      "speed": "3 m, Voo 9 m",
       "abilities": {
         "str": 16,
         "dex": 12,
@@ -9381,7 +9381,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado,",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
       "senses": "Visão no Escuro",
       "languages": "Nenhum",
       "cr": "1",
@@ -9453,8 +9453,8 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Necrótico, Veneno; Exaustão, Amedrontado, Envenenado",
-      "conditionImmunities": "",
+      "damageImmunities": "Necrótico, Veneno",
+      "conditionImmunities": "Exaustão, Amedrontado, Envenenado",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 13",
       "languages": "Abissal, Comum",
       "cr": "17",
@@ -9539,7 +9539,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Exaustão, Amedrontado,",
+      "conditionImmunities": "Exaustão, Amedrontado",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 11",
       "languages": "Abissal, Comum",
       "cr": "11",
@@ -9714,11 +9714,11 @@
         "wis": 7,
         "cha": 9
       },
-      "skills": "Percepção +.l2",
+      "skills": "Percepção +12",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Paralisado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Paralisado",
       "senses": "Visão no Escuro",
       "languages": "Dialeto Obscuro, Subcomum",
       "cr": "14",
@@ -9878,7 +9878,7 @@
       "initiativeBonus": -5,
       "hp": 180,
       "hitDice": "32d4 + 100",
-      "speed": "1,5 m, rly 9 m (pairar)",
+      "speed": "1,5 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 1,
         "dex": 11,
@@ -9899,7 +9899,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Necrótico, Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado,",
+      "conditionImmunities": "Enfeitiçado",
       "senses": "Visão Verdadeira 36 m; Percepção Passiva 13",
       "languages": "Nenhum",
       "cr": "18",
@@ -9926,7 +9926,7 @@
         },
         {
           "name": "Explosão Necrótica",
-          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +1 1, alcance 1,5 m ou alcance I20 ft. Acerto: 24 (7d6) de dano necrótico.",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +11, alcance 1,5 m ou alcance I20 ft. Acerto: 24 (7d6) de dano necrótico.",
           "recharge": ""
         },
         {
@@ -9983,7 +9983,7 @@
       "initiativeBonus": 4,
       "hp": 229,
       "hitDice": "27d8 + 108",
-      "speed": "9 m, tll\":, n ,nor\"?oo",
+      "speed": "9 m, Voo 27 m (pairar)",
       "abilities": {
         "str": 18,
         "dex": 18,
@@ -10152,7 +10152,7 @@
       "initiativeBonus": 2,
       "hp": 147,
       "hitDice": "14d12 + 55",
-      "speed": "5o jt;,",
+      "speed": "15 m",
       "abilities": {
         "dex": 14,
         "int": 7,
@@ -10169,7 +10169,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +l'l",
+      "skills": "Percepção +11",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -10189,7 +10189,7 @@
         },
         {
           "name": "Mordida",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: '15 (2d8 + 6) de dano perfurante mais 7 (2d6) de dano de veneno, e o alvo fica com a condição Envenenado até o início do próximo turno dele. Enquanto Envenenado, o alvo não pode recuperar Pontos de Vida.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: '15 (2d8 + 6) de dano perfurante mais 7 (2d6) de dano de veneno, e o alvo fica com a condição Envenenado até o início do próximo turno dele. Enquanto Envenenado, o alvo não pode recuperar Pontos de Vida.",
           "recharge": ""
         },
         {
@@ -10325,7 +10325,7 @@
       "initiativeBonus": 2,
       "hp": 218,
       "hitDice": "19d10 + 114",
-      "speed": "9 m, t]1\":, n ,nor\"?o,",
+      "speed": "9 m, Voo 27 m (pairar)",
       "abilities": {
         "str": 21,
         "dex": 15,
@@ -10348,7 +10348,7 @@
       "damageImmunities": "Elétrico, Trovejante",
       "conditionImmunities": "",
       "senses": "Visão no Escuro",
-      "languages": "Primordial (Au ran)",
+      "languages": "Primordial (Áureo)",
       "cr": "11",
       "xp": 7200,
       "lairXp": null,
@@ -10356,7 +10356,7 @@
       "traits": [
         {
           "name": "Característica",
-          "description": "Elemental Restoration.Se o djinni morra fora o",
+          "description": "Restauração Elemental.Se o djinni morra fora o",
           "recharge": ""
         },
         {
@@ -10515,11 +10515,11 @@
         "wis": 8,
         "cha": null
       },
-      "skills": "Percepção +.l4, Furtividade +6",
+      "skills": "Percepção +14, Furtividade +6",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Percepção às Cegas 18 m, Visão no Escuro 36 m",
       "languages": "Comum, Dracônico",
       "cr": "17",
@@ -10551,7 +10551,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l3, alcance 3 m. Acerto: l8 (2d.l0 + 7) de dano cortante mais (1d8) de dano necrótico.",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 3 m. Acerto: l8 (2d.l0 + 7) de dano cortante mais (1d8) de dano necrótico.",
           "recharge": ""
         },
         {
@@ -10708,7 +10708,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro",
-      "languages": "Dracon ic, Primordial (Aquano)",
+      "languages": "Dracônico, Primordial (Aquano)",
       "cr": "17",
       "xp": 18000,
       "lairXp": null,
@@ -10728,17 +10728,17 @@
         },
         {
           "name": "Mordida",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l3, alcance 4,5 m Uit:23 (3d10 + 7) de dano perfurante mais 7 (2d6) de dano ígneo. Sendo underwater não grant Resistência para este de dano ígneo.",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 4,5 m Uit:23 (3d10 + 7) de dano perfurante mais 7 (2d6) de dano ígneo. Sendo Subaquático não grant Resistência para este de dano ígneo.",
           "recharge": ""
         },
         {
           "name": "Cauda",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l3, alcance 4,5 m. Acerto: l8 (2d10 + 7) de dano contundente. Se o alvo é a Enorme ou criatura menor, ele fica com a condição Caído.",
+          "description": "Jogada de Ataque Corpo a Corpo: +13, alcance 4,5 m. Acerto: l8 (2d10 + 7) de dano contundente. Se o alvo é a Enorme ou criatura menor, ele fica com a condição Caído.",
           "recharge": ""
         },
         {
-          "name": "Sopro de Steom",
-          "description": "Constitution Soving Throw: CD 19, cada criatura em uma 5O-pé Cone. Falha: 56 (15d6) de dano ígneo. Sucesso: Metade fazer dano. Falha ou Sucesso: Sendo underwater não grant Resistência para este de dano ígneo. Dracor Tunrle +11 +l I Dn,q.coN TunrrB Ancient Ruler de Undersea Realms",
+          "name": "Sopro de Vapor",
+          "description": "Salvaguarda de Constituição: CD 19, cada criatura em uma 5O-pé Cone. Falha: 56 (15d6) de dano ígneo. Sucesso: Metade fazer dano. Falha ou Sucesso: Sendo Subaquático não grant Resistência para este de dano ígneo. Dracor Tunrle +11 +l I Dn,q.coN TunrrB Ancient Ruler de Undersea Realms",
           "recharge": "Recarga 5-6"
         }
       ],
@@ -10786,7 +10786,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +6, Furtividade +.l0",
+      "skills": "Percepção +6, Furtividade +10",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -10834,7 +10834,7 @@
       "bonusActions": [
         {
           "name": "Magia da Rainha Aranha",
-          "description": "O drider conjura Escuridão, Faerie ígneo, ou Teia, sem componentes Materiais e usando Sabedoria como atributo de conjuração (CD 14 para evitar). são uncommon mas possível. Jogada em ou escolher a resultado do Drider Metamorphoses table para inspire como sobrenatural driders come para sendo. Dnroen MerluonpHosEs '1d5 O Drider Gained lts Forma As. I A blessingfrom a deity de assassins, perigoso wildernesses, ou o Underdark. 2 A maldição da powerful hag, vengeful witch, ou strange Artifact. 3 An experiment por an aboleth, a mente flayer, ou outro vida-shaping mágico-user. 4 A mágico means de escaping disaster ou alguns worse fate. 5 A mutation após exposure para caótico planar energies ou strange Underdark radiations. 6 A punishment da spiteful god, like Lolth ou o Queen de Ar e Escuridão. +l ) ':/",
+          "description": "O drider conjura Escuridão, Fogo das Fadas, ou Teia, sem componentes Materiais e usando Sabedoria como atributo de conjuração (CD 14 para evitar). são uncommon mas possível. Jogada em ou escolher a resultado do Drider Metamorphoses table para inspire como sobrenatural driders come para sendo. Dnroen MerluonpHosEs '1d5 O Drider Gained lts Forma As. I A blessingfrom a deity de assassins, perigoso wildernesses, ou o Subterrâneo. 2 A maldição da powerful hag, vengeful witch, ou strange Artifact. 3 An experiment por an aboleth, a mente flayer, ou outro vida-shaping mágico-user. 4 A mágico means de escaping disaster ou alguns worse fate. 5 A mutation após exposure para caótico planar energies ou strange Subterrâneo radiations. 6 A punishment da spiteful god, like Lolth ou o Queen de Ar e Escuridão. +l ) ':/",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -10941,7 +10941,7 @@
       "initiativeBonus": 0,
       "hp": 22,
       "hitDice": "5d8",
-      "speed": "30i:,",
+      "speed": "9 m",
       "abilities": {
         "str": 10,
         "int": 14,
@@ -11026,7 +11026,7 @@
       "initiativeBonus": 1,
       "hp": 17,
       "hitDice": "5d6",
-      "speed": "3o jt;t]l\"l\"t",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -11168,7 +11168,7 @@
       "initiativeBonus": -1,
       "hp": 147,
       "hitDice": "14d10 + 70",
-      "speed": "30 j,;:T;:\"* ,o ,,",
+      "speed": "9 m, Escavação 9 m",
       "abilities": {
         "str": 20,
         "dex": 8,
@@ -11249,7 +11249,7 @@
       "type": "Elemental",
       "subtype": "Gênio",
       "alignment": "Neutro",
-      "habitat": "Planar (Elemental Chaos)",
+      "habitat": "Planar (Caos Elemental)",
       "treasure": "Nenhum",
       "source": "Monster Manual 2024",
       "ac": 17,
@@ -11280,7 +11280,7 @@
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 12",
-      "languages": "Primordial (l gnan)",
+      "languages": "Primordial (Ígneo)",
       "cr": "11",
       "xp": 7200,
       "lairXp": null,
@@ -11294,7 +11294,7 @@
         },
         {
           "name": "Heated Blade",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: 13 (2d6 + 5) de dano cortante mais 13 (2d12) de dano ígneo.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: 13 (2d6 + 5) de dano cortante mais 13 (2d12) de dano ígneo.",
           "recharge": ""
         },
         {
@@ -11360,7 +11360,7 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Ácido, Gélido, Ígneo, Elétrico, Veneno,",
+      "damageImmunities": "Ácido, Gélido, Ígneo, Elétrico, Veneno",
       "conditionImmunities": "",
       "senses": "Visão Verdadeira 45 m; Percepção Passiva 12",
       "languages": "Primordial",
@@ -11434,7 +11434,7 @@
         },
         {
           "name": "Deslocamento",
-          "description": "Voo Deslocamento, ou Swim Deslocamento sem provocar",
+          "description": "Voo Deslocamento, ou Deslocamento de Natação sem provocar",
           "recharge": ""
         },
         {
@@ -11872,7 +11872,7 @@
       "initiativeBonus": 7,
       "hp": 178,
       "hitDice": "",
-      "speed": "9 m.' t]l,lo tt",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 18,
         "dex": 16,
@@ -11914,7 +11914,7 @@
         },
         {
           "name": "Entongling Rope",
-          "description": "Salvaguarda de Força CD 16, uma criatura o erinyes que possa ver a até 36 m. Falha: I4 (4d6) de dano de energia, e o alvo fica com a condição Contido até que o rope é destruído, o erinyes usa a Ação Bônus para release o alvo, ou o erinyes usa Entangling Rope novamente. REecrrorus",
+          "description": "Salvaguarda de Força CD 16, uma criatura o erinyes que possa ver a até 36 m. Falha: I4 (4d6) de dano de energia, e o alvo fica com a condição Contido até que o rope é destruído, o erinyes usa a Ação Bônus para release o alvo, ou o erinyes usa Entangling Rope novamente. REAÇÕES",
           "recharge": "Requires Magic Rope"
         },
         {
@@ -11928,7 +11928,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells. Resistência à Magia.Ihe erinyes tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         },
@@ -12084,8 +12084,8 @@
       "skills": "Percepção +4",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Bl inded, Enfeitiçado, Surdo, Amedrontado,",
-      "conditionImmunities": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 14",
       "languages": "Gigante",
       "cr": "4",
@@ -12159,7 +12159,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
-      "languages": "Dracônico, Silvestre; Telepatia 15 m (faerie",
+      "languages": "Dracônico, Silvestre; Telepatia 15 m (apenas dragões feéricos)",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -12259,7 +12259,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
-      "languages": "Dracônico, Silvestre; Telepatia 15 m (faerie",
+      "languages": "Dracônico, Silvestre; Telepatia 15 m (apenas dragões feéricos)",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
@@ -12349,7 +12349,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Percepção Passiva 17",
-      "languages": "Comum, Primord ial",
+      "languages": "Comum, Primordial",
       "cr": "8",
       "xp": 3900,
       "lairXp": null,
@@ -12383,7 +12383,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "O cultist conjura uma das seguintes magias, usando Sabedoria como atributo de conjuração (magia À Vontade: Elementalismo, Mãos Mágicas Reecrrorus",
+          "description": "O cultist conjura uma das seguintes magias, usando Sabedoria como atributo de conjuração (magia À Vontade: Elementalismo, Mãos Mágicas REAÇÕES",
           "recharge": ""
         },
         {
@@ -12456,7 +12456,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Ígneo, Veneno",
-      "conditionImmunities": "Exaustão, Agarrado,",
+      "conditionImmunities": "Exaustão, Agarrado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Primordial (Ígneo)",
       "cr": "5",
@@ -12525,7 +12525,7 @@
       "resistances": "",
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
-      "senses": "Percepção Passiva l6",
+      "senses": "Percepção Passiva 16",
       "languages": "Gigante",
       "cr": "9",
       "xp": 5000,
@@ -12581,7 +12581,7 @@
       "initiativeBonus": 3,
       "hp": 40,
       "hitDice": "9d4 + 18",
-      "speed": "5 -;:,1I^1i tt' tno'\"\",oo",
+      "speed": "1,5 m, Voo 12 m (pairar)",
       "abilities": {
         "str": 1,
         "int": 15,
@@ -12764,7 +12764,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Elétrico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "entende Comum mais um outro idioma",
       "cr": "5",
@@ -12826,7 +12826,7 @@
       "initiativeBonus": 2,
       "hp": 7,
       "hitDice": "2d6",
-      "speed": "1,5 m, rly 9 m (pairar)",
+      "speed": "1,5 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 6,
         "dex": 15,
@@ -12996,7 +12996,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro",
-      "languages": "Gigante, U ndercom mon",
+      "languages": "Gigante, Subcomum",
       "cr": "8",
       "xp": 3900,
       "lairXp": null,
@@ -13370,7 +13370,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Cego, Enfeitiçado, Surdo,",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo",
       "senses": "Percepção às Cegas 9 m; Percepção Passiva 5",
       "languages": "Nenhum",
       "cr": "1/2",
@@ -13417,7 +13417,7 @@
       "initiativeBonus": -4,
       "hp": 63,
       "hitDice": "",
-      "speed": "15::\"",
+      "speed": "4,5 m",
       "abilities": {
         "str": 14,
         "dex": 3,
@@ -13438,7 +13438,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ácido",
-      "conditionImmunities": "Cego, Enfeitiçado, Surdo,",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo",
       "senses": "Percepção às Cegas 15 m; Percepção Passiva 8",
       "languages": "Nenhum",
       "cr": "2",
@@ -13531,7 +13531,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro",
       "languages": "Abissal, Comum",
       "cr": "6",
@@ -13618,9 +13618,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
       "languages": "Comum mais um outro idioma",
       "cr": "4",
@@ -14164,7 +14164,7 @@
       "initiativeBonus": 2,
       "hp": 60,
       "hitDice": "8d12 + 8",
-      "speed": "3o l';;YI 'o",
+      "speed": "9 m, Natação 9 m",
       "abilities": {
         "cha": 3,
         "str": 19,
@@ -14481,7 +14481,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 27 m; Percepção Passiva 14",
-      "languages": "Celestial; entende Comum, Élfico, e",
+      "languages": "Celestial; entende Comum, Élfico e Silvestre, mas não fala",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -15207,7 +15207,7 @@
         },
         {
           "name": "Disparada de Bolhas",
-          "description": "Enquanto underwater, o seahorse se mover até metade seu Swim Deslocamento sem provocar Ataque de Oportunidade.",
+          "description": "Enquanto Subaquático, o seahorse se mover até metade seu Deslocamento de Natação sem provocar Ataque de Oportunidade.",
           "recharge": ""
         }
       ],
@@ -15666,7 +15666,7 @@
       "initiativeBonus": 3,
       "hp": 11,
       "hitDice": "2d8 + 2",
-      "speed": "4o f;;tl[o",
+      "speed": "12 m, Escalada 9 m",
       "abilities": {
         "str": 12,
         "dex": 16,
@@ -15735,7 +15735,7 @@
       "initiativeBonus": 3,
       "hp": 11,
       "hitDice": "2d8 + 2",
-      "speed": "1o",
+      "speed": "12 m, Escalada 12 m",
       "abilities": {
         "cha": 4,
         "str": 5,
@@ -15882,7 +15882,7 @@
       "initiativeBonus": 8,
       "hp": 255,
       "hitDice": "30d8 + 120",
-      "speed": "30ih1l,lr t. ,nou\"?o,",
+      "speed": "9 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 10,
         "dex": 16,
@@ -15931,7 +15931,7 @@
         },
         {
           "name": "Golpe de Draconic",
-          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +.l0, alcance 3 m ou alcance 36 m. Acerto: 12 (2d6 + 5) de dano cortante mais l7 (5d6) de dano ígneo, e o alvo fica com a condição Amedrontado até o início do próximo turno dele.",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 3 m ou alcance 36 m. Acerto: 12 (2d6 + 5) de dano cortante mais l7 (5d6) de dano ígneo, e o alvo fica com a condição Amedrontado até o início do próximo turno dele.",
           "recharge": ""
         },
         {
@@ -16143,7 +16143,7 @@
       "initiativeBonus": 8,
       "hp": 164,
       "hitDice": "25d8 + 52",
-      "speed": "4oil;1l,It tt' tno'\"?oo",
+      "speed": "12 m, Voo 12 m (pairar)",
       "abilities": {
         "str": 12,
         "dex": 18,
@@ -16345,12 +16345,12 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O glabrezu realiza dois ataques de Pincer e usa Pummel ou Conjuração.",
+          "description": "O glabrezu realiza dois ataques de Pinça e usa Pummel ou Conjuração.",
           "recharge": ""
         },
         {
           "name": "Pinça",
-          "description": "Jogada de Ataque Corpo a Corpo: +9, alcance I 0 m Acerto: I 6 (2d10 + 5) de dano cortante. Se o alvo é a Média ou criatura menor, ele fica com a condição Agarrado (CD para escapar '15) de um de dois pincers.",
+          "description": "Jogada de Ataque Corpo a Corpo: +9, alcance I 0 m Acerto: I 6 (2d10 + 5) de dano cortante. Se o alvo é a Média ou criatura menor, ele fica com a condição Agarrado (CD para escapar '15) de um de duas pinças.",
           "recharge": ""
         },
         {
@@ -17015,8 +17015,8 @@
           "recharge": ""
         },
         {
-          "name": "Habital Forest",
-          "description": "Crassland; Treasure: Arcana Ouro dragons trabalho para fazer o world a better place O maioria powerful de metallic dragons, estes",
+          "name": "Habitat: Floresta",
+          "description": "Campina; Treasure: Arcana Ouro dragons trabalho para fazer o world a better place O maioria powerful de metallic dragons, estes",
           "recharge": ""
         }
       ],
@@ -17300,8 +17300,8 @@
       "skills": "Percepção +7",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Exaustão, Petrificado",
-      "conditionImmunities": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Exaustão, Petrificado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 17",
       "languages": "Nenhum",
       "cr": "5",
@@ -17480,7 +17480,7 @@
       "vulnerabilities": "",
       "resistances": "Necrótico, Psíquico",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Visão Verdadeira 18 m; Percepção Passiva 14",
       "languages": "Comum mais dois outros idiomas",
       "cr": "7",
@@ -17637,7 +17637,7 @@
       "initiativeBonus": 3,
       "hp": 38,
       "hitDice": "7d8 + 7",
-      "speed": "3o jt;; 1l,l\"t''",
+      "speed": "9 m, Voo 18 m, Natação 9 m",
       "abilities": {
         "str": 15,
         "dex": 12,
@@ -17728,7 +17728,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Arcanismo +5, Enganação +4, Percepção +4,",
+      "skills": "Arcanismo +5, Enganação +4, Percepção +4",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -17879,7 +17879,7 @@
       "initiativeBonus": 6,
       "hp": 55,
       "hitDice": "10d8 + 10",
-      "speed": "1o jt;;11\"]ttt tno'\"?oo",
+      "speed": "3 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 15,
         "int": 12,
@@ -17920,7 +17920,7 @@
         },
         {
           "name": "Habitau Forest",
-          "description": "Underdark; Treasure: Qualquer Gricks são wormlike predators que explosão de hidingflailing e snapping-para consume o que quer que prey passes perto. Eles hide em cavernous crags ou amid deadfalls, o scattered ossos e possessions de past meals o apenas evidence de seu threat.",
+          "description": "Subterrâneo; Treasure: Qualquer Gricks são wormlike predators que explosão de hidingflailing e snapping-para consume o que quer que prey passes perto. Eles hide em cavernous crags ou amid deadfalls, o scattered ossos e possessions de past meals o apenas evidence de seu threat.",
           "recharge": ""
         },
         {
@@ -17942,7 +17942,7 @@
         },
         {
           "name": "PorolyzingTentocles",
-          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance '3 m Acerto: 7 (1d10 + 2) de dano perfurante. Se o alvo é a Média ou criatura menor, ele fica com a condição Agarrado (CD para escapar '12) de dois de dez tentáculos. O alvo é também submetido para o seguintes efeito. Constitution Soving Throw: CD 11. Falha: O alvo fica com a condição Envenenado e repete o salvaguarda no fim ofcada de seu turnos, encerrando o efeito em si mesmo em caso de sucesso. Após'l minuto, ele passa automaticamente. Enquanto Envenenado, o às vezes slip sobre star-faring vessels ou entrar portals heedless oftheir destination. Jogada em ou escolher a resultado do Grell Explorations table para inspire por que grells buscar passage entre realms. Gnell ExplonattoHs 1d6 Grells Travel Porque Eles São.",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance '3 m Acerto: 7 (1d10 + 2) de dano perfurante. Se o alvo é a Média ou criatura menor, ele fica com a condição Agarrado (CD para escapar '12) de dois de dez tentáculos. O alvo é também submetido para o seguintes efeito. Salvaguarda de Constituição: CD 11. Falha: O alvo fica com a condição Envenenado e repete o salvaguarda no fim ofcada de seu turnos, encerrando o efeito em si mesmo em caso de sucesso. Após'l minuto, ele passa automaticamente. Enquanto Envenenado, o às vezes slip sobre star-faring vessels ou entrar portals heedless oftheir destination. Jogada em ou escolher a resultado do Grell Explorations table para inspire por que grells buscar passage entre realms. Gnell ExplonattoHs 1d6 Grells Travel Porque Eles São.",
           "recharge": ""
         },
         {
@@ -18380,8 +18380,8 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Veneno; Enfeitiçado, Envenenado",
-      "conditionImmunities": "",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Enfeitiçado, Envenenado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 18",
       "languages": "Celestial, Comum",
       "cr": "10",
@@ -18472,7 +18472,7 @@
       "actions": [
         {
           "name": "Característica",
-          "description": "Ataques Múltiplos O blight realiza dois ataques, usando St\"rn ou Thorn Volley em qualquer combinação. Ele também usa I Vida-Draining Root. 'tl, Slom. Jogada de Ataque Corpo a Corpo: +12, alcance 3 m. Acerto: 25 (4d8 I + 7) de dano contundente. ll fnorn Volley. Jogada de Ataque à Distância: +12, alcance 18/54 m. 1j uit: zo (3d8 + 7) de dano perfurante. ll",
+          "description": "Ataques Múltiplos O blight realiza dois ataques, usando St\"rn ou Thorn Volley em qualquer combinação. Ele também usa I Vida-Draining Root. 'tl, Slom. Jogada de Ataque Corpo a Corpo: +12, alcance 3 m. Acerto: 25 (4d8 I +7) de dano contundente. ll fnorn Volley. Jogada de Ataque à Distância: +12, alcance 18/54 m. 1j uit: zo (3d8 + 7) de dano perfurante. ll",
           "recharge": ""
         },
         {
@@ -18481,7 +18481,7 @@
           "recharge": ""
         },
         {
-          "name": "Feywild folk",
+          "name": "Faéria folk",
           "description": "como centaurs e pixies-frequentemente como members de rollicking hunts entre worlds. Bros ou ANNTHTLATToN Todos-Consuming Cosmic Entropy Unleashed",
           "recharge": ""
         }
@@ -18603,7 +18603,7 @@
       "initiativeBonus": 1,
       "hp": 38,
       "hitDice": "7d8 + 7",
-      "speed": "20i:;1l\"l\"r",
+      "speed": "6 m, Voo 12 m",
       "abilities": {
         "str": 12,
         "int": 7,
@@ -18765,7 +18765,7 @@
       "initiativeBonus": 1,
       "hp": 58,
       "hitDice": "9d8 + 18",
-      "speed": "15 m Hnrr HouNo",
+      "speed": "15 m",
       "abilities": {
         "str": 17,
         "int": 6,
@@ -18870,7 +18870,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Cego, Enfeitiçado,",
+      "conditionImmunities": "Cego, Enfeitiçado",
       "senses": "Percepção às Cegas 18 m; Percepção Passiva 14",
       "languages": "entende Comum mais um outro idioma",
       "cr": "4",
@@ -19185,7 +19185,7 @@
       "initiativeBonus": -2,
       "hp": 82,
       "hitDice": "11d10 + 22",
-      "speed": "30 jhllJl 'o",
+      "speed": "9 m, Natação 9 m",
       "abilities": {
         "str": 21,
         "dex": 7,
@@ -19582,7 +19582,7 @@
       "initiativeBonus": 0,
       "hp": 75,
       "hitDice": "",
-      "speed": "3o j';tl[o 'o",
+      "speed": "9 m, Escalada 9 m",
       "abilities": {
         "str": 18,
         "dex": 10,
@@ -19650,7 +19650,7 @@
       "initiativeBonus": 7,
       "hp": 199,
       "hitDice": "19d10 + 95",
-      "speed": "3o j';11\"1' tt",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 22,
         "int": 12,
@@ -19685,7 +19685,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells. Resistência à Magia.Ihe devil tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
@@ -19698,7 +19698,7 @@
         },
         {
           "name": "Seoring Fork",
-          "description": "Jogada de Ataque Corpo a Corpo: +1 0, alcance '3 m Hiri I 5 (2d8 + 5) de dano perfurante mais 9 (2d8) de dano ígneo.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance '3 m Hiri I 5 (2d8 + 5) de dano perfurante mais 9 (2d8) de dano ígneo.",
           "recharge": ""
         },
         {
@@ -19756,7 +19756,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
-      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado,",
+      "conditionImmunities": "Cego, Enfeitiçado, Surdo, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 16",
       "languages": "Nenhum",
       "cr": "9",
@@ -19920,12 +19920,12 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O devil realiza três ataques de lce Spear. Pode substituir um ataque por um Cauda ataque. lce Speat Jogada de Ataque Corpo a Corpo ou à Distância: +.l0, alcance 1,5 m ou alcance 90,3/6 m. Acerto: 14 (2d8 + 5) de dano perfurante mais i0 (3d6) de dano gélido. Untilthe fim de seu próximo turno, o alvo não pode realizar a Ação Bônus ou Reação, seu Deslocamento decreases por 3 m, e pode se mover ou sofrer um ação em seu turno, não ambos. Acerto ou Erro: O spear magicamente retorna para o diabinho/diabo's mão imediatamente após a à distância ataque.",
+          "description": "O devil realiza três ataques de lce Spear. Pode substituir um ataque por um Cauda ataque. lce Speat Jogada de Ataque Corpo a Corpo ou à Distância: +10, alcance 1,5 m ou alcance 90,3/6 m. Acerto: 14 (2d8 + 5) de dano perfurante mais i0 (3d6) de dano gélido. Untilthe fim de seu próximo turno, o alvo não pode realizar a Ação Bônus ou Reação, seu Deslocamento decreases por 3 m, e pode se mover ou sofrer um ação em seu turno, não ambos. Acerto ou Erro: O spear magicamente retorna para o diabinho/diabo's mão imediatamente após a à distância ataque.",
           "recharge": ""
         },
         {
           "name": "Cauda",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 3 m. Acerto: '15 (3d6 + 5) de dano contundente mais 18 (ad8) de dano gélido. lce Muralha (Recarga 5). O devil conjura Muralha de lce (versão de 8º círculo), sem precisar de componentes de magia, usando Inteligência como atributo de conjuração (CD 17 para evitar). ^,]OD SAVi ----.rl *d",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 3 m. Acerto: '15 (3d6 + 5) de dano contundente mais 18 (ad8) de dano gélido. lce Muralha (Recarga 5). O devil conjura Muralha de lce (versão de 8º círculo), sem precisar de componentes de magia, usando Inteligência como atributo de conjuração (CD 17 para evitar). ^,]OD SAVi ----.rl *d",
           "recharge": ""
         }
       ],
@@ -19992,7 +19992,7 @@
           "recharge": ""
         },
         {
-          "name": "FogCloud",
+          "name": "Névoa Obscurecente",
           "description": "O mephit conjura Névoa Obscurecente, requirll ing nenhum magia components e usando Charisma como o ll atributo de conjuração. ll t-\" Breoth (Recarga 6). Salvaguarda de Constituição:",
           "recharge": "1/Dia"
         },
@@ -20079,7 +20079,7 @@
       "damageImmunities": "Ígneo, Veneno",
       "conditionImmunities": "Envenenado",
       "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica)",
-      "languages": "Comum, I nfernal",
+      "languages": "Comum, Infernal",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
@@ -20153,7 +20153,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +9, Intuição +5, Percepção +5,",
+      "skills": "Enganação +9, Intuição +5, Percepção +5",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Veneno, Psíquico",
       "damageImmunities": "",
@@ -20243,7 +20243,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Percepção às Cegas 18 m; Percepção Passiva 12",
-      "languages": "entende Dialeto Obscuro mas não fala;",
+      "languages": "Entende Dialeto Obscuro, mas não fala",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -20311,11 +20311,11 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +8, Furtividade +.l0",
+      "skills": "Percepção +8, Furtividade +10",
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Exaustão, Agarrado, Paralisado,",
+      "conditionImmunities": "Exaustão, Agarrado, Paralisado",
       "senses": "Visão no Escuro 15 m; Percepção Passiva 18",
       "languages": "Comum, Primordial (Áureo)",
       "cr": "6",
@@ -20399,8 +20399,8 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo, Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
-      "senses": "Visão no Escuro 36 m; Percepção Passiva l0",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
+      "senses": "Visão no Escuro 36 m; Percepção Passiva 10",
       "languages": "entende Comum mais dois outros idiomas",
       "cr": "16",
       "xp": 15000,
@@ -20431,7 +20431,7 @@
         },
         {
           "name": "Virote de Fiery",
-          "description": "Jogada de Ataque à Distância: +.l0, alcance 36 m. Acerto: 36 (8d8) de dano ígneo.",
+          "description": "Jogada de Ataque à Distância: +10, alcance 36 m. Acerto: 36 (8d8) de dano ígneo.",
           "recharge": ""
         },
         {
@@ -20604,7 +20604,7 @@
       "initiativeBonus": 2,
       "hp": 40,
       "hitDice": "5d8 + 18",
-      "speed": "9 m,",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 17,
         "dex": 14,
@@ -20623,7 +20623,7 @@
       },
       "skills": "Percepção +4, Furtividade +6",
       "vulnerabilities": "",
-      "resistances": "See Living Shadow",
+      "resistances": "Veja Sombra Viva",
       "damageImmunities": "Necrótico",
       "conditionImmunities": "",
       "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m",
@@ -20634,7 +20634,7 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "LivingShadory",
+          "name": "Sombra Viva",
           "description": "Enquanto em Penumbra ou Escuridão, o dragão tem Resistência para dano que não está Energia, psíquico, ou radiante.",
           "recharge": ""
         },
@@ -20984,7 +20984,7 @@
       "initiativeBonus": 14,
       "hp": 481,
       "hitDice": "26d20 + 208",
-      "speed": "9 m, Natação",
+      "speed": "6 m, Natação 18 m",
       "abilities": {
         "str": 30,
         "int": 22,
@@ -21004,10 +21004,10 @@
       "skills": "História +13, Percepção +11",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Gélido, Lightnin g",
-      "conditionImmunities": "Amedrontado, G rappled,",
+      "damageImmunities": "Gélido, Elétrico",
+      "conditionImmunities": "Amedrontado, Agarrado, Paralisado",
       "senses": "Visão Verdadeira 36 m; Percepção Passiva 21",
-      "languages": "U nderstands Abissal, Celestial, I nfernal,",
+      "languages": "Entende Abissal, Celestial, Infernal e Primordial, mas não fala; Telepatia 36 m",
       "cr": "23",
       "xp": 50000,
       "lairXp": 62000,
@@ -21053,12 +21053,12 @@
         },
         {
           "name": "Tinta Tóxica",
-          "description": "Salvaguarda de Constituição CD 23, cada criatura em uma 1S-pé Emanação originando-se de kraken enquanto estiver underwater. Falha: O alvo fica com a condição Cego e Envenenado conditions até o final de kraken's próximo turno. O kraken então se mover até seu",
+          "description": "Salvaguarda de Constituição CD 23, cada criatura em uma 1S-pé Emanação originando-se de kraken enquanto estiver Subaquático. Falha: O alvo fica com a condição Cego e Envenenado conditions até o final de kraken's próximo turno. O kraken então se mover até seu",
           "recharge": ""
         },
         {
           "name": "Deslocamento",
-          "description": "Falha ou Sucesso: O kraken não pode realizar esta ação novamente emté o início fazer próximo turno dela. [1c)D SAVE +4 +Il Coru 26 +8 +.l5",
+          "description": "Falha ou Sucesso: O kraken não pode realizar esta ação novamente emté o início fazer próximo turno dela. [1c)D SAVE +4 +Il Coru 26 +8 +15",
           "recharge": ""
         },
         {
@@ -21473,8 +21473,8 @@
       ],
       "bonusActions": [
         {
-          "name": "Watery Rusft",
-          "description": "Enquanto underwater, o ghoul se mover até metade seu Swim Deslocamento sem provocar Ataque de Oportunidade. t32 GHOLILS",
+          "name": "Ímpeto Aquático",
+          "description": "Enquanto Subaquático, o ghoul se mover até metade seu Deslocamento de Natação sem provocar Ataque de Oportunidade. t32 GHOLILS",
           "recharge": ""
         },
         {
@@ -21690,7 +21690,7 @@
       "vulnerabilities": "",
       "resistances": "Gélido",
       "damageImmunities": "Ígneo, Veneno",
-      "conditionImmunities": "Enfeitiçado, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica)",
       "languages": "entende Infernal mas não fala",
       "cr": "0",
@@ -21764,7 +21764,7 @@
       "vulnerabilities": "",
       "resistances": "Gélido, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão Verdadeira",
       "languages": "Todos",
       "cr": "21",
@@ -21812,7 +21812,7 @@
         },
         {
           "name": "Perturbar a Vida",
-          "description": "Salvaguarda de Constituição CD 20, cada criatura que não está an Morto-vivo em uma Emanação de 6 m originando-se de lich. Falha:31 (9d6) de dano necrótico. Sucesso: Metade fazer dano. Falha ou Sucesso:o lich não pode realizar esta ação novamente emté o início fazer próximo turno dela. FrighteningGaze.Fhe lich conjura Medo, usingthe mesmo atributo de conjuração como Conjuração. O lich não pode realizar esta ação novamente até que o início ofseu próximo turno. +.l0",
+          "description": "Salvaguarda de Constituição CD 20, cada criatura que não está an Morto-vivo em uma Emanação de 6 m originando-se de lich. Falha:31 (9d6) de dano necrótico. Sucesso: Metade fazer dano. Falha ou Sucesso:o lich não pode realizar esta ação novamente emté o início fazer próximo turno dela. FrighteningGaze.Fhe lich conjura Medo, usingthe mesmo atributo de conjuração como Conjuração. O lich não pode realizar esta ação novamente até que o início ofseu próximo turno. +10",
           "recharge": ""
         },
         {
@@ -22102,7 +22102,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 14",
-      "languages": "Dracon ic, Primordial (Terrano)",
+      "languages": "Dracônico, Primordial (Terrano)",
       "cr": "4",
       "xp": 1100,
       "lairXp": null,
@@ -22138,7 +22138,7 @@
       "bonusActions": [
         {
           "name": "Investida",
-          "description": "O lizardfolk se mover até seu Deslocamento ou Swim Deslocamento em linha reta em direção a an inimigo que possa ver. tJa il LIZARDFOLK rgz Macns Mágico Scholars e Spellcasters",
+          "description": "O lizardfolk se mover até seu Deslocamento ou Deslocamento de Natação em linha reta em direção a an inimigo que possa ver. tJa il LIZARDFOLK rgz Macns Mágico Scholars e Spellcasters",
           "recharge": ""
         }
       ],
@@ -22345,7 +22345,7 @@
       "damageImmunities": "Ígneo, Veneno",
       "conditionImmunities": "Exaustão, Envenenado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
-      "languages": "Primordial (l gnan, Terrano)",
+      "languages": "Primordial (Ígneo, Terrano)",
       "cr": "1/2",
       "xp": 100,
       "lairXp": null,
@@ -22434,7 +22434,7 @@
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
-      "languages": "Primordial (l gnan)",
+      "languages": "Primordial (Ígneo)",
       "cr": "1/2",
       "xp": 100,
       "lairXp": null,
@@ -22641,7 +22641,7 @@
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Elétrico",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
       "languages": "entende Abissal mas não fala",
       "cr": "1",
@@ -22814,13 +22814,13 @@
           "recharge": ""
         },
         {
-          "name": "Elemental Restoration",
+          "name": "Restauração Elemental",
           "description": "Se o marid morra fora o",
           "recharge": ""
         },
         {
           "name": "Plano Elemental da Água",
-          "description": "seu corpo dissolves para brine, e ele ganha a novo corpo em 1d4 dias, revivendo com todos seus Pontos de Vida algum lugar no Plane de Água.",
+          "description": "seu corpo dissolves para brine, e ele ganha a novo corpo em 1d4 dias, revivendo com todos seus Pontos de Vida algum lugar no Plano Elemental da Água.",
           "recharge": ""
         },
         {
@@ -22864,7 +22864,7 @@
       "bonusActions": [
         {
           "name": "Característica",
-          "description": "MistyVeil (Recarga 5-5J. O marid conjura FogCloud, usando o mesmo atributo de conjuração de Conjuração. M,q.nro Genie de Água Habitaü Coastal, Planar (Elemental Plane de Água), U nderwater; Treasure: Rel ics Marids surge com o poder de seas, usando ele para manipulate o waves ou criar água. Estes genies typically dwell em ou perto bomorra de água. Enquanto gentle marids fazer homes amid springs, oases, e serene pools, tempestuous marids inhabit sea stacks, whirlpools, e trcadaerous coasts. Marids vary em aparência, seu bomorra refletindo o colors de waves enquanto distinctive fins e scales accent seu features. Marids lend seu poderes e knowledge de seas para aqueles quem defender o marids'watery realms ou quem offer eles pleasing gifts. Marids appreciate rare aquatic treasures, como colorful pearls, shell instruments, ou delicacies de distant seas. Marids hail do Elemental Plane de Água, onde eles live em wondrous homes drifting amid o endless ocean. Among estes é o Citadel de Dez Thousand Pearls-a coral Esfera studded com dozens de domed theaters e libraries-e o airfilled, cosmopolitan City de Glass. MARID 2O3 *",
+          "description": "Véu Nebuloso (Recarga 5-5J. O marid conjura Névoa Obscurecente, usando o mesmo atributo de conjuração de Conjuração. M,q.nro Genie de Água Habitat: Costeiro, Planar (Elemental Plano Elemental da Água), Subaquático; Treasure: Relíquias Marids surge com o poder de seas, usando ele para manipulate o waves ou criar água. Estes genies typically dwell em ou perto bomorra de água. Enquanto gentle marids fazer homes amid springs, oases, e serene pools, tempestuous marids inhabit sea stacks, whirlpools, e trcadaerous coasts. Marids vary em aparência, seu bomorra refletindo o colors de waves enquanto distinctive fins e scales accent seu features. Marids lend seu poderes e knowledge de seas para aqueles quem defender o marids'watery realms ou quem offer eles pleasing gifts. Marids appreciate rare aquatic treasures, como colorful pearls, shell instruments, ou delicacies de distant seas. Marids hail do Elemental Plano Elemental da Água, onde eles live em wondrous homes drifting amid o endless ocean. Among estes é o Citadel de Dez Thousand Pearls-a coral Esfera studded com dozens de domed theaters e libraries-e o airfilled, cosmopolitan City de Glass. MARID 2O3 *",
           "recharge": ""
         }
       ],
@@ -22947,7 +22947,7 @@
         },
         {
           "name": "Poct Blade",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: '10 (ldl0 + 5) de dano cortante mais 7 (2d6) de dano necrótico.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: '10 (ldl0 + 5) de dano cortante mais 7 (2d6) de dano necrótico.",
           "recharge": ""
         },
         {
@@ -23241,7 +23241,7 @@
       "initiativeBonus": 2,
       "hp": 45,
       "hitDice": "6d10 + 12",
-      "speed": "lo",
+      "speed": "3 m, Natação 12 m",
       "abilities": {
         "str": 18,
         "con": 15,
@@ -23326,7 +23326,7 @@
       "type": "Corruptor",
       "subtype": "Yugoloth",
       "alignment": "Neutro e Mau",
-      "habitat": "Planar (Cehen na)",
+      "habitat": "Planar (Gehenna)",
       "treasure": "Armamentos",
       "source": "Monster Manual 2024",
       "ac": 18,
@@ -23365,7 +23365,7 @@
       "traits": [
         {
           "name": "Restauração Diabólica",
-          "description": "Se o mezzoloth morra fora Cehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Cehenna. Resistência à Magia,O mezzoloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
+          "description": "Se o mezzoloth morra fora Gehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Gehenna. Resistência à Magia,O mezzoloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
@@ -23461,7 +23461,7 @@
         {
           "name": "Adhesive",
           "description": "O mimic adheres para qualquer coisa que toca ele. A Enorme ou criatura menor adhered para o mimic fica com a condição Agarrado (CD 13 para escapar). Atributo testes feito para escapar este grapple têm Desvantagem.",
-          "recharge": "Object Form Only"
+          "recharge": "Object apenas nessa forma"
         }
       ],
       "actions": [
@@ -23532,7 +23532,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 16",
-      "languages": "Dialeto Obscuro, Subcomum;",
+      "languages": "Dialeto Obscuro, Subcomum; Telepatia 36 m",
       "cr": "7",
       "xp": 2900,
       "lairXp": null,
@@ -23616,7 +23616,7 @@
       "damageImmunities": "Psíquico",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão no Escuro",
-      "languages": "Dialeto Obscuro, U ndercommon;",
+      "languages": "Dialeto Obscuro, Subcomum; Telepatia 36 m",
       "cr": "11",
       "xp": 7200,
       "lairXp": null,
@@ -23911,7 +23911,7 @@
       "initiativeBonus": 2,
       "hp": 5,
       "hitDice": "1d8 + 1",
-      "speed": "30i:t]I\"l\"t",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 10,
         "dex": 14,
@@ -24022,12 +24022,12 @@
       "actions": [
         {
           "name": "Característica",
-          "description": "ll uultiattack O modron realiza cinco Slam ataques ou ll cinco Electrical Discharge ataques. Slr. Jogada de Ataque Corpo a Corpo: +4,alcance 1,5 m. Acerto: 5 (1d5 + 2) ll rorce dano. ll,t\"\"rr,\"ot Dischorge. Jogada de Ataque à Distância: +4, alcance ll tzo rt. Hir; 5 (1d6 + 2) Lightnin gdamage. il",
+          "description": "Ataques Múltiplos. O modron realiza cinco Slam ataques ou ll cinco Electrical Discharge ataques. Slr. Jogada de Ataque Corpo a Corpo: +4,alcance 1,5 m. Acerto: 5 (1d5 + 2) ll de dano energético. ll,t\"\"rr,\"ot Dischorge. Jogada de Ataque à Distância: +4, alcance ll tzo rt. Hir; 5 (1d6 + 2) de dano elétrico. il",
           "recharge": ""
         },
         {
           "name": "Parulysis Gas",
-          "description": "Constitution Soving Throws: CD ll, cada criatura em um Cone de 9 m. Falha: ll rhe alvo fica com a condição Paralisado e repete ll o salvaguarda no fim ofcada ofits turnos, ending o efll fect em si mesmo em caso de sucesso. Após I minuto, ele passa ll automaticamente. Dtx 14 +2 Cor.r 12 +l +l.36 m; Passive Percepção 12",
+          "description": "Salvaguarda de Constituição: CD 11, cada criatura em um Cone de 9 m. Falha: ll rhe alvo fica com a condição Paralisado e repete ll o salvaguarda no fim ofcada ofits turnos, ending o efll fect em si mesmo em caso de sucesso. Após I minuto, ele passa ll automaticamente. Dtx 14 +2 Cor.r 12 +l +l.36 m; Passive Percepção 12",
           "recharge": "Recarga 5-6"
         },
         {
@@ -24067,7 +24067,7 @@
       "initiativeBonus": 2,
       "hp": 22,
       "hitDice": "4d8 + 4",
-      "speed": "30 ikt]l\"l'",
+      "speed": "9 m, Voo 9 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -24379,7 +24379,7 @@
       "vulnerabilities": "Ígneo",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
       "languages": "Comum mais dois outros idiomas",
       "cr": "3",
@@ -24452,7 +24452,7 @@
       "vulnerabilities": "Ígneo",
       "resistances": "",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão Verdadeira 15 m; Percepção Passiva 19",
       "languages": "Comum mais três outros idiomas",
       "cr": "15",
@@ -24725,8 +24725,8 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "",
-      "damageImmunities": "Envenenado",
-      "conditionImmunities": "Cego, Enfeitiçado, Amedrontado,",
+      "damageImmunities": "",
+      "conditionImmunities": "Cego, Enfeitiçado, Amedrontado, Envenenado",
       "senses": "Percepção às Cegas 9 m; Percepção Passiva 8",
       "languages": "Telepatia 9 m",
       "cr": "1",
@@ -24900,7 +24900,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 3 m. Acerto: l6 (2d.l0 + 5) de dano cortante mais 11 (2d10) de dano de energia.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 3 m. Acerto: l6 (2d.l0 + 5) de dano cortante mais 11 (2d10) de dano de energia.",
           "recharge": ""
         },
         {
@@ -24912,7 +24912,7 @@
       "bonusActions": [
         {
           "name": "Nimbo do Horror",
-          "description": "Salvaguarda de Sabedoria CD 15, cada criatura em uma I5-pé Emanação originando-se de nalfeshnee. Falha:28 (8d6) de dano psíquico, e o alvo fica com a condição Amedrontado por I minuto, até ele sofre dano, ou até ele termina seu turno com o nalfeshnee fora de Linha de visão. Sucesso:O alvo é imune a este nalfeshnee's Horror Nimbus por 24 horas. Reecrrorus Pursuit.Gatilho: Outro criatura o nalfeshnee pode ver encerra seu mover a até.36 m de nalfeshnee. Resposta: O nalfeshnee usa Teletransporte, mas seu destination espaço deve ser a até 3 m de criatura que disparou o gatilho. Nllresn ru er +11 a NarrnsHNEE Demon de Intimidation e Hopelessness Habitau Planar (Abyss); Treasure: Relics Nalfeshnees buscar para dominate todos eles encontro.",
+          "description": "Salvaguarda de Sabedoria CD 15, cada criatura em uma I5-pé Emanação originando-se de nalfeshnee. Falha:28 (8d6) de dano psíquico, e o alvo fica com a condição Amedrontado por I minuto, até ele sofre dano, ou até ele termina seu turno com o nalfeshnee fora de Linha de visão. Sucesso:O alvo é imune a este nalfeshnee's Horror Nimbus por 24 horas. REAÇÕES Pursuit.Gatilho: Outro criatura o nalfeshnee pode ver encerra seu mover a até.36 m de nalfeshnee. Resposta: O nalfeshnee usa Teletransporte, mas seu destination espaço deve ser a até 3 m de criatura que disparou o gatilho. Nllresn ru er +11 a NarrnsHNEE Demon de Intimidation e Hopelessness Habitau Planar (Abyss); Treasure: Relics Nalfeshnees buscar para dominate todos eles encontro.",
           "recharge": "Recarga 5-6"
         }
       ],
@@ -25033,7 +25033,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado",
       "senses": "Visão no Escuro 36 m; Percepção Passiva 15",
-      "languages": "Abissal, Comum, I nfernal, Pri mord ial",
+      "languages": "Abissal, Comum, Infernal, Primordial",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -25110,7 +25110,7 @@
       "initiativeBonus": 2,
       "hp": 68,
       "hitDice": "8d10 + 24",
-      "speed": "60 iI1l\"l\"r' tno'\"?oo,ou,",
+      "speed": "18 m, Voo 27 m (pairar)",
       "abilities": {
         "str": 18,
         "dex": 15,
@@ -25133,7 +25133,7 @@
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
       "senses": "Percepção Passiva 11",
-      "languages": "entende Abissal, Comum, e",
+      "languages": "Entende Abissal, Comum e Infernal, mas não fala",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
@@ -25338,7 +25338,7 @@
       "type": "Aberração",
       "subtype": "",
       "alignment": "Neutro",
-      "habitat": "Planar (Cehen na)",
+      "habitat": "Planar (Gehenna)",
       "treasure": "Armamentos",
       "source": "Monster Manual 2024",
       "ac": 15,
@@ -25383,7 +25383,7 @@
         },
         {
           "name": "Garra",
-          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 ('ld'|0 + 3) de dano cortante.",
+          "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 ('ld'|0 +3) de dano cortante.",
           "recharge": ""
         },
         {
@@ -25434,7 +25434,7 @@
       "initiativeBonus": 4,
       "hp": 146,
       "hitDice": "15d10 + 64",
-      "speed": "12 m.' t]l,lo tt",
+      "speed": "12 m, Voo 18 m",
       "abilities": {
         "str": 20,
         "dex": 11,
@@ -25464,8 +25464,8 @@
       "proficiencyBonus": 4,
       "traits": [
         {
-          "name": "Fiendish Restoration",
-          "description": "Se o nycaloth morra fora Cehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Cehenna.",
+          "name": "Restauração Diabólica",
+          "description": "Se o nycaloth morra fora Gehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Gehenna.",
           "recharge": ""
         }
       ],
@@ -25535,7 +25535,7 @@
       "vulnerabilities": "",
       "resistances": "Ácido",
       "damageImmunities": "Elétrico, Cortante",
-      "conditionImmunities": "Enfeitiçado, Surdo,",
+      "conditionImmunities": "Enfeitiçado, Surdo",
       "senses": "Percepção às Cegas 18 m; Percepção Passiva 8",
       "languages": "Nenhum",
       "cr": "2",
@@ -25621,7 +25621,7 @@
       "actions": [
         {
           "name": "Tentáculos",
-          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: l de dano contundente. REecrrorus lnk Nuvem (1/Dia). Gatilho: A criatura termina seu turno a até 1,5 m de octopus enquanto underwater. Resposta: O octopus libera ink que fills a 1,5 m Cubo centrado nela mesma, e o octopus se mover até seu Swim",
+          "description": "Jogada de Ataque Corpo a Corpo: +4, alcance 1,5 m. Acerto: l de dano contundente. REAÇÕES Nuvem de Tinta (1/Dia). Gatilho: A criatura termina seu turno a até 1,5 m de octopus enquanto Subaquático. Resposta: O octopus libera ink que fills a 1,5 m Cubo centrado nela mesma, e o octopus se mover até seu Swim",
           "recharge": ""
         },
         {
@@ -25855,7 +25855,7 @@
           "recharge": ""
         },
         {
-          "name": "Habital Forest",
+          "name": "Habitat: Floresta",
           "description": "Urban; Treasure: Armaments Oni são elusive entities que inhabit escuro forests e outro wildernesses. By mudança de forma para o forma de an innocent ou movendo-se invisibly, oni encroach em communities e lonely roads. Eles frequently harass people de faith, testing o limits de seu piousness, ou torment selfish people, punishing eles por seu wickedness. Wise communities frequentemente têm guardian statues, annual rituals, ou local superstitions meant para manter oni em bay. In rare cases, an oni pode gradually befriend tal communities e proteger eles de outro threats por generations. Oni torment villages que não pay eles ou outro sobrenatural força respect. Jogada em ou escolher a resultado do Oni Troubles table para inspire como an oni menaces tal communities. ONr TnoueLes 1d4 O OniTorments People By. I Charming people para perform nasty tricks. 2 Claiming a bridge, gate, shrine, ou trail e trying para eat qualquer um quem comes perto. 3 Luring outro monsters para o settlement. 4 Playing drums que manter todos acordado. Otl I I d Ele N Ele vr / 11,r-' l i",
           "recharge": ""
         }
@@ -25887,7 +25887,7 @@
       "initiativeBonus": 0,
       "hp": 119,
       "hitDice": "14d10 + 42",
-      "speed": "3o jt;;1l\"l\"t'tno'\"?oo",
+      "speed": "9 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 19,
         "dex": 11,
@@ -26333,7 +26333,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Percepção Passiva 16",
-      "languages": "entende Celestial, Comum, Élfico,",
+      "languages": "Entende Celestial, Comum, Élfico e Silvestre, mas não fala",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -26463,7 +26463,7 @@
         "wis": 7,
         "cha": null
       },
-      "skills": "Acrobacia +.l0, Atletismo +4, Percepção +5,",
+      "skills": "Acrobacia +10, Atletismo +4, Percepção +5",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -26488,7 +26488,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "O performer conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 15 para evitar): À Vontade: Menor lllusion, Prestidigitotion 1/Dia: Riso Histérico de Tasha (versão de 3º círculo) Performance +.l3, Stealth +9",
+          "description": "O performer conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Carisma como atributo de conjuração (CD 15 para evitar): À Vontade: Menor lllusion, Prestidigitotion 1/Dia: Riso Histérico de Tasha (versão de 3º círculo) Performance +13, Stealth +9",
           "recharge": ""
         },
         {
@@ -26617,7 +26617,7 @@
       "initiativeBonus": 3,
       "hp": 33,
       "hitDice": "6d8 + 6",
-      "speed": "20 iht]ll'",
+      "speed": "6 m, Voo 18 m",
       "abilities": {
         "str": 16,
         "dex": 12,
@@ -27037,7 +27037,7 @@
         },
         {
           "name": "Charme do Capitão",
-          "description": "W isdom Saving Th row: CD'14, um ll criatura o pirata que possa ver a até 9 m. Falha:O ll alvo fica com a condição Enfeitiçado até que o início de thö ll pirate's próximo turno. lt REecrrorus",
+          "description": "W isdom Saving Th row: CD'14, um ll criatura o pirata que possa ver a até 9 m. Falha:O ll alvo fica com a condição Enfeitiçado até que o início de thö ll pirate's próximo turno. lt REAÇÕES",
           "recharge": ""
         },
         {
@@ -27062,7 +27062,7 @@
         },
         {
           "name": "Scimitor",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: l6 (3d6 + 6) de dano cortante mais 7 (2d6) de dano de veneno, e o alvo sofre uma das seguintes efeitos de pirate à sua escolha:",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: l6 (3d6 + 6) de dano cortante mais 7 (2d6) de dano de veneno, e o alvo sofre uma das seguintes efeitos de pirate à sua escolha:",
           "recharge": ""
         },
         {
@@ -27077,7 +27077,7 @@
         },
         {
           "name": "Pistola",
-          "description": "Jogada de Ataque à Distância: +.l0, alcance 9/27 m. Acerto: 28 (4d10 + 6) de dano perfurante.",
+          "description": "Jogada de Ataque à Distância: +10, alcance 9/27 m. Acerto: 28 (4d10 + 6) de dano perfurante.",
           "recharge": ""
         }
       ],
@@ -27204,7 +27204,7 @@
       "initiativeBonus": 14,
       "hp": 337,
       "hitDice": "27d10 + 189",
-      "speed": "9 m.'",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 26,
         "dex": 14,
@@ -27239,7 +27239,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu corpo disaparece em sulfurous fumaça, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells.",
           "recharge": ""
         },
@@ -27400,7 +27400,7 @@
       "initiativeBonus": 10,
       "hp": 262,
       "hitDice": "21d10 + 147",
-      "speed": "4of;:11\"]rr t,. ,no,\"ull,",
+      "speed": "12 m, Voo 36 m (pairar)",
       "abilities": {
         "dex": 20,
         "int": 19,
@@ -27417,7 +27417,7 @@
         "wis": 11,
         "cha": null
       },
-      "skills": "Percepção +ll",
+      "skills": "Percepção +11",
       "vulnerabilities": "",
       "resistances": "Radiante",
       "damageImmunities": "",
@@ -27667,9 +27667,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Comum mais um outro idioma",
       "cr": "2",
@@ -27979,7 +27979,7 @@
       "initiativeBonus": 2,
       "hp": 10,
       "hitDice": "3d4 + 3",
-      "speed": "15lt;1li\"t",
+      "speed": "4,5 m, Voo 18 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -28106,7 +28106,7 @@
         },
         {
           "name": "Mordida",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l4, alcance 3 m Hirj 22 (3d8 + 9) de dano perfurante. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 19 para escapar), e ele fica com a condição Contido até que o agarrão termine.",
+          "description": "Jogada de Ataque Corpo a Corpo: +14, alcance 3 m Hirj 22 (3d8 + 9) de dano perfurante. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 19 para escapar), e ele fica com a condição Contido até que o agarrão termine.",
           "recharge": ""
         },
         {
@@ -28497,7 +28497,7 @@
         "cha": null
       },
       "skills": "Enganação +10, Intuição +8, Percepção +8",
-      "vulnerabilities": "Perfurante damage de armas empunhadas",
+      "vulnerabilities": "Perfurante de armas empunhadas por criaturas Boas",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
@@ -28519,7 +28519,7 @@
           "recharge": ""
         },
         {
-          "name": "Nine Hells",
+          "name": "Nove Infernos",
           "description": "seu bodyturns para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar no Nove Hells.",
           "recharge": ""
         }
@@ -28541,7 +28541,7 @@
           "recharge": ""
         },
         {
-          "name": "Habital Hill",
+          "name": "Habitat: Colina",
           "description": "Mountain; Treasure: Qualquer Red dragons sofrer o que quer que eles desire e queimar para ash qualquer coisa que stands em seu maneira. Estes chromatic dragons endlessly desire mais-mais mágico, territory, treasure, ou o que quer que else inflames seu cruel ambitions.",
           "recharge": ""
         }
@@ -28710,7 +28710,7 @@
       "initiativeBonus": 2,
       "hp": 75,
       "hitDice": "10d8 + 30",
-      "speed": "30il;.,Ht ro n., t'r,,:::,;\",",
+      "speed": "9 m, Escalada 9 m, Voo 18 m",
       "abilities": {
         "str": 10,
         "dex": 10,
@@ -29015,7 +29015,7 @@
       "vulnerabilities": "",
       "resistances": "Necrótico, Psíquico",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
       "languages": "Comum mais um outro idioma",
       "cr": "5",
@@ -29309,7 +29309,7 @@
       "initiativeBonus": 5,
       "hp": 93,
       "hitDice": "11d10 + 33",
-      "speed": "1o lt;:tlro 'o",
+      "speed": "3 m, Escalada 3 m",
       "abilities": {
         "str": 18,
         "dex": 8,
@@ -29445,7 +29445,7 @@
         },
         {
           "name": "Antennae",
-          "description": "O rust monster alvos um não mágico metal objeto-armadura ou a arma-vestido ou carregado por a criatura a até 1,5 m de si mesmo. Salvaguarda de Destreza: CD ll, a criatura com o objeto. Falha: O objeto sofre a -1 penalidade para o CA ele offers (armadura) ou para seu jogada de ataques (arma). Armadura é destruído se o penalidade reduz seu CA para.l0, e a arma é destruído se seu penalidade rcadaes -5. O penalidade pode ser removido por conjurando o Consertar magia no armadura ou weaPon. Destroy Metol.O rust monster toca a não mágico metal objeto a até 1,5 m de si mesmo que não está sendo vestido ou carregado. O touch destrói a l-pé Cubo de objeto. Reecrrorus",
+          "description": "O rust monster alvos um não mágico metal objeto-armadura ou a arma-vestido ou carregado por a criatura a até 1,5 m de si mesmo. Salvaguarda de Destreza: CD ll, a criatura com o objeto. Falha: O objeto sofre a -1 penalidade para o CA ele offers (armadura) ou para seu jogada de ataques (arma). Armadura é destruído se o penalidade reduz seu CA para.l0, e a arma é destruído se seu penalidade rcadaes -5. O penalidade pode ser removido por conjurando o Consertar magia no armadura ou weaPon. Destroy Metol.O rust monster toca a não mágico metal objeto a até 1,5 m de si mesmo que não está sendo vestido ou carregado. O touch destrói a l-pé Cubo de objeto. REAÇÕES",
           "recharge": ""
         },
         {
@@ -29747,7 +29747,7 @@
       "initiativeBonus": 0,
       "hp": 22,
       "hitDice": "",
-      "speed": "9 m, Natação +0 m",
+      "speed": "9 m, Natação 12 m",
       "abilities": {
         "str": 13,
         "dex": 11,
@@ -29807,7 +29807,7 @@
       "bonusActions": [
         {
           "name": "AquoticChorge",
-          "description": "O sahuagin swims até seu Swim Deslocamento em linha reta em direção a an inimigo que possa ver. 26+ SAHUAGIN 'F II SenuacrN Pnrrsr Sahuagin priests serve o irá de Sekolah ou outro fiendish masters. Eles direct e support outro sahuagin, e eles consider todo combatant que",
+          "description": "O sahuagin swims até seu Deslocamento de Natação em linha reta em direção a an inimigo que possa ver. 26+ SAHUAGIN 'F II SenuacrN Pnrrsr Sahuagin priests serve o irá de Sekolah ou outro fiendish masters. Eles direct e support outro sahuagin, e eles consider todo combatant que",
           "recharge": ""
         }
       ],
@@ -29860,7 +29860,7 @@
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
-      "languages": "Primordial (l gnan)",
+      "languages": "Primordial (Ígneo)",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -30032,7 +30032,7 @@
         },
         {
           "name": "FlomeTrident",
-          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +.l2, alcance 1,5 m ou alcance 9/27 m. Acerto: 16 (2dS + 7) de dano perfurante mais 14 (4d6) de dano ígneo. Acerto ou Erro: O trident magicamente retorna para o salamander's mão imediatamente após a à distância ataque. lnferno Blost (Recarga 5-6). Salvaguarda de Destreza CD 18, cada criatura em uma de 9 m de raio Esfera centered na ponto o salamander que possa ver a até.36 m. Falha:35 (.l0d6) de dano ígneo, e o alvo inicia queimando, sofrendo 5 (f df 0) de dano ígneo nenhum início de cada um de seus turnos em vez disso de normal queimando dano. O alvo ganha I Exaustão nível sempre que ele sofre este queimando dano. Sucesso: Metade fazer dano apenas.",
+          "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +12, alcance 1,5 m ou alcance 9/27 m. Acerto: 16 (2dS + 7) de dano perfurante mais 14 (4d6) de dano ígneo. Acerto ou Erro: O trident magicamente retorna para o salamander's mão imediatamente após a à distância ataque. lnferno Blost (Recarga 5-6). Salvaguarda de Destreza CD 18, cada criatura em uma de 9 m de raio Esfera centered na ponto o salamander que possa ver a até.36 m. Falha:35 (.l0d6) de dano ígneo, e o alvo inicia queimando, sofrendo 5 (f df 0) de dano ígneo nenhum início de cada um de seus turnos em vez disso de normal queimando dano. O alvo ganha I Exaustão nível sempre que ele sofre este queimando dano. Sucesso: Metade fazer dano apenas.",
           "recharge": ""
         }
       ],
@@ -30240,7 +30240,7 @@
       "type": "Constructo",
       "subtype": "",
       "alignment": "Caótico e Mau",
-      "habitat": "Farmland, Rural",
+      "habitat": "Terras Agrícolas, Rural",
       "treasure": "Nenhum",
       "source": "Monster Manual 2024",
       "ac": 11,
@@ -30269,7 +30269,7 @@
       "vulnerabilities": "Ígneo",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Comum mais um outro idioma",
       "cr": "1",
@@ -30450,7 +30450,7 @@
       "type": "Humanoide",
       "subtype": "",
       "alignment": "Neutro",
-      "habitat": "Coasta l, U nde rwate r",
+      "habitat": "Costeiro, Subaquático",
       "treasure": "Arcano",
       "source": "Monster Manual 2024",
       "ac": 13,
@@ -30531,7 +30531,7 @@
       "initiativeBonus": 1,
       "hp": 52,
       "hitDice": "7d8 + 21",
-      "speed": "9 m, Natação +0 m",
+      "speed": "9 m, Natação 12 m",
       "abilities": {
         "str": 16,
         "cha": 13,
@@ -30699,7 +30699,7 @@
       "vulnerabilities": "Radiante",
       "resistances": "Ácido, Gélido, Ígneo, Elétrico, Trovejante",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Exaustão, Amedrontado,",
+      "conditionImmunities": "Exaustão, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "1/2",
@@ -30758,7 +30758,7 @@
       "initiativeBonus": 3,
       "hp": 66,
       "hitDice": "12d8 + 12",
-      "speed": "9 m, ,]1,:o ot ,nor\"?o,",
+      "speed": "9 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 1,
         "int": 14,
@@ -30777,9 +30777,9 @@
       },
       "skills": "Furtividade +7",
       "vulnerabilities": "Radiante",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Exaustão, Agarrado,",
+      "conditionImmunities": "Exaustão, Agarrado",
       "senses": "Visão no Escuro",
       "languages": "Abissal; Telepatia 36 m",
       "cr": "4",
@@ -30923,7 +30923,7 @@
       "initiativeBonus": -1,
       "hp": 110,
       "hitDice": "13d10 + 39",
-      "speed": "30 ilt:\"I 'o",
+      "speed": "9 m, Natação 6 m",
       "abilities": {
         "con": 17,
         "cha": 15,
@@ -31028,7 +31028,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m",
       "languages": "entende comandos dados em qualquer idioma",
       "cr": "7",
@@ -31448,7 +31448,7 @@
         },
         {
           "name": "Metade do dano apenas",
-          "description": "Falha ou Sucesso: Sendo underwater não grant Resistência para este de dano ígneo. lrr ]0 +0 +0 Wrs l0 +0 Cxn ll +0 +0 Tnn TS ll sthution Savin.g.Throw; CD ll, cada criatura em uma S-pé",
+          "description": "Falha ou Sucesso: Sendo Subaquático não grant Resistência para este de dano ígneo. lrr ]0 +0 +0 Wrs l0 +0 Cxn ll +0 +0 Tnn TS ll sthution Savin.g.Throw; CD ll, cada criatura em uma S-pé",
           "recharge": ""
         },
         {
@@ -31489,7 +31489,7 @@
       "initiativeBonus": 20,
       "hp": 297,
       "hitDice": "22d10 + 176",
-      "speed": "50 iI1l,]t\"'' tno\"nll,,ou,",
+      "speed": "15 m, Voo 45 m (pairar)",
       "abilities": {
         "str": 26,
         "dex": 22,
@@ -31506,11 +31506,11 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Percepção +.l4",
+      "skills": "Percepção +14",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno, Radiante",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão Verdadeira 36 m; Percepção Passiva 24",
       "languages": "Todos; Telepatia 36 m",
       "cr": "21",
@@ -31605,7 +31605,7 @@
       "initiativeBonus": 2,
       "hp": 45,
       "hitDice": "7d8 + 14",
-      "speed": "5 *;:i",
+      "speed": "1,5 m, Voo 9 m (pairar)",
       "abilities": {
         "str": 8,
         "dex": 14,
@@ -31628,7 +31628,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Exaustão, Caído",
       "senses": "Visão no Escuro",
-      "languages": "Dialeto Obscuro, U ndercommon;",
+      "languages": "Dialeto Obscuro, Subcomum; Telepatia 36 m",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
@@ -31704,9 +31704,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "entende Comum mais um outro idioma",
       "cr": "1",
@@ -31764,7 +31764,7 @@
       "initiativeBonus": 10,
       "hp": 170,
       "hitDice": "20d10 + 60",
-      "speed": "12 m.' t*:'n",
+      "speed": "12 m, Voo 18 m",
       "abilities": {
         "str": 18,
         "dex": 15,
@@ -31781,7 +31781,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Arcanismo +12, História +12, Percepção +8,",
+      "skills": "Arcanismo +12, História +12, Percepção +8",
       "vulnerabilities": "",
       "resistances": "Necrótico, Radiante",
       "damageImmunities": "Psíquico",
@@ -31882,7 +31882,7 @@
       },
       "skills": "Arcanismo +9, Percepção +12, Religião +15",
       "vulnerabilities": "",
-      "resistances": "N ecrotic, Radiante",
+      "resistances": "Necrótico, Radiante",
       "damageImmunities": "Psíquico",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão Verdadeira",
@@ -32257,7 +32257,7 @@
         },
         {
           "name": "Habitau Forest",
-          "description": "Planar (Feywild); Treasure: Armaments Sprites dwell em mystical forests touched por o mágico de Feywild, vivo peacefully com maioria outro Fada e friencerra de nature. Estes pé-tall spirits de nature resemble elves com exaggerated, whimsical features e gossamer asas. Sprites pode sentido o innate goodness ou wickedness de outras criaturas. Aqueles que entrar seu realms com bom intentions pode ser treated para miúdo feasts e celebrations. O wicked face nasty tricks e bold ambushes no mãos de invisível sprite defenders. Estes woodland guardians enchant o arrows de seu miúdo bows com charming mágico que pode pierce o coração de fiercest foe. Sprites oppose qualquer criaturas que buscar para harm places de natural mágico e beauty. Este pode colocar eles para conflict com iria-ser settlers, monsters like ettercaps, e despoilers como goblinoids e hags. Eles frequently aid outro bom criaturas de forest, incluindo treants e unicorns, em defendendo seu homes. Spnrre",
+          "description": "Planar (Faéria); Treasure: Armaments Sprites dwell em mystical forests touched por o mágico de Faéria, vivo peacefully com maioria outro Fada e friencerra de nature. Estes pé-tall spirits de nature resemble elves com exaggerated, whimsical features e gossamer asas. Sprites pode sentido o innate goodness ou wickedness de outras criaturas. Aqueles que entrar seu realms com bom intentions pode ser treated para miúdo feasts e celebrations. O wicked face nasty tricks e bold ambushes no mãos de invisível sprite defenders. Estes woodland guardians enchant o arrows de seu miúdo bows com charming mágico que pode pierce o coração de fiercest foe. Sprites oppose qualquer criaturas que buscar para harm places de natural mágico e beauty. Este pode colocar eles para conflict com iria-ser settlers, monsters like ettercaps, e despoilers como goblinoids e hags. Eles frequently aid outro bom criaturas de forest, incluindo treants e unicorns, em defendendo seu homes. Spnrre",
           "recharge": ""
         }
       ],
@@ -32608,7 +32608,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro",
       "languages": "entende Comum mais dois outros idiomas",
       "cr": "10",
@@ -32630,7 +32630,7 @@
         },
         {
           "name": "Pancada",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: I 5 (2d8 + 6) de dano contundente mais 9 (2d8) de dano de energia.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: I 5 (2d8 + 6) de dano contundente mais 9 (2d8) de dano de energia.",
           "recharge": ""
         },
         {
@@ -32770,7 +32770,7 @@
       "initiativeBonus": 3,
       "hp": 71,
       "hitDice": "13d8 + 13",
-      "speed": "3ojt;:t]l,it ot",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 8,
         "dex": 17,
@@ -32787,7 +32787,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +9, Intuição +5, Percepção +5,",
+      "skills": "Enganação +9, Intuição +5, Percepção +5",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Veneno, Psíquico",
       "damageImmunities": "",
@@ -32880,8 +32880,8 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
-      "damageImmunities": "Ch armed, Amedrontado, C rap p led, Paralisado,",
-      "conditionImmunities": "",
+      "damageImmunities": "",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado",
       "senses": "Percepção às Cegas 15 m; Percepção Passiva 11",
       "languages": "Nenhum",
       "cr": "1/4",
@@ -32950,7 +32950,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Percepção às Cegas 9 m; Percepção Passiva 10",
       "languages": "entende Comum mas não fala",
       "cr": "3",
@@ -33017,9 +33017,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado",
       "senses": "Visão no Escuro 15 m; Percepção Passiva 9",
       "languages": "Abissal; Telepatia 15 m (funciona apenas com aliados)",
       "cr": "4",
@@ -33105,7 +33105,7 @@
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Visão no Escuro 18 m; Percepção Passiva 1l",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
       "languages": "entende Todos mas não fala",
       "cr": "1",
       "xp": 200,
@@ -33186,9 +33186,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Contundente, Gélido, Piercin g, Slashi n g",
+      "resistances": "Contundente, Gélido, Perfurante, Cortante",
       "damageImmunities": "Ígneo, Veneno",
-      "conditionImmunities": "Enfeitiçado, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão no Escuro 36 m (não afetada por escuridão mágica)",
       "languages": "entende Infernal mas não fala",
       "cr": "3",
@@ -33215,7 +33215,7 @@
         },
         {
           "name": "Limo Vil",
-          "description": "Jogada de Ataque Corpo a Corpo: +4,alcance 1,5 m. Acerto:ll (2dS I + 2) de dano de veneno, ou 9 (2d6 + 2) de dano de veneno se I I,rT LrcH Deathless Mqster de Mágico",
+          "description": "Jogada de Ataque Corpo a Corpo: +4,alcance 1,5 m. Acerto:ll (2dS I +2) de dano de veneno, ou 9 (2d6 + 2) de dano de veneno se I I,rT LrcH Deathless Mqster de Mágico",
           "recharge": ""
         }
       ],
@@ -33340,9 +33340,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Contundente, Piercin g, Cortante",
+      "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "",
-      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado",
       "senses": "Visão no Escuro 9 m; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "1/4",
@@ -33525,7 +33525,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "",
-      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 9",
       "languages": "Nenhum",
       "cr": "2",
@@ -33588,7 +33588,7 @@
       "initiativeBonus": 4,
       "hp": 36,
       "hitDice": "8d8",
-      "speed": "301,:ty'l ,o t",
+      "speed": "9 m, Natação 9 m",
       "abilities": {
         "str": 8,
         "dex": 18,
@@ -33609,7 +33609,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "",
-      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado, Agarrado, Paralisado",
       "senses": "Percepção às Cegas 3 m; Percepção Passiva 10",
       "languages": "Nenhum",
       "cr": "2",
@@ -33678,8 +33678,8 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Ígneo, Veneno",
-      "conditionImmunities": "Enfeitiçado, Surdo,",
-      "senses": "Percepção às Cegas 36 m; Percepção Passiva l9",
+      "conditionImmunities": "Enfeitiçado, Surdo",
+      "senses": "Percepção às Cegas 36 m; Percepção Passiva 19",
       "languages": "Nenhum",
       "cr": "30",
       "xp": 155000,
@@ -33856,7 +33856,7 @@
       "initiativeBonus": 3,
       "hp": 30,
       "hitDice": "4d10 + 8",
-      "speed": "40:t;,",
+      "speed": "12 m",
       "abilities": {
         "str": 17,
         "dex": 16,
@@ -34068,7 +34068,7 @@
         },
         {
           "name": "Besta Pesada",
-          "description": "Jogada de Ataque à Distância: +4, alcance 30/120 m. Acerto: 13 (2d]0 + 2) de dano perfurante.",
+          "description": "Jogada de Ataque à Distância: +4, alcance 30/120 m. Acerto: 13 (2d]0 +2) de dano perfurante.",
           "recharge": ""
         }
       ],
@@ -34136,12 +34136,12 @@
         },
         {
           "name": "Pancada",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: I 6 (3d6 + 5) de dano contundente.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: I 6 (3d6 + 5) de dano contundente.",
           "recharge": ""
         },
         {
           "name": "Saraivada de Cascas",
-          "description": "Jogada de Ataque à Distância: +.l0, alcance 54 m. Acerto: 28 (4d.l0 + 5) de dano perfurante.",
+          "description": "Jogada de Ataque à Distância: +10, alcance 54 m. Acerto: 28 (4d.l0 + 5) de dano perfurante.",
           "recharge": ""
         },
         {
@@ -34194,7 +34194,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Furtividade +l",
+      "skills": "Furtividade +1",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "",
@@ -34607,7 +34607,7 @@
         },
         {
           "name": "Cauda",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 4,5 m Uit: 25 (4d8 + 7) de dano contundente. Se o alvo é a Enorme ou criatura menor, ele fica com a condição Caído.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 4,5 m Uit: 25 (4d8 + 7) de dano contundente. Se o alvo é a Enorme ou criatura menor, ele fica com a condição Caído.",
           "recharge": ""
         }
       ],
@@ -34639,7 +34639,7 @@
       "initiativeBonus": 8,
       "hp": 216,
       "hitDice": "25d8 + 104",
-      "speed": "30 i:1l,l' tr' tno'\"?oo",
+      "speed": "9 m, Voo 18 m (pairar)",
       "abilities": {
         "str": 19,
         "con": 18,
@@ -34660,7 +34660,7 @@
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Elétrico",
       "damageImmunities": "Ácido, Veneno",
-      "conditionImmunities": "Enfeitiçado, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão Verdadeira",
       "languages": "Abissal, Infernal; Telepatia 36 m",
       "cr": "13",
@@ -34670,7 +34670,7 @@
       "traits": [
         {
           "name": "Restauração Diabólica",
-          "description": "Se o ultroloth morra fora Cehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Cehenna. Resistência à Magia.O ultroloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
+          "description": "Se o ultroloth morra fora Gehenna, seu corpo dissolves para ichor, e ele ganha a novo corpo instantaneamente, revivendo com todos seus Pontos de Vida algum lugar em Gehenna. Resistência à Magia.O ultroloth tem Vantagem em salvaguardas contra magias e outros efeitos mágicos.",
           "recharge": ""
         }
       ],
@@ -34920,7 +34920,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Necrótico, Gélido",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro",
       "languages": "Comum mais um outro idioma",
       "cr": "13",
@@ -35338,7 +35338,7 @@
         "wis": 8,
         "cha": null
       },
-      "skills": "Arcanismo +9, Percepção +.l3, Furtividade +9",
+      "skills": "Arcanismo +9, Percepção +13, Furtividade +9",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Gélido, Necrótico",
@@ -35614,7 +35614,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado,",
+      "conditionImmunities": "Enfeitiçado, Exaustão, Amedrontado",
       "senses": "Percepção às Cegas 18 m; Percepção Passiva 8",
       "languages": "Nenhum",
       "cr": "7",
@@ -35666,7 +35666,7 @@
       "initiativeBonus": 2,
       "hp": 152,
       "hitDice": "16d10 + 64",
-      "speed": "12 m.' t]l\"lo tt",
+      "speed": "12 m, Voo 18 m",
       "abilities": {
         "str": 17,
         "dex": 15,
@@ -36238,8 +36238,8 @@
       "skills": "",
       "vulnerabilities": "",
       "resistances": "Ácido, Ígneo",
-      "damageImmunities": "Poi son",
-      "conditionImmunities": "Exha u stion, C ra ppled, Paralisado,",
+      "damageImmunities": "Veneno",
+      "conditionImmunities": "Exaustão, Agarrado, Paralisado, Petrificado, Envenenado, Caído, Contido, Inconsciente",
       "senses": "Visão no Escuro 15 m; Percepção Passiva 10",
       "languages": "Primordial (Aquano)",
       "cr": "5",
@@ -36271,12 +36271,12 @@
         },
         {
           "name": "Whelm",
-          "description": "Salvaguarda de Força CD 15, cada criatura no espaço do elemental. Falha:22 (4d8 + 4) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 14 para escapar). Até que o agarrão termine, o alvo fica com a condição Contido, é suffocating a menos que pode breathe água, e sofre 9 (2d8) de dano contundente no início de cada do elemental's turnos. O elemental pode grapple um Grande criatura ou até dois Média ou menor criaturas na time com Whelm. As uma ação, a criatura a até 1,5 m do elemental pode pull a criatura fora ofit por succeeding na CD 14 teste de Força (Atletismo). Sucesso: Metade fazer dano apenas. Weren EIeUENTAL I 'W'lrnn ErnunNTAL Primal Espírito de Waves e Tides Habitaü Coastal, Planar (Elemental Plane de Água),",
+          "description": "Salvaguarda de Força CD 15, cada criatura no espaço do elemental. Falha:22 (4d8 + 4) de dano contundente. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 14 para escapar). Até que o agarrão termine, o alvo fica com a condição Contido, é suffocating a menos que pode breathe água, e sofre 9 (2d8) de dano contundente no início de cada do elemental's turnos. O elemental pode grapple um Grande criatura ou até dois Média ou menor criaturas na time com Whelm. As uma ação, a criatura a até 1,5 m do elemental pode pull a criatura fora ofit por succeeding na CD 14 teste de Força (Atletismo). Sucesso: Metade fazer dano apenas. Weren EIeUENTAL I 'W'lrnn ErnunNTAL Primal Espírito de Waves e Tides Habitat: Costeiro, Planar (Elemental Plano Elemental da Água),",
           "recharge": "Recarga 4-6"
         },
         {
           "name": "Swamp",
-          "description": "Underwater; Treasure: Nenhum Spirits de Elemental Plane de Água forma shapeless liquids para água elementals, aqueous beings com o pode de surging waves. Água elementals são como mutable como líquido, permitindo eles para crash para foes e seep através de estreito cracks. Eles pode crush foes com limblike geysers, ou eles pode flood sobre criaturas, submerging e drowning foes a até seu whirling forms. Água elementals frequentemente appear perto nexusa do elemental poder, como aquatic abysses, mágico springs, e whirlpools. Água elementals' shapes são influenced por o líquido bomorra em que eles forma. Jogada em ou escolher a resultado do Água Elemental Compositions table para inspire a água elemental's features. Wlren Eleu erurll Cor posrrrorus 1d4 O Água Elemental's Corpo Features. Chilling ou perto-boiling temperatures. 2 Energeticeffervescence. 3 Muddy, polluted, ou crystal-limpar água. 4 Seaweed, miúdo fish, ou outro sea vida. ü rl",
+          "description": "Subaquático; Treasure: Nenhum Spirits de Elemental Plano Elemental da Água forma shapeless liquids para água elementals, aqueous beings com o pode de surging waves. Água elementals são como mutable como líquido, permitindo eles para crash para foes e seep através de estreito cracks. Eles pode crush foes com limblike geysers, ou eles pode flood sobre criaturas, submerging e drowning foes a até seu whirling forms. Água elementals frequentemente appear perto nexusa do elemental poder, como aquatic abysses, mágico springs, e whirlpools. Água elementals' shapes são influenced por o líquido bomorra em que eles forma. Jogada em ou escolher a resultado do Água Elemental Compositions table para inspire a água elemental's features. Wlren Eleu erurll Cor posrrrorus 1d4 O Água Elemental's Corpo Features. Chilling ou perto-boiling temperatures. 2 Energeticeffervescence. 3 Muddy, polluted, ou crystal-limpar água. 4 Seaweed, miúdo fish, ou outro sea vida. ü rl",
           "recharge": ""
         }
       ],
@@ -36444,7 +36444,7 @@
       "initiativeBonus": 3,
       "hp": 135,
       "hitDice": "18d8 + 54",
-      "speed": "9 m, 12 m (bear form only), Escalada 9 m (bear",
+      "speed": "9 m, 12 m (apenas forma de urso), Escalada 9 m (apenas forma de urso)",
       "abilities": {
         "str": 19,
         "con": 17,
@@ -36467,7 +36467,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 15 m; Percepção Passiva 17",
-      "languages": "Comum (não fala in bear form)",
+      "languages": "Comum (não fala em forma de urso)",
       "cr": "5",
       "xp": 1800,
       "lairXp": null,
@@ -36482,17 +36482,17 @@
         {
           "name": "Mordida",
           "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 17 (2d12 + 4) de dano perfurante. Se o alvo é a Humanoide, estiver submetido para o seguintes efeito. Salvaguarda de Constituição CD 14. Falha: O alvo é amaldiçoado. Se o amaldiçoado alvo cai para 0 Pontos de Vida, ele em vez disso torna-se a Werebear sob o Mestre's controle e tem '10 Pontos de Vida. Sucesso: O alvo é imune a este werebear's maldição por 24 horas.",
-          "recharge": "Bear ou Hybrid Form Only"
+          "recharge": "Bear ou Hybrid apenas nessa forma"
         },
         {
           "name": "Handoxe",
           "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +7, alcance 1,5 m ou alcance 6/18 m. Acerto: '14 (3d6 + 4) de dano cortante.",
-          "recharge": "Humanoid ou Hybrid Form Only"
+          "recharge": "Humanoid ou Hybrid apenas nessa forma"
         },
         {
           "name": "Laceração",
           "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto:'13 (2d8 + 4) de dano cortante.",
-          "recharge": "Bear ou Hybrid Form Only"
+          "recharge": "Bear ou Hybrid apenas nessa forma"
         }
       ],
       "bonusActions": [
@@ -36529,7 +36529,7 @@
       "initiativeBonus": 2,
       "hp": 97,
       "hitDice": "15d8 + 30",
-      "speed": "9 m, 12 m (boar form only)",
+      "speed": "9 m, 12 m (apenas forma de javali)",
       "abilities": {
         "int": 10,
         "wis": 11,
@@ -36637,7 +36637,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 14",
-      "languages": "Comum (não fala in rat form)",
+      "languages": "Comum (não fala em forma de rato)",
       "cr": "2",
       "xp": 450,
       "lairXp": null,
@@ -36652,7 +36652,7 @@
         {
           "name": "Mordida",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 8 (2d4 + 3) de dano perfurante. Se o alvo é a Humanoide, estiver submetido para o seguintes efeito. Salvaguarda de Constituição CD 11. Falha: O alvo é amaldiçoado. Se o amaldiçoado alvo cai para 0 Pontos de Vida, ele em vez disso torna-se a Wererat sob o Mestre's controle e tem '10 Pontos de Vida. Sucesso: O alvo é imune a este wererat's maldição por 24 horas.",
-          "recharge": "Rat ou Hybrid Form Only"
+          "recharge": "Rat ou Hybrid apenas nessa forma"
         },
         {
           "name": "Scrotch",
@@ -36662,17 +36662,17 @@
         {
           "name": "Chifrada",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano perfurante. Se o alvo é a Humanoide, estiver submetido para o seguintes efeito. Salvaguarda de Constituição CD 12. Falha: O alvo é amaldiçoado. Se o amaldiçoado alvo cai para 0 Pontos de Vida, ele em vez disso torna-se a Wereboar sob o Mestre's controle e tem l0 Pontos de Vida. Sucesso: O alvo é imune a este wereboar's maldição por 24 horas.",
-          "recharge": "Boar ou Hybrid Form Only"
+          "recharge": "Boar ou Hybrid apenas nessa forma"
         },
         {
           "name": "Azagaia",
           "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +5, alcance 1,5 m ou alcance 90,3/6 m. Acerto: 13 (3d6 + 3) de dano perfurante.",
-          "recharge": "Humonoid ou Hybrid Form Only"
+          "recharge": "Humonoid ou Hybrid apenas nessa forma"
         },
         {
           "name": "Presa",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto:'10 (2d6 + 3) de dano perfurante. Se o alvo é a Média ou criatura menor e o wereboar moved 6 m ou mais em linha reta em direção a ele imediatamente antes fazer acerto, o alvo sofre an extraT (2d6) de dano perfurante e fica com a condição Caído.",
-          "recharge": "Boar ou Hybrid Form Only"
+          "recharge": "Boar ou Hybrid apenas nessa forma"
         }
       ],
       "bonusActions": [
@@ -36714,7 +36714,7 @@
       "initiativeBonus": 2,
       "hp": 120,
       "hitDice": "16d8 + 48",
-      "speed": "9 m, 12 m (tiger form only)",
+      "speed": "9 m, 12 m (apenas forma de tigre)",
       "abilities": {
         "str": 17,
         "dex": 15,
@@ -36736,8 +36736,8 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Visão no Escuro 15 m; Percepção Passiva l5",
-      "languages": "Comum (não fala in tiger form)",
+      "senses": "Visão no Escuro 15 m; Percepção Passiva 15",
+      "languages": "Comum (não fala em forma de tigre)",
       "cr": "4",
       "xp": 1100,
       "lairXp": null,
@@ -36752,14 +36752,14 @@
         {
           "name": "Mordida",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano perfurante. Se o alvo é a Humanoide, estiver submetido para o seguintes efeito. Salvaguarda de Constituição CD 13. Falha: O 326 wERETIGER vestindo ou d i '.ü / *J 7., t. E, I\". i\"",
-          "recharge": "Tiger ou Hybrid Form Only"
+          "recharge": "Tiger ou Hybrid apenas nessa forma"
         }
       ],
       "bonusActions": [
         {
           "name": "Espreitar",
           "description": "O weretiger se mover até seu Deslocamento sem provocar Opportunity",
-          "recharge": "Tiger ou Hybrid Form Only"
+          "recharge": "Tiger ou Hybrid apenas nessa forma"
         },
         {
           "name": "Ataques",
@@ -36799,7 +36799,7 @@
       "initiativeBonus": 4,
       "hp": 71,
       "hitDice": "11d8 + 22",
-      "speed": "9 m, 12 m (wolf form only)",
+      "speed": "9 m, 12 m (apenas forma de lobo)",
       "abilities": {
         "str": 16,
         "dex": 14,
@@ -36822,7 +36822,7 @@
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 14",
-      "languages": "Comum (não fala in wolf form)",
+      "languages": "Comum (não fala em forma de lobo)",
       "cr": "3",
       "xp": 700,
       "lairXp": null,
@@ -36843,7 +36843,7 @@
         {
           "name": "Mordida",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 12 (2d8 + 3) de dano perfurante. Se o alvo é a Humanoide, estiver submetido para o seguintes efeito. Salvaguarda de Constituição: CD,l2. Falha: O alvo é amaldiçoado. Se o amaldiçoado alvo cai para 0 Pontos de Vida, ele em vez disso torna-se a Werewolf sob o Mestre's controle e tem '10 Pontos de Vida. Sucesso: O alvo é imune a este werewolf's maldição por 24 horas.",
-          "recharge": "Wolf ou Hybrid Form Only"
+          "recharge": "Wolf ou Hybrid apenas nessa forma"
         },
         {
           "name": "Arranhão",
@@ -36853,7 +36853,7 @@
         {
           "name": "Arco Longo",
           "description": "Jogada de Ataque à Distância: +4, alcance I 15/180 m. Acerto: l'l (2d8 + 2) de dano perfurante.",
-          "recharge": "Humonoid ou Hybrid Form Only"
+          "recharge": "Humonoid ou Hybrid apenas nessa forma"
         }
       ],
       "bonusActions": [
@@ -37087,7 +37087,7 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Necrótico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Necrótico",
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Visão no Escuro",
@@ -37490,9 +37490,9 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Perfurante,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Perfurante",
       "damageImmunities": "Necrótico, Veneno",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 15 m; Percepção Passiva 12",
       "languages": "Comum mais dois outros idiomas",
       "cr": "5",
@@ -37514,7 +37514,7 @@
       "actions": [
         {
           "name": "Característica",
-          "description": "Wnlrrx MlrurpesrnrloNs 'ld'|0 O Wraith Embomorra. I O blasphemous mágico da amaldiçoado localização. 2 O exorcised mau da redeemed villain. 3 A lendário villain quem retorna uma vez a centu ry. 4 Locals' fear da superstition ou legend. 5 O memory da tragedy. 6 A profane idea ou foul piece de lore. 7 O torment de um ou mais suffering almas. 8 O viciousness da profane Artifact. 9 O vile dreams da slumbering god. l0 O voracity da vida-hungry realm, como o Shadowfell ou Negative Plane. ffi,l: B #,e ß",
+          "description": "Wnlrrx MlrurpesrnrloNs 'ld'|0 O Wraith Embomorra. I O blasphemous mágico da amaldiçoado localização. 2 O exorcised mau da redeemed villain. 3 A lendário villain quem retorna uma vez a centu ry. 4 Locals' fear da superstition ou legend. 5 O memory da tragedy. 6 A profane idea ou foul piece de lore. 7 O torment de um ou mais suffering almas. 8 O viciousness da profane Artifact. 9 O vile dreams da slumbering god. l0 O voracity da vida-hungry realm, como o Sombral ou Negative Plane. ffi,l: B #,e ß",
           "recharge": ""
         }
       ],
@@ -37974,7 +37974,7 @@
       "initiativeBonus": 4,
       "hp": 152,
       "hitDice": "16d10 + 64",
-      "speed": "40iI',lil\"-'o t'' trlo,ll,",
+      "speed": "12 m, Escavação 6 m, Voo 24 m",
       "abilities": {
         "str": 21,
         "wis": 13,
@@ -37997,7 +37997,7 @@
       "damageImmunities": "Elétrico",
       "conditionImmunities": "",
       "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m",
-      "languages": "Comum, Dracon ic",
+      "languages": "Comum, Dracônico",
       "cr": "9",
       "xp": 5000,
       "lairXp": null,
@@ -38090,7 +38090,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 10 m Acerto: 15 (2d1 0 + 4) de dano cortante.",
+          "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 10 m Acerto: 15 (2d1 0 +4) de dano cortante.",
           "recharge": ""
         },
         {
@@ -38335,7 +38335,7 @@
       "initiativeBonus": 6,
       "hp": 178,
       "hitDice": "17d10 + 85",
-      "speed": "12 m, Voo 24 m, Natação +0 m",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 23,
         "dex": 14,
@@ -38352,7 +38352,7 @@
         "wis": 5,
         "cha": null
       },
-      "skills": "Intuição +5, Percepção +9, Persuasão +9,",
+      "skills": "Intuição +5, Percepção +9, Persuasão +9",
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Ígneo",
@@ -38383,7 +38383,7 @@
         },
         {
           "name": "Laceração",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 3 m. Acerto: 17 (2d10 + 6) de dano cortante.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 3 m. Acerto: 17 (2d10 + 6) de dano cortante.",
           "recharge": ""
         },
         {
@@ -38445,7 +38445,7 @@
       "initiativeBonus": 4,
       "hp": 136,
       "hitDice": "16d10 + 48",
-      "speed": "12 m, t*lr t , t*,.J.o,tl;,,",
+      "speed": "12 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "str": 19,
         "dex": 12,
@@ -38468,7 +38468,7 @@
       "damageImmunities": "Veneno",
       "conditionImmunities": "Envenenado",
       "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m",
-      "languages": "Comum, Dracon ic",
+      "languages": "Comum, Dracônico",
       "cr": "9",
       "xp": 5000,
       "lairXp": null,
@@ -38783,7 +38783,7 @@
       "initiativeBonus": 3,
       "hp": 123,
       "hitDice": "13d10 + 52",
-      "speed": "40 j';',il\"-,on' t*:1ll; t*'' oo",
+      "speed": "12 m, Escavação 6 m, Voo 24 m, Natação 12 m",
       "abilities": {
         "dex": 10,
         "wis": 1,
@@ -38806,7 +38806,7 @@
       "damageImmunities": "Gélido",
       "conditionImmunities": "",
       "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m",
-      "languages": "Comum, Dracon ic",
+      "languages": "Comum, Dracônico",
       "cr": "6",
       "xp": 2300,
       "lairXp": null,
@@ -38942,7 +38942,7 @@
         {
           "name": "Conjuração",
           "description": "O yuan-ti conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 15 para evitar): À Vontade: Animal Friendship (snakes apenas) 3/Dia: Sugestão",
-          "recharge": "Yuon-ti Form Only"
+          "recharge": "Yuon-ti apenas nessa forma"
         }
       ],
       "bonusActions": [
@@ -39084,7 +39084,7 @@
       "resistances": "",
       "damageImmunities": "Veneno",
       "conditionImmunities": "Envenenado",
-      "senses": "Visão no Escuro 18 m; Percepção Passiva I3",
+      "senses": "Visão no Escuro 18 m; Percepção Passiva 13",
       "languages": "Abissal, Comum, Dracônico",
       "cr": "3",
       "xp": 700,
@@ -39106,7 +39106,7 @@
         {
           "name": "Explosão Venenosa",
           "description": "Jogada de Ataque Corpo a Corpo ou à Distância: +5, alcance 1,5 m ou alcance 36 m. Acerto: 12 (2d8 + 3) de dano de veneno.",
-          "recharge": "Yuan-ti Form Only"
+          "recharge": "Yuan-ti apenas nessa forma"
         },
         {
           "name": "Constrição",
@@ -39121,7 +39121,7 @@
         {
           "name": "Conjuração",
           "description": "O yuan-ti conjura uma das seguintes magias, sem precisar de componentes Materiais, usando Sabedoria como atributo de conjuração (CD 13 para evitar): À Vontade: Animal Friendship (snakes apenas) 2lDayz Sugestão",
-          "recharge": "Yuan-ti Form Only"
+          "recharge": "Yuan-ti apenas nessa forma"
         }
       ],
       "bonusActions": [

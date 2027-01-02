@@ -266,7 +266,7 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O carrion crawler usa Paralyzing Tentáculos andrealiza um ataque de Mordida.",
+          "description": "O carrion crawler usa Tentáculos Paralisantes andrealiza um ataque de Mordida.",
           "recharge": ""
         },
         {
@@ -401,7 +401,7 @@
       "resistances": "",
       "damageImmunities": "Ácido",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva Perception14",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 14",
       "languages": "Dracônico",
       "cr": "1",
       "xp": 200,
@@ -1751,7 +1751,7 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Visão no Escuro 36 m, Visão Verdadeira 9 m; Percepção Passiva Perception10",
+      "senses": "Visão no Escuro 36 m, Visão Verdadeira 9 m; Percepção Passiva 10",
       "languages": "Comum, Subcomum",
       "cr": "1/2",
       "xp": 100,
@@ -2570,7 +2570,7 @@
       "resistances": "",
       "damageImmunities": "Ígneo",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva Perception14",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 14",
       "languages": "Dracônico",
       "cr": "4",
       "xp": 1100,
@@ -2818,7 +2818,7 @@
         },
         {
           "name": "Sopro de Vapor",
-          "description": "Salvaguarda de Constituição CD 10, cada criatura em um Cone de 4,5 m. Falha: 5 (2d4) de dano ígneo, ando alvo’s Deslocamento decreases por 3 m até o final de mephit’s próximo turno. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Sendo underwaternão grant Resistência para este de dano ígneo.",
+          "description": "Salvaguarda de Constituição CD 10, cada criatura em um Cone de 4,5 m. Falha: 5 (2d4) de dano ígneo, ando alvo’s Deslocamento decreases por 3 m até o final de mephit’s próximo turno. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Estar subaquático não concede Resistência para este de dano ígneo.",
           "recharge": "Recarga 6"
         }
       ],

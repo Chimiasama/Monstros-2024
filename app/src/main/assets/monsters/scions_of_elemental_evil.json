@@ -180,7 +180,7 @@
       "vulnerabilities": "",
       "resistances": "Contundente, Perfurante, Cortante",
       "damageImmunities": "Ígneo, Veneno",
-      "conditionImmunities": "Exaustão, Agarrado,",
+      "conditionImmunities": "Exaustão, Agarrado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
       "languages": "Primordial (Ígneo)",
       "cr": "5",
@@ -329,7 +329,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +9, Intuição +5, Percepção +5,",
+      "skills": "Enganação +9, Intuição +5, Percepção +5",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Veneno, Psíquico",
       "damageImmunities": "",
@@ -710,7 +710,7 @@
       "vulnerabilities": "",
       "resistances": "",
       "damageImmunities": "Veneno, Psíquico",
-      "conditionImmunities": "Enfeitiçado, Exaustão,",
+      "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro",
       "languages": "entende Comum mais dois outros idiomas",
       "cr": "10",
@@ -732,7 +732,7 @@
         },
         {
           "name": "Pancada",
-          "description": "Jogada de Ataque Corpo a Corpo: +.l0, alcance 1,5 m. Acerto: I 5 (2d8 + 6) de dano contundente mais 9 (2d8) de dano de energia.",
+          "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 1,5 m. Acerto: I 5 (2d8 + 6) de dano contundente mais 9 (2d8) de dano de energia.",
           "recharge": ""
         },
         {
@@ -774,7 +774,7 @@
       "initiativeBonus": 3,
       "hp": 71,
       "hitDice": "13d8 + 13",
-      "speed": "3ojt;:t]l,it ot",
+      "speed": "9 m, Voo 18 m",
       "abilities": {
         "str": 8,
         "dex": 17,
@@ -791,7 +791,7 @@
         "wis": null,
         "cha": null
       },
-      "skills": "Enganação +9, Intuição +5, Percepção +5,",
+      "skills": "Enganação +9, Intuição +5, Percepção +5",
       "vulnerabilities": "",
       "resistances": "Gélido, Ígneo, Veneno, Psíquico",
       "damageImmunities": "",
@@ -913,7 +913,7 @@
         },
         {
           "name": "Besta Pesada",
-          "description": "Jogada de Ataque à Distância: +4, alcance 30/120 m. Acerto: 13 (2d]0 + 2) de dano perfurante.",
+          "description": "Jogada de Ataque à Distância: +4, alcance 30/120 m. Acerto: 13 (2d]0 +2) de dano perfurante.",
           "recharge": ""
         }
       ],

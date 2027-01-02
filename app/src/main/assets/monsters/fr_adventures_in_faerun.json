@@ -195,7 +195,7 @@
       "proficiencyBonus": 2,
       "traits": [
         {
-          "name": "Escalada de Aranha (Hybrid or Spider Form Only)",
+          "name": "Escalada de Aranha (Hybrid or Spider apenas nessa forma)",
           "description": "O aranea pode escalar difficult superfícies, incluindo along ceilings, sem needing para fazer anteste de atributo.",
           "recharge": ""
         },
@@ -212,7 +212,7 @@
           "recharge": ""
         },
         {
-          "name": "Mordida (Hybrid or Spider Form Only)",
+          "name": "Mordida (Hybrid or Spider apenas nessa forma)",
           "description": "Jogada de Ataque Corpo a Corpo: +5, alcance 1,5 m. Acerto: 6 (1d6 + 3) de dano perfurante mais 2 (1d4) de dano de veneno.",
           "recharge": ""
         },
@@ -264,7 +264,7 @@
       "initiativeBonus": 7,
       "hp": 168,
       "hitDice": "16d8 + 96",
-      "speed": "15 m, Escavação 12 m (land form only), Voo 18 m (sky formonly), Natação 12 m (sea form only)",
+      "speed": "15 m, Escavação 12 m (apenas forma terrestre), Voo 18 m (apenas forma celeste), Natação 12 m (apenas forma marinha)",
       "abilities": {
         "str": 21,
         "dex": 16,
@@ -294,7 +294,7 @@
       "proficiencyBonus": 4,
       "traits": [
         {
-          "name": "Anfíbio (Sea Form Only)",
+          "name": "Anfíbio (Sea apenas nessa forma)",
           "description": "A besta sopra ar e água.",
           "recharge": ""
         },
@@ -331,7 +331,7 @@
           "recharge": ""
         },
         {
-          "name": "Garras (Land or Sky Form Only)",
+          "name": "Garras (Land or Sky apenas nessa forma)",
           "description": "Jogada de Ataque Corpo a Corpo: +9, alcance 1,5 m. Acerto: 18 (3d8 + 5) de dano cortante. Se o alvo é Grande ou menor, ele hasthe Caído condição.",
           "recharge": ""
         }
@@ -404,7 +404,7 @@
           "recharge": ""
         },
         {
-          "name": "Elemental Restoration",
+          "name": "Restauração Elemental",
           "description": "Se Biha Babir morra fora o Elemental Planeof Água, seu corpo dissolves para brine, e ela ganha a novo corpo in1d4 dias, revivendo com todos seu Pontos de Vida algum lugar no Plane ofWater.",
           "recharge": ""
         },
@@ -431,7 +431,7 @@
           "recharge": ""
         },
         {
-          "name": "Cauda (Marid Form Only)",
+          "name": "Cauda (Marid apenas nessa forma)",
           "description": "Jogada de Ataque Corpo a Corpo: +10, alcance 4,5 m. Acerto: 13 (2d6 + 6) de dano contundente, e se o alvo é Enorme ou menor, ithas o Caído condição.",
           "recharge": ""
         },
@@ -864,7 +864,7 @@
       "resistances": "Veneno, Psíquico",
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado, Envenenado",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva Perception15",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 15",
       "languages": "Dracônico",
       "cr": "1",
       "xp": 200,
@@ -932,7 +932,7 @@
       "resistances": "Veneno, Psíquico",
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado, Envenenado",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 45 m; Percepção Passiva Perception18",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 45 m; Percepção Passiva 18",
       "languages": "Comum, Dracônico, Subcomum",
       "cr": "5",
       "xp": 1800,
@@ -1228,7 +1228,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "O drow conjura uma das seguintes magias, exigindo noMaterial components e usando Carisma como atributo de conjuração(CD 11 para evitar): À Vontade: Globos de Luz 1/Dia: Faerie ígneo",
+          "description": "O drow conjura uma das seguintes magias, exigindo noMaterial components e usando Carisma como atributo de conjuração(CD 11 para evitar): À Vontade: Globos de Luz 1/Dia: Fogo das Fadas",
           "recharge": ""
         }
       ],
@@ -1320,7 +1320,7 @@
       "bonusActions": [
         {
           "name": "Magia do Subterrâneo",
-          "description": "O drow conjura Escuridão, Faerie ígneo, ou Levitação (self apenas), sem componentes Materiais e usingCharisma como o atributo de conjuração (CD 12 para evitar).",
+          "description": "O drow conjura Escuridão, Fogo das Fadas, ou Levitação (self apenas), sem componentes Materiais e usingCharisma como o atributo de conjuração (CD 12 para evitar).",
           "recharge": "3/Dia"
         }
       ],
@@ -1411,7 +1411,7 @@
       "bonusActions": [
         {
           "name": "Magia do Subterrâneo",
-          "description": "O drow conjura Faerie ígneo ou Passo Nebuloso, sem componentes Materiais e usando o mesmo atributo de conjuração de Conjuração.",
+          "description": "O drow conjura Fogo das Fadas ou Passo Nebuloso, sem componentes Materiais e usando o mesmo atributo de conjuração de Conjuração.",
           "recharge": "3/Dia"
         }
       ],
@@ -2080,7 +2080,7 @@
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado",
-      "senses": "Visão Verdadeira 36 m; Percepção Passiva Perception16",
+      "senses": "Visão Verdadeira 36 m; Percepção Passiva 16",
       "languages": "entende Comum e Dialeto Obscuro mas não fala; Telepatia 36 m",
       "cr": "8",
       "xp": 3900,
@@ -2523,7 +2523,7 @@
         },
         {
           "name": "Sopro de Vapor",
-          "description": "Salvaguarda de Destreza CD 19, cada criatura e fl ammable objeto que não está sendo vestido ou carriedem um Cone de 18 m. Falha: 45 (7d12) de dano ígneo, e o alvoinicia queimando. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Sendo underwater não grant Resistência para este de dano ígneo.",
+          "description": "Salvaguarda de Destreza CD 19, cada criatura e inflamável objeto que não está sendo vestido ou carriedem um Cone de 18 m. Falha: 45 (7d12) de dano ígneo, e o alvoinicia queimando. Sucesso: Metade fazer dano apenas. Falha ou Sucesso: Sendo Subaquático não grant Resistência para este de dano ígneo.",
           "recharge": "Recarga 5–6"
         }
       ],
@@ -2819,7 +2819,7 @@
       "resistances": "Necrótico",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva Perception12",
+      "senses": "Percepção às Cegas 3 m, Visão no Escuro 18 m; Percepção Passiva 12",
       "languages": "Comum, Dracônico; Telepatia 36 m",
       "cr": "2",
       "xp": 450,
@@ -2892,7 +2892,7 @@
       "resistances": "Necrótico",
       "damageImmunities": "",
       "conditionImmunities": "",
-      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva Perception15",
+      "senses": "Percepção às Cegas 9 m, Visão no Escuro 36 m; Percepção Passiva 15",
       "languages": "Comum, Dracônico; Telepatia 36 m",
       "cr": "8",
       "xp": 3900,
@@ -3242,7 +3242,7 @@
       "initiativeBonus": 4,
       "hp": 71,
       "hitDice": "11d8 + 22",
-      "speed": "9 m, Voo 12 m (swan form only)",
+      "speed": "9 m, Voo 12 m (apenas forma de cisne)",
       "abilities": {
         "str": 10,
         "dex": 18,
@@ -3289,12 +3289,12 @@
           "recharge": ""
         },
         {
-          "name": "Cimitarra (Humanoid Form Only)",
+          "name": "Cimitarra (Humanoid apenas nessa forma)",
           "description": "Jogada de Ataque Corpo a Corpo: +6, alcance 1,5 m. Acerto: 11 (2d6 + 4) de dano cortante.",
           "recharge": ""
         },
         {
-          "name": "Arco Longo (Humanoid Form Only)",
+          "name": "Arco Longo (Humanoid apenas nessa forma)",
           "description": "Jogada de Ataque à Distância: +6, range150/180 m Acerto: 13 (2d8 + 4) de dano perfurante.",
           "recharge": ""
         },
@@ -3500,7 +3500,7 @@
           "recharge": ""
         },
         {
-          "name": "Azagaia (Humanoid or Hybrid Form Only)",
+          "name": "Azagaia (Humanoid or Hybrid apenas nessa forma)",
           "description": "Corpo a corpo ou À distância AttackRoll: +7, alcance 1,5 m ou alcance 9/36 m. Acerto: 18 (4d6 + 4) de dano perfurante.",
           "recharge": ""
         },
@@ -3510,7 +3510,7 @@
           "recharge": ""
         },
         {
-          "name": "Ferrão (Wyvern ou Hybrid Form Only)",
+          "name": "Ferrão (Wyvern ou Hybrid apenas nessa forma)",
           "description": "Jogada de Ataque Corpo a Corpo: +7, alcance 1,5 m. Acerto: 7 (1d6 + 4) de dano perfurante mais 16 (3d10) de dano de veneno, ando alvo fica com a condição Envenenado até o início fazer próximo turno dewerewyvern’s próximo turno. Se o alvo é a Humanoide, estiver submetido tothe seguintes efeito. Salvaguarda de Constituição CD 16. Falha: O alvo é amaldiçoado. Se o amaldiçoado alvo cai para 0 Pontos de Vida, ele em vez disso torna-se a Werewyvern sob o Mestre’s controle e tem 20 Pontos de Vida. Sucesso: O alvo é imune a este werewyvern’s maldição por 24 horas.",
           "recharge": ""
         }
@@ -3691,7 +3691,7 @@
         },
         {
           "name": "Estilhaço de Cristal",
-          "description": "Zlan tem leveraged seu connection com o despedaçado Artifactto psychically infest chardalyn, usando o crystalline materialto observe inimigos e warp minds. History Sete powerful liches de outro worlds came juntos tocreate o Crystal Shard millennia ago. Although o licheswere jealous e suspicious de cada outro, seu combinedpower era sufficient para criar o sentient Artifact. O Crystal Shard absorvido seu creators’ minds, que resonateda até o crystal de Crystal Shard thereafter. Quando Crystal Shard era destruído, seu fragments, called chardalyn, ainda echoed com seu creators’ malevolent minds. Fragmentsof gelo e chardalyn drew juntos ao redor de o permanece de theseven liches, criando an amalgamated forma. Zlan é o foremost mente entre o liches e controls thebody, O outro liches rage e scheme sobre sendo subsidiary para alguém eles uma vez considered ambos a rival e anequal. O Zlan Liches table gives a brief description de cadacomponent. Zlan Liches Name History Argent Black Emerged do Negative Plane, fed em hateand escuridão Fetchigrol Abused authority como a espiritual leader para tradesouls por poder FirstGrandfather Wu Unleashed a mágico contagion que killed aworld de billions Solmé de Gharr Devoured o almas de children para ocupar theirbomorra Vaeristhelph Rex Seized poder como a wizard-king, traded seu trono por lichdom Vlad Xil Haerven Wallowed em greed e traded vive por wealth Zlan Clervish Currently em controle, aims para expose hiddenhorrors e ruins beneath Icewind Dale Personality Zlan tem an affinity por enchantment e corrupting minds.Durante o time ele era working para criar o Crystal Shard, Zlan era a devotee da god de escuridão, confusion, andpain. Zlan likes para subtly twist minds para confusion e paranoia e não sofrer direct ação quando an oblique ou escondido ação irá suffice. Seu plans sempre contain fallbacksand contingencies. Um de estes contingencies—um o outro liches quem constitute seu novo forma falhou para foresee—wasto assume controle de outro liches se Crystal Shard era destruído e criado o multi-lich entity. Zlan schemes sobre como para restore e controle Crystal Shard ’s poder através do accumulation de chardalyn de acrossIcewind Dale. Zlan’s affinity com chardalyn permite ele para access information através do region e use chardalyn para corrupt aqueles quem poderia prove useful. Zlan’s atual plan é para heat Icewind Dale de abaixo, warming o Underdark para melt seu gelo e release aberrantterrors de congelado stasis. Este melting também exposes ancientsites containing poder Zlan needs para enforce seu wicked willon o region.",
+          "description": "Zlan tem leveraged seu connection com o despedaçado Artifactto psychically infest chardalyn, usando o crystalline materialto observe inimigos e warp minds. History Sete powerful liches de outro worlds came juntos tocreate o Crystal Shard millennia ago. Although o licheswere jealous e suspicious de cada outro, seu combinedpower era sufficient para criar o sentient Artifact. O Crystal Shard absorvido seu creators’ minds, que resonateda até o crystal de Crystal Shard thereafter. Quando Crystal Shard era destruído, seu fragments, called chardalyn, ainda echoed com seu creators’ malevolent minds. Fragmentsof gelo e chardalyn drew juntos ao redor de o permanece de theseven liches, criando an amalgamated forma. Zlan é o foremost mente entre o liches e controls thebody, O outro liches rage e scheme sobre sendo subsidiary para alguém eles uma vez considered ambos a rival e anequal. O Zlan Liches table gives a brief description de cadacomponent. Zlan Liches Name History Argent Black Emerged do Negative Plane, fed em hateand escuridão Fetchigrol Abused authority como a espiritual leader para tradesouls por poder FirstGrandfather Wu Unleashed a mágico contagion que killed aworld de billions Solmé de Gharr Devoured o almas de children para ocupar theirbomorra Vaeristhelph Rex Seized poder como a wizard-king, traded seu trono por lichdom Vlad Xil Haerven Wallowed em greed e traded vive por wealth Zlan Clervish Currently em controle, aims para expose hiddenhorrors e ruins beneath Icewind Dale Personality Zlan tem an affinity por enchantment e corrupting minds.Durante o time ele era working para criar o Crystal Shard, Zlan era a devotee da god de escuridão, confusion, andpain. Zlan likes para subtly twist minds para confusion e paranoia e não sofrer direct ação quando an oblique ou escondido ação irá suffice. Seu plans sempre contain fallbacksand contingencies. Um de estes contingencies—um o outro liches quem constitute seu novo forma falhou para foresee—wasto assume controle de outro liches se Crystal Shard era destruído e criado o multi-lich entity. Zlan schemes sobre como para restore e controle Crystal Shard ’s poder através do accumulation de chardalyn de acrossIcewind Dale. Zlan’s affinity com chardalyn permite ele para access information através do region e use chardalyn para corrupt aqueles quem poderia prove useful. Zlan’s atual plan é para heat Icewind Dale de abaixo, warming o Subterrâneo para melt seu gelo e release aberrantterrors de congelado stasis. Este melting também exposes ancientsites containing poder Zlan needs para enforce seu wicked willon o region.",
           "recharge": ""
         }
       ],

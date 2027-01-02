@@ -272,7 +272,7 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
       "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
@@ -1061,7 +1061,7 @@
         },
         {
           "name": "Conjuração",
-          "description": "Gilnid conjura uma das seguintes magias,usando Inteligência como atributo de conjuração (CD de magiaDC 14): 1/Dia cada: Faerie ígneo, Área Escorregadia, Esquentar Metal"
+          "description": "Gilnid conjura uma das seguintes magias,usando Inteligência como atributo de conjuração (CD de magiaDC 14): 1/Dia cada: Fogo das Fadas, Área Escorregadia, Esquentar Metal"
         }
       ],
       "bonusActions": [
@@ -1519,7 +1519,7 @@
       "initiativeBonus": 9,
       "hp": 178,
       "hitDice": "21d8 + 84",
-      "speed": "9 m, Voo 18 m (see Fel Metamorphosis)",
+      "speed": "9 m, Voo 18 m (veja Metamorfose Vil)",
       "abilities": {
         "str": 9,
         "int": 20,
@@ -1550,7 +1550,7 @@
       "traits": [
         {
           "name": "Demonic Invincibility",
-          "description": "Tortheldrin tem Imunidade para todos dano enquanto a até 90 m de Immol’thar. Fel Metamorphosis (Recharges Após a Descanso Curto ou Longo). Se Tortheldrin iria ser reduzido a 0 Pontos de Vida, seu atual Acerto Ponto total em vez disso resets para 178 Pontos de Vida, ele ganha a Voo Deslocamento de 18 m, ele recupera qualquer usos gastos de Legendary Resistência, seu tamanho torna-se Grande, e seu type torna-se Corruptor (Demon). Additionally, pode agora use o opções em “Mythic Ações” por 1 hora. Award o characters an adiciona113,000 XP (26,000 XP total) por defeating Tortheldrem após seu Fel Metamorphosis activates."
+          "description": "Tortheldrin tem Imunidade para todos dano enquanto a até 90 m de Immol’thar. Metamorfose Vil (Recharges Após a Descanso Curto ou Longo). Se Tortheldrin iria ser reduzido a 0 Pontos de Vida, seu atual Acerto Ponto total em vez disso resets para 178 Pontos de Vida, ele ganha a Voo Deslocamento de 18 m, ele recupera qualquer usos gastos de Legendary Resistência, seu tamanho torna-se Grande, e seu type torna-se Corruptor (Demon). Additionally, pode agora use o opções em “Mythic Ações” por 1 hora. Award o characters an adiciona113,000 XP (26,000 XP total) por defeating Tortheldrem após seu Metamorfose Vil activates."
         },
         {
           "name": "Movimentação Livre",
@@ -1603,7 +1603,7 @@
         },
         {
           "name": "Golpe",
-          "description": "Tortheldrin realiza um ataque de Warglaive. Mythic Ações Se Tortheldrin’s Fel Metamorphosis tem activated no último hora, pode usar o opção abaixo como a Legendary Ação."
+          "description": "Tortheldrin realiza um ataque de Warglaive. Mythic Ações Se Tortheldrin’s Metamorfose Vil tem activated no último hora, pode usar o opção abaixo como a Legendary Ação."
         },
         {
           "name": "Fel Rush",
@@ -2059,7 +2059,7 @@
       },
       "skills": "Atletismo +10, Intuição +4, Intimidação +10",
       "vulnerabilities": "",
-      "resistances": "See Bloodied Defiance",
+      "resistances": "Veja Desafio Ensanguentado",
       "damageImmunities": "",
       "conditionImmunities": "",
       "senses": "Percepção Passiva 9",
@@ -2070,7 +2070,7 @@
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Bloodied Defiance",
+          "name": "Desafio Ensanguentado",
           "description": "Enquanto Ensanguentado, Herod tem Resistência para contundente, perfurante, e de dano cortante."
         },
         {
@@ -2149,7 +2149,7 @@
         "wis": 6,
         "cha": null
       },
-      "skills": "Atletismo +10, Percepção +6, Religião +13,",
+      "skills": "Atletismo +10, Percepção +6, Religião +13",
       "vulnerabilities": "",
       "resistances": "Veneno, Radiante",
       "damageImmunities": "",
@@ -2293,7 +2293,7 @@
       "initiativeBonus": 4,
       "hp": 82,
       "hitDice": "11d8 + 33",
-      "speed": "9 m, Voo 9 m (see Dark Archangel Form)",
+      "speed": "9 m, Voo 9 m (veja Forma de Arcanjo Sombrio)",
       "abilities": {
         "str": 15,
         "int": 10,
@@ -2389,7 +2389,7 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
       "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
@@ -2475,7 +2475,7 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
       "conditionImmunities": "Exaustão, Amedrontado",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 11",
@@ -2557,11 +2557,11 @@
       },
       "skills": "",
       "vulnerabilities": "",
-      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico,",
+      "resistances": "Ácido, Contundente, Gélido, Ígneo, Elétrico",
       "damageImmunities": "Necrótico, Veneno",
       "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão no Escuro 18 m; Percepção Passiva 10",
-      "languages": "entende Comum, Renegados, e",
+      "languages": "Entende Comum e Renegados, mas não fala",
       "cr": "1",
       "xp": 200,
       "lairXp": null,
@@ -4620,7 +4620,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Percepção às Cegas 36 m; Percepção Passiva 24",
-      "languages": "Comum, Darnassiano, Eredun, Nathrezim,",
+      "languages": "Comum, Darnassiano, Eredun, Nathrezim",
       "cr": "24",
       "xp": 62000,
       "lairXp": null,
@@ -4631,7 +4631,7 @@
           "description": "Ataque de Oportunidade feito contra Illidan têm Desvantagem."
         },
         {
-          "name": "Aura de Pavor (Demon Form Only)",
+          "name": "Aura de Pavor (Demon apenas nessa forma)",
           "description": "Salvaguarda de Constituição CD 22, qualquer criatura que inicia seu turno em uma Emanação de 9 m originando-se de Illidan. Falha: 19 (3d12) de dano necrótico, e o alvo não pode recuperar Pontos de Vida até o final de seu próximo turno."
         },
         {
@@ -4887,7 +4887,7 @@
       "damageImmunities": "Gélido, Necrótico",
       "conditionImmunities": "Enfeitiçado, Exaustão",
       "senses": "Visão Verdadeira 36 m; Percepção Passiva 31",
-      "languages": "Todos; Telepatia 100 miles",
+      "languages": "Todos; Telepatia 160 km",
       "cr": "25",
       "xp": 75000,
       "lairXp": null,
@@ -5762,11 +5762,11 @@
       "actions": [
         {
           "name": "Ataques Múltiplos",
-          "description": "O n’raqi realiza dois ataques de Pincer e usa Mente Rajada se disponível."
+          "description": "O n’raqi realiza dois ataques de Pinça e usa Mente Rajada se disponível."
         },
         {
           "name": "Pinça",
-          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 3 m. Acerto: 15 (2d6 + 8) de dano cortante mais 18 (4d8) de dano psíquico. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 18 para escapar) de um de dois pincers."
+          "description": "Jogada de Ataque Corpo a Corpo: +15, alcance 3 m. Acerto: 15 (2d6 + 8) de dano cortante mais 18 (4d8) de dano psíquico. Se o alvo é a Grande ou criatura menor, ele fica com a condição Agarrado (CD 18 para escapar) de um de duas pinças."
         },
         {
           "name": "Explosão Mental (Recarga 4-6)",
@@ -6584,7 +6584,7 @@
       "damageImmunities": "",
       "conditionImmunities": "Enfeitiçado, Amedrontado",
       "senses": "Visão no Escuro 45 m (não afetada por escuridão mágica)",
-      "languages": "Comum, Darnassiano, Renegados, Órquico, Taurahe,",
+      "languages": "Comum, Darnassiano, Renegados, Órquico, Taurahe",
       "cr": "23",
       "xp": 50000,
       "lairXp": null,

@@ -109,7 +109,7 @@
       "initiativeBonus": 3,
       "hp": 30,
       "hitDice": "Brute only or 20 (Flyer or Stalker only) + 5 foreach spell level above 2",
-      "speed": "12 m, Voo 9 m (pairar); Flyer only, Natação 9 m",
+      "speed": "12 m, Voo 9 m (pairar; apenas voador), Natação 9 m",
       "abilities": {
         "str": 16,
         "dex": 16,
@@ -285,7 +285,7 @@
       "initiativeBonus": 1,
       "hp": 50,
       "hitDice": "+ 10 for each spell level above 5",
-      "speed": "12 m, Escalada 12 m Vine only",
+      "speed": "12 m, Escalada 12 m (apenas Vinha)",
       "abilities": {
         "str": 17,
         "dex": 13,
@@ -303,7 +303,7 @@
         "cha": null
       },
       "skills": "",
-      "vulnerabilities": "Ígneo (Tree apenas), Cortante (Fungus ou Vineonly)",
+      "vulnerabilities": "Ígneo (apenas Árvore), Cortante (apenas Fungo ou Vinha)",
       "resistances": "",
       "damageImmunities": "",
       "conditionImmunities": "",
@@ -327,7 +327,7 @@
           "recharge": ""
         },
         {
-          "name": "Pancada (Tree or Vine Only)",
+          "name": "Pancada (Tree or apenas Vinha)",
           "description": "Jogada de Ataque Corpo a Corpo: Bônus igual ao seu ataque mágico modificador, alcance 1,5 m. Acerto: 1d10 + 3 plusthe magia’s nível de dano contundente.",
           "recharge": ""
         },
@@ -2019,7 +2019,7 @@
       "proficiencyBonus": 6,
       "traits": [
         {
-          "name": "Fiendish Restoration",
+          "name": "Restauração Diabólica",
           "description": "Se Venger morra, seu corpo dissipatesinto crimson dust, e ele ganha a novo corpo em 1d10 dias, revivendo com todos seu Pontos de Vida algum lugar em um de hislairs.",
           "recharge": ""
         },
